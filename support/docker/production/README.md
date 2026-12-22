@@ -65,3 +65,14 @@ and publishes them to the GitHub Container Registry. To use them, in `docker-com
 
 Then `docker compose pull && docker compose up -d`.
 If the repository is private, run `docker login ghcr.io` first with a GitHub token that has the `read:packages` scope.
+
+## Licences of the images
+
+Stream Live itself is under the AGPL-3.0 (see [LICENSE](../../../LICENSE)), and its source code is this repository.
+The images also contain third-party software under its own licences, installed unmodified from the official images and packages:
+
+* Debian packages (including FFmpeg, under the GPL/LGPL): source code at https://sources.debian.org, licence of each package in `/usr/share/doc/<package>/copyright` inside the image
+* Node.js (`node:22-trixie-slim` base image): https://github.com/nodejs/node and https://github.com/nodejs/docker-node
+* npm dependencies: licence files in `/app/node_modules`, and the `3rdpartylicenses.txt` file generated in `/app/client/dist` for the web client
+
+On request to scellentteam@gmail.com, Scellent Team provides the corresponding source code of the GPL software included in an image it published.

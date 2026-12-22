@@ -965,7 +965,13 @@
 
 # Logo
 
- * Originally created by Bennett Purdy and adapted by La Coopérative des Internets under CC BY-SA 4.0
+ * Stream Live logo and icons: Scellent Team
+ * PeerTube logo (used by the PeerTube project, not shipped in Stream Live): originally created by Bennett Purdy and adapted by La Coopérative des Internets under CC BY-SA 4.0
+
+
+# Data
+
+ * [IP Geolocation by DB-IP](https://db-ip.com): DB-IP Lite databases, under CC BY 4.0, used for the country/region statistics of video views
 
 
 # Design
