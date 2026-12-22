@@ -4,16 +4,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please check the official documentation first:
-          - Classic installation: https://docs.joinpeertube.org/install/any-os
-          - Docker installation: https://docs.joinpeertube.org/install/docker
+        Please check the documentation first:
+          - Docker installation: https://github.com/rlrahulwcl-prog/livestream/blob/main/support/docker/production/README.md
+          - Classic installation: https://github.com/rlrahulwcl-prog/livestream/blob/main/support/doc/production.md
 
   - type: markdown
     attributes:
       value: |
         Please search among past open/closed issues for a similar one beforehand:
-          - https://github.com/Chocobozzz/PeerTube/issues?q=
-          - https://forum.peertube.org
+          - https://github.com/rlrahulwcl-prog/livestream/issues?q=
 
   - type: textarea
     attributes:

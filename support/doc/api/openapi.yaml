@@ -4176,6 +4176,14 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/ServerError'
+        '404':
+          description: |
+            Video not found, or owned by an account or a server muted by the instance.
+            Moderators, administrators and video managers can still get videos of muted owners
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ServerError'
     delete:
       summary: Delete a video
       operationId: delVideo
@@ -6494,6 +6502,14 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/VideoPlaylist'
+        '404':
+          description: |
+            Video playlist not found, or owned by an account or a server muted by the instance.
+            Moderators, administrators and playlist managers can still get playlists of muted owners
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ServerError'
     put:
       summary: Update a video playlist
       operationId: updateVideoPlaylist
@@ -10910,7 +10926,7 @@ components:
       maxLength: 36
     shortUUID:
       type: string
-      description: translation of a uuid v4 with a bigger alphabet to have a shorter uuid
+      description: translation of a uuid with a bigger alphabet to have a shorter uuid
       example: 2y84q2MQUMWPbiEcxNXMgC
     username:
       type: string
@@ -13537,7 +13553,6 @@ components:
         - activitypub-http-fetcher
         - activitypub-http-unicast
         - activitypub-refresher
-        - actor-keys
         - after-video-channel-import
         - build-automatic-tags
         - build-object-automatic-tags

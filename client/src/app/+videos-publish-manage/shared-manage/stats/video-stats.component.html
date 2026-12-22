@@ -90,6 +90,13 @@
                 <span i18n class="description">You can select a part of the graph to zoom in</span>
               }
             </div>
+
+            <!-- Required by the CC BY 4.0 licence of the DB-IP Lite geolocation databases -->
+            @if (availableChart.id === 'countries' || availableChart.id === 'regions') {
+              <div class="muted-2 small mt-2">
+                <a class="link-primary" target="_blank" rel="noopener noreferrer" href="https://db-ip.com">IP Geolocation by DB-IP</a>
+              </div>
+            }
           </ng-template>
         </ng-container>
       }

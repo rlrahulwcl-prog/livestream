@@ -2,11 +2,11 @@ services:
 
   # You can comment this webserver section if you want to use another webserver/proxy or test Stream Live in local
   webserver:
-    image: chocobozzz/peertube-webserver:latest
-    # If you don't want to use the official image and build one from sources:
-    # build:
-    #   context: .
-    #   dockerfile: ./support/docker/production/Dockerfile.nginx
+    # Built from this repository (run `docker compose` from support/docker/production)
+    image: streamlive-webserver:latest
+    build:
+      context: ../../..
+      dockerfile: ./support/docker/production/Dockerfile.nginx
     env_file:
       - .env
     ports:
@@ -14,9 +14,8 @@ services:
      - "443:443"
     volumes:
       - type: bind
-        # Switch sources if you downloaded the whole repository
-        #source: ../../nginx/peertube
-        source: ./docker-volume/nginx/peertube
+        # nginx configuration template of this repository
+        source: ../../nginx/peertube
         target: /etc/nginx/conf.d/peertube.template
       - assets:/var/www/peertube/peertube-latest/client/dist:ro
       - ./docker-volume/data:/var/www/peertube/storage
@@ -55,11 +54,13 @@ services:
     restart: "always"
 
   peertube:
-    # If you don't want to use the official image and build one from sources:
-    # build:
-    #   context: .
-    #   dockerfile: ./support/docker/production/Dockerfile
-    image: chocobozzz/peertube:production
+    # Built from this repository (run `docker compose` from support/docker/production)
+    # The client build needs ~4GB of RAM. On a small server, use instead the image published by
+    # the "Docker" GitHub workflow: replace `image` by ghcr.io/<owner>/<repository>:latest and remove `build`
+    image: streamlive:production
+    build:
+      context: ../../..
+      dockerfile: ./support/docker/production/Dockerfile
     # Use a static IP for this container because nginx does not handle proxy host change without reload
     # This container could be restarted on crash or until the postgresql database is ready for connection
     networks:

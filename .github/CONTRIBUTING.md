@@ -2,6 +2,11 @@
 
 Welcome to the contributing guide for Stream Live! Interested in contributing? Awesome!
 
+> Stream Live is a modified version of [PeerTube](https://github.com/Chocobozzz/PeerTube), maintained by Scellent Team.
+> Report Stream Live bugs and send pull requests to [this repository](https://github.com/rlrahulwcl-prog/livestream).
+> Some sections below (translations on Weblate, the documentation and joinpeertube.org websites) describe the PeerTube
+> project's infrastructure: contributions there go to PeerTube, not to Stream Live.
+
 **This guide will present you the following contribution topics:**
 
 [[toc]]

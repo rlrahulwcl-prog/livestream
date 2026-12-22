@@ -1,171 +1,93 @@
-<h1 align="center">
-  <a href="https://joinpeertube.org">
-    <img src="https://joinpeertube.org/img/brand.png" alt="Stream Live">
-  </a>
-</h1>
+<h1 align="center">Stream Live</h1>
 
-<p align=center>
-  <strong><a href="https://joinpeertube.org">Website</a></strong>
-  | <strong><a href="https://joinpeertube.org/instances">Join an instance</a></strong>
-  | <strong><a href="https://github.com/Chocobozzz/PeerTube/blob/develop/README.md#package-create-your-own-instance">Create an instance</a></strong>
-  | <strong><a href="https://github.com/Chocobozzz/PeerTube/blob/develop/README.md#contact">Chat with us</a></strong>
-  | <strong><a href="https://support.joinpeertube.org/">Donate</a></strong>
+<p align="center">
+A self-hosted, federated video and live streaming platform, using P2P directly in the web browser.
 </p>
 
 <p align="center">
-Be part of a network of multiple small federated, interoperable video hosting providers. Follow video creators and create videos. No vendor lock-in. All on a platform that is community-owned and ad-free.
+  <strong><a href="#package-create-your-own-instance">Create an instance</a></strong>
+  | <strong><a href="#contact">Contact</a></strong>
+  | <strong><a href="SECURITY.md">Report a vulnerability</a></strong>
 </p>
 
-<p align="center">
-  <strong>Developed with &#10084; by <a href="https://framasoft.org">Framasoft</a></strong>
-</p>
-
-<p align="center">
-  <a href="https://framasoft.org">
-    <img width="150px" src="https://asso.framasoft.org/pic/7dcsknbA/8XSBIpLF.png" alt="Framasoft logo"/>
-  </a>
-</p>
-
-<div align="center">
-  <a href="https://github.com/Chocobozzz/PeerTube/actions?query=workflow%3A%22Test%22+branch%3Adevelop">
-    <img src="https://github.com/Chocobozzz/PeerTube/workflows/Test/badge.svg" alt="GitHub Test Status">
-  </a>
-
-  <a href="https://automate.browserstack.com/public-build/d0ZMeGpSUFRjaUpDNnN3NUdKY1l2TnNpTGVJaUI0bm9hYkNxMTRtQ1lHTT0tLVZQa2crbFB1c2RDZUl1Y1Blck02SFE9PQ==--5f956d6857c50e06a0b7b1fe405fb93d0f2d0e11%">
-    <img src="https://automate.browserstack.com/badge.svg?badge_key=d0ZMeGpSUFRjaUpDNnN3NUdKY1l2TnNpTGVJaUI0bm9hYkNxMTRtQ1lHTT0tLVZQa2crbFB1c2RDZUl1Y1Blck02SFE9PQ==--5f956d6857c50e06a0b7b1fe405fb93d0f2d0e11%" alt="BrowserStack Status">
-  </a>
-
-  <a href="https://weblate.framasoft.org/projects/peertube/angular/">
-    <img src="https://weblate.framasoft.org/widgets/peertube/-/angular/svg-badge.svg" alt="Weblate Status">
-  </a>
-
-  <a href="https://digitalpublicgoods.net/r/peertube"><img src="https://img.shields.io/badge/Verified-DPG-3333AB?logo=data:image/svg%2bxml;base64,PHN2ZyB3aWR0aD0iMzEiIGhlaWdodD0iMzMiIHZpZXdCb3g9IjAgMCAzMSAzMyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE0LjIwMDggMjEuMzY3OEwxMC4xNzM2IDE4LjAxMjRMMTEuNTIxOSAxNi40MDAzTDEzLjk5MjggMTguNDU5TDE5LjYyNjkgMTIuMjExMUwyMS4xOTA5IDEzLjYxNkwxNC4yMDA4IDIxLjM2NzhaTTI0LjYyNDEgOS4zNTEyN0wyNC44MDcxIDMuMDcyOTdMMTguODgxIDUuMTg2NjJMMTUuMzMxNCAtMi4zMzA4MmUtMDVMMTEuNzgyMSA1LjE4NjYyTDUuODU2MDEgMy4wNzI5N0w2LjAzOTA2IDkuMzUxMjdMMCAxMS4xMTc3TDMuODQ1MjEgMTYuMDg5NUwwIDIxLjA2MTJMNi4wMzkwNiAyMi44Mjc3TDUuODU2MDEgMjkuMTA2TDExLjc4MjEgMjYuOTkyM0wxNS4zMzE0IDMyLjE3OUwxOC44ODEgMjYuOTkyM0wyNC44MDcxIDI5LjEwNkwyNC42MjQxIDIyLjgyNzdMMzAuNjYzMSAyMS4wNjEyTDI2LjgxNzYgMTYuMDg5NUwzMC42NjMxIDExLjExNzdMMjQuNjI0MSA5LjM1MTI3WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==" alt="DPG Badge"/></a>
-</div>
-
-<br />
-
-<p align="center">
-  <a href="https://framatube.org/w/kkGMgK9ZtnKfYAgnEtQxbv">
-    <img src="https://asso.framasoft.org/pic/wI6n1YIH/hKfCL8Xi.png" alt="screenshot" />
-  </a>
-</p>
+> **Stream Live is a modified version of [PeerTube](https://github.com/Chocobozzz/PeerTube),**
+> created by [Framasoft](https://framasoft.org) and the PeerTube contributors.
+> It has been modified by Scellent Team since December 2026.
+> Stream Live is not developed, endorsed or supported by Framasoft or the PeerTube project:
+> please report Stream Live issues to us, not to them.
 
 Introduction
 ----------------------------------------------------------------
 
-Stream Live is a free, decentralized and federated video platform developed as an alternative to other platforms that centralize our data and attention, such as YouTube, Dailymotion or Vimeo. :clapper:
+Stream Live is a free, decentralized and federated video platform, an alternative to platforms that centralize our data and attention.
+Upload videos, stream lives, and let viewers follow channels from Stream Live or from the Fediverse (Mastodon and others).
 
-To learn more:
-* This [two-minute video](https://framatube.org/videos/watch/217eefeb-883d-45be-b7fc-a788ad8507d3) (hosted on Stream Live) explaining what Stream Live is and how it works
-* Stream Live's project homepage, [joinpeertube.org](https://joinpeertube.org)
-* Demonstration instances:
-  * [peertube.cpy.re](https://peertube.cpy.re) (stable)
-  * [peertube2.cpy.re](https://peertube2.cpy.re) (Nightly)
-  * [peertube3.cpy.re](https://peertube3.cpy.re) (RC)
-* This [video](https://peertube.cpy.re/videos/watch/da2b08d4-a242-4170-b32a-4ec8cbdca701) demonstrating the communication between Stream Live and [Mastodon](https://github.com/tootsuite/mastodon) (a decentralized Twitter alternative)
+Stream Live is based on PeerTube `develop` as of December 2026 (version 9.0.1 and later fixes). Its changes are:
+
+* Stream Live branding: name, logo and icons
+* Deployment from this repository with Docker (see [support/docker/production/README.md](support/docker/production/README.md))
+* Fixes ported from upstream PeerTube: see the commits marked `cherry picked from commit` in the history
 
 :sparkles: Features
 ----------------------------------------------------------------
 
-<p align=center>
-  <strong><a href="https://joinpeertube.org/faq#what-are-the-peertube-features-for-viewers">All features for viewers</a></strong>
-  | <strong><a href="https://joinpeertube.org/faq#what-are-the-peertube-features-for-content-creators">All features for content creators</a></strong>
-  | <strong><a href="https://joinpeertube.org/faq#what-are-the-peertube-features-for-administrators">All features for administrators</a></strong>
-</p>
+### Video streaming, even in live!
 
-<img src="https://asso.framasoft.org/pic/z6py52z2/61ZyIm65.png" align="left" height="300px"/>
-<h3 align="left">Video streaming, even in live!</h3>
-<p align="left">
-Just upload your videos, and be sure they will stream anywhere. Add a description, some tags and your video will be discoverable by the entire video fediverse, not just your instance. You can even embed a player on your favorite website!
-</p>
-<p align="left">
-You are used to hosting live events? We got you covered too! Start livestreaming from your favorite client, and even host permanent streams!
-</p>
+Upload your videos, and they stream anywhere. Add a description and some tags and your video is discoverable by the entire video fediverse,
+not just your instance. You can even embed a player on your website.
+Start livestreaming from your favorite client (RTMP), and even host permanent streams.
 
----
+### Keep in touch with video creators
 
-<img src="https://asso.framasoft.org/pic/lYrgaP2N/Sj3hgkeo.png" align="right" height="200px"/>
+Follow channels from Stream Live or really any other place: from the Fediverse (Mastodon, Pleroma, and plenty others), or with good ol' RSS.
 
-<h3 align="right">Keep in touch with video creators</h3>
-<p align="right">
-Follow your favorite channels from Stream Live or really any other place. No need to have an account on the instance you watched a video to follow its author, you can do all of that from the Fediverse (Mastodon, Pleroma, and plenty others), or just with good ol' RSS.
-</p>
+### An interface to call home
 
----
+Users and administrators decide what their experience is like: colors, which instances to list, plugins and themes.
 
-<img src="https://asso.framasoft.org/pic/UbNnLlzV/Sx0PSrH1.png" align="left" height="200px"/>
+### Communities that help each other
 
-<h3 align="left">An interface to call home</h3>
-<p align="left">
-Be it as a user or an instance administrator, you can decide what your experience will be like. Don't like the colors? They are easy to change. Don't want to list videos of an instance but let your users subscribe to them? Don't like the regular web client? All of that can be changed, and much more. No UX dark pattern, no mining your data, no video recommendation bullshit™.
-</p>
-
----
-
-<h3 align="right">Communities that help each other</h3>
-<p align="right">
-In addition to visitors using P2P with WebRTC to share the load among them, instances can help each other by caching one another's videos. This way even small instances have a way to show content to a wider audience, as they will be shouldered by friend instances (more about that in our <a href="https://docs.joinpeertube.org/contribute/architecture#redundancy-between-instances">redundancy guide</a>).
-</p>
-<p align="right">
-Content creators can get help from their viewers in the simplest way possible: a support button showing a message linking to their donation accounts or really anything else. No more pay-per-view and advertisements that hurt visitors and alter creativity (more about that in our <a href="https://github.com/Chocobozzz/PeerTube/blob/develop/FAQ.md">FAQ</a>).
-</p>
-
-
+Visitors share the load with P2P (WebRTC), and instances can help each other by caching one another's videos.
+Content creators can add a support button linking to their donation accounts.
 
 :raised_hands: Contributing
 ----------------------------------------------------------------
 
-You don't need to be a programmer to help!
+Bug reports and pull requests are welcome on [our GitHub repository](https://github.com/rlrahulwcl-prog/livestream).
 
-You can give us your feedback, report bugs, help us translate Stream Live, write documentation, and more. Check out the [contributing
-guide](https://docs.joinpeertube.org/contribute/getting-started) to know how, it takes less than 2 minutes to get started. :wink:
+If an issue also exists in PeerTube itself, you can report it upstream following the
+[PeerTube contributing guide](https://github.com/Chocobozzz/PeerTube/blob/develop/.github/CONTRIBUTING.md).
 
-You can also join the cheerful bunch that makes our community<a name="contact"></a>:
+<a name="contact"></a>
+:speech_balloon: Contact
+----------------------------------------------------------------
 
-* Matrix (bridged on [Discord](https://discord.gg/wj8DDUT)): **[#peertube:matrix.org](https://matrix.to/#/#peertube:matrix.org)**
-* Forum: [https://forum.peertube.org](https://forum.peertube.org)
-
-Feel free to reach out if you have any questions or ideas! :speech_balloon:
+Scellent Team: [scellentteam@gmail.com](mailto:scellentteam@gmail.com)
 
 :package: Create your own instance
 ----------------------------------------------------------------
 
-See the [production guide](https://docs.joinpeertube.org/install/any-os), which is the recommended way to install or upgrade Stream Live. For hardware requirements, see [Should I have a big server to run Stream Live?](https://joinpeertube.org/faq#should-i-have-a-big-server-to-run-peertube) in the FAQ.
+The recommended way is Docker, built from this repository: see [support/docker/production/README.md](support/docker/production/README.md).
 
-See the [community packages](https://docs.joinpeertube.org/install/unofficial), which cover various platforms (including [YunoHost](https://install-app.yunohost.org/?app=peertube) and [Docker](https://github.com/Chocobozzz/PeerTube/blob/develop/support/doc/docker.md)).
+A manual (non Docker) installation is described in [support/doc/production.md](support/doc/production.md).
 
 :book: Documentation
 ----------------------------------------------------------------
 
-If you have a question, please try to find the answer in the [FAQ](https://joinpeertube.org/faq) first.
+Stream Live works like PeerTube, so most of the [PeerTube documentation](https://docs.joinpeertube.org) applies:
 
-### User documentation
-
-See the [user documentation](https://docs.joinpeertube.org/use/setup-account).
-
-### Admin documentation
-
-See [how to create your own instance](https://github.com/Chocobozzz/PeerTube/blob/develop/README.md#package-create-your-own-instance).
-
-See the more general [admin documentation](https://docs.joinpeertube.org/admin/following-instances).
-
-### Tools documentation
-
-Learn how to import/upload videos from CLI or admin your Stream Live instance with the [tools documentation](https://docs.joinpeertube.org/maintain/tools).
-
-### Technical documentation
-
-See the [architecture blueprint](https://docs.joinpeertube.org/contribute/architecture) for a more detailed explanation of the architectural choices.
-
-See our REST API documentation:
-  * OpenAPI 3.0.0 schema: [/support/doc/api/openapi.yaml](https://github.com/Chocobozzz/PeerTube/blob/develop/support/doc/api/openapi.yaml)
-  * Spec explorer: [docs.joinpeertube.org/api-rest-reference](https://docs.joinpeertube.org/api-rest-reference/api.html)
-
-See our [ActivityPub documentation](https://docs.joinpeertube.org/api/activitypub).
+* [User documentation](https://docs.joinpeertube.org/use/setup-account)
+* [Admin documentation](https://docs.joinpeertube.org/admin/following-instances)
+* [Tools documentation](https://docs.joinpeertube.org/maintain/tools)
+* [Architecture](https://docs.joinpeertube.org/contribute/architecture)
+* REST API: OpenAPI 3.0.0 schema in [support/doc/api/openapi.yaml](support/doc/api/openapi.yaml)
+* [ActivityPub documentation](https://docs.joinpeertube.org/api/activitypub)
 
 ## License
 
 Copyright (C) 2015-2027 PeerTube Contributors (see [CREDITS.md](/CREDITS.md))
+
+Copyright (C) 2026 Scellent Team (modifications)
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Affero General Public License as published
@@ -179,3 +101,5 @@ GNU Affero General Public License for more details.
 
 You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+PeerTube is a project of [Framasoft](https://framasoft.org). The PeerTube name refers to that project only and is used here to credit it.

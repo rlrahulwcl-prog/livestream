@@ -1,0 +1,7 @@
+# Always check out text files with LF line endings, whatever the OS of the developer
+# Shell scripts, Dockerfiles and config files run in Linux containers/servers: CRLF breaks them (e.g. "/bin/sh^M: not found")
+* text=auto eol=lf
+
+# Test fixtures stored with CRLF on purpose: keep them byte for byte
+packages/tests/fixtures/transcription/videos/derive_sectaire.srt -text
+packages/tests/fixtures/transcription/videos/derive_sectaire.txt -text
