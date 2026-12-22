@@ -130,6 +130,7 @@ export class VideoCaptionService {
 
       singleVideoMessage: name =>
         $localize`Stream Live considers video "${name}" is already being transcribed.` +
+        // eslint-disable-next-line max-len
         $localize` If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcription on this video.` +
         $localize` Do you still want to run transcription?`,
 

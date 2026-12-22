@@ -94,6 +94,7 @@ export class CommunityBasedConfigComponent implements OnInit {
     {
       id: 'enabled',
       label: $localize`Enable global search`,
+      // eslint-disable-next-line max-len
       description: $localize`Use https://sepiasearch.org as default search engine to search for content across all known Stream Live platforms`
     },
     {

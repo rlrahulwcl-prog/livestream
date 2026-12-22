@@ -499,6 +499,7 @@ export class VideoService {
           $localize`Stream Live considers {count, plural, =1 {1 video is} other {{count} videos are}} already being transcoded.`,
           { count }
         ) +
+        // eslint-disable-next-line max-len
         $localize` If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.` +
         $localize` Otherwise they will be skipped. Do you want to force transcoding?`
     })
