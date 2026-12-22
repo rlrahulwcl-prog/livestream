@@ -1,0 +1,24 @@
+<div class="root">
+  <div class="videos" [ngStyle]="limitRowsStyle()">
+
+    @for (video of videos; track video) {
+      <div class="video-wrapper">
+        <my-video-miniature
+          [video]="video" [user]="user" [displayAsRow]="false"
+          [displayVideoActions]="true" [displayOptions]="displayOptions"
+          [thumbnailSizes]="thumbnailSizes"
+        >
+        </my-video-miniature>
+      </div>
+    }
+
+  </div>
+
+  @if ((moreHref() || morePath()) && videos?.length !== 0) {
+    <div class="more">
+      <my-link className="peertube-button-link primary-button" [internalLink]="morePathUrlTree()" [href]="morePath() ? undefined : moreHref()">
+        {{ getMoreLabel() }}
+      </my-link>
+    </div>
+  }
+</div>

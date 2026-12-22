@@ -1,0 +1,9 @@
+<!-- No "headingLevel" here: custom markup is embedded in user provided content, so we can't know the surrounding heading hierarchy -->
+@if (video()) {
+  <my-video-miniature
+    [video]="video()" [user]="user" [displayAsRow]="false"
+    [displayVideoActions]="true" [displayOptions]="displayOptions"
+    [thumbnailSizes]="thumbnailSizes"
+  >
+  </my-video-miniature>
+}

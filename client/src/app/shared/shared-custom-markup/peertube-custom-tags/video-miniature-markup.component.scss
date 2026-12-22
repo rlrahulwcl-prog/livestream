@@ -1,0 +1,13 @@
+@use "_variables" as *;
+@use "_mixins" as *;
+
+my-video-miniature {
+  display: inline-block;
+  width: $video-thumbnail-width; // Keep in sync with MARKUP_MINIATURE_THUMBNAIL_SIZES
+  max-width: 100%;
+
+  // Like in videos lists, take all the width on mobile
+  @media screen and (max-width: $mobile-view) {
+    width: 100%;
+  }
+}

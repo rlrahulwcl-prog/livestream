@@ -1,0 +1,19 @@
+@use "_variables" as *;
+@use "_mixins" as *;
+@use "_miniature" as *;
+
+.root {
+  @include grid-videos-miniature-layout();
+
+  @media screen and (max-width: $mobile-view) {
+    .videos {
+      display: grid;
+      grid-template-columns: 100%;
+    }
+  }
+}
+
+.more {
+  display: flex;
+  justify-content: center;
+}

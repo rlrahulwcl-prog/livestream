@@ -1,0 +1,23 @@
+@if (visible().muted) {
+  <span class="pt-badge badge-danger" [class.badge-small]="small()" i18n>Muted</span>
+}
+
+@if (visible().serverMuted) {
+  <span class="pt-badge badge-danger" [class.badge-small]="small()" i18n>Platform muted</span>
+}
+
+@if (visible().mutedByInstance) {
+  <span
+    class="pt-badge badge-danger" [class.badge-small]="small()"
+    [title]="getSubscriptionTitle(account().mutedByInstanceSubscription)"
+    i18n
+  >Muted by your platform</span>
+}
+
+@if (visible().serverMutedByInstance) {
+  <span
+    class="pt-badge badge-danger" [class.badge-small]="small()"
+    [title]="getSubscriptionTitle(account().mutedServerByInstanceSubscription)"
+    i18n
+  >Platform muted by your platform</span>
+}

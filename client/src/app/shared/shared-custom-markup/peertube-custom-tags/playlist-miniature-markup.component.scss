@@ -1,0 +1,8 @@
+@use "_variables" as *;
+@use "_mixins" as *;
+
+my-video-playlist-miniature {
+  display: inline-block;
+  width: $video-thumbnail-width;
+  max-width: 100%;
+}

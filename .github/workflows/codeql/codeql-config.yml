@@ -1,0 +1,6 @@
+name: "Stream Live CodeQL config"
+
+paths-ignore:
+ - packages/tests
+ - packages/server-commands
+ - packages/types-generator

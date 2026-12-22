@@ -1,0 +1,55 @@
+import { pick } from '@peertube/peertube-core-utils'
+import { AccountExportJSON, ActorImageType } from '@peertube/peertube-models'
+import { isUserDescriptionValid, isUserDisplayNameValid } from '@server/helpers/custom-validators/users.js'
+import { saveInTransactionWithRetries } from '@server/helpers/database-utils.js'
+import { createLogger } from '@server/helpers/logger.js'
+import { updateLocalActorImageFiles } from '@server/lib/local-actor.js'
+import { MAccountDefault } from '@server/types/models/index.js'
+import { AbstractUserImporter } from './abstract-user-importer.js'
+
+const logger = createLogger()
+
+type SanitizedObject = Pick<AccountExportJSON, 'description' | 'displayName' | 'archiveFiles'>
+
+export class AccountImporter extends AbstractUserImporter<AccountExportJSON, AccountExportJSON, SanitizedObject> {
+  protected getImportObjects (json: AccountExportJSON) {
+    return [ json ]
+  }
+
+  protected sanitize (blocklistImportData: AccountExportJSON) {
+    if (!isUserDisplayNameValid(blocklistImportData.displayName)) return undefined
+
+    if (!isUserDescriptionValid(blocklistImportData.description)) blocklistImportData.description = null
+
+    return pick(blocklistImportData, [ 'displayName', 'description', 'archiveFiles' ])
+  }
+
+  protected async importObject (accountImportData: SanitizedObject) {
+    const account = this.user.Account
+
+    account.name = accountImportData.displayName
+    account.description = accountImportData.description
+
+    await saveInTransactionWithRetries(account)
+
+    await this.importAvatar(account, accountImportData)
+
+    logger.info('Account %s imported.', account.name)
+
+    return { duplicate: false }
+  }
+
+  private async importAvatar (account: MAccountDefault, accountImportData: SanitizedObject) {
+    const avatarPath = this.getSafeArchivePathOrThrow(accountImportData.archiveFiles.avatar)
+    if (!avatarPath) return undefined
+
+    if (!await this.isActorImageFileValidOrLog(avatarPath)) return undefined
+
+    await updateLocalActorImageFiles({
+      accountOrChannel: account,
+      imagePhysicalFile: { path: avatarPath },
+      type: ActorImageType.AVATAR,
+      sendActorUpdate: false
+    })
+  }
+}

@@ -1,0 +1,32 @@
+@use "sass:color";
+
+@mixin inject-icon($svg-url, $size) {
+  .vjs-icon-placeholder {
+    display: inline-block;
+    width: $size;
+    height: $size;
+    vertical-align: middle;
+
+    mask-image: $svg-url;
+    -webkit-mask-image: $svg-url;
+    mask-size: cover;
+    -webkit-mask-size: cover;
+    background-color: currentColor;
+
+    &::before {
+      content: "";
+    }
+  }
+}
+
+@mixin update-icon($svg-url, $size: "") {
+  .vjs-icon-placeholder {
+    mask-image: $svg-url;
+    -webkit-mask-image: $svg-url;
+
+    @if ($size) {
+      width: $size;
+      height: $size;
+    }
+  }
+}

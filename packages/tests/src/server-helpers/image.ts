@@ -1,0 +1,404 @@
+/* oxlint-disable @typescript-eslint/no-unused-expressions,@typescript-eslint/require-await */
+
+import { HttpStatusCode } from '@peertube/peertube-models'
+import { buildAbsoluteFixturePath, execPromise, root } from '@peertube/peertube-node-utils'
+import { isDecodableImageExtension, processImage, processSVG } from '@peertube/peertube-server/core/helpers/image-utils.js'
+import { CONSTRAINTS_FIELDS, MIMETYPES } from '@peertube/peertube-server/core/initializers/constants.js'
+import { expect } from 'chai'
+import { ensureDir, remove } from 'fs-extra/esm'
+import { readFile, writeFile } from 'fs/promises'
+import { tmpdir } from 'os'
+import { join } from 'path'
+import sharp from 'sharp'
+
+async function checkBuffers (path1: string, path2: string, equals: boolean) {
+  const [ buf1, buf2 ] = await Promise.all([
+    readFile(path1),
+    readFile(path2)
+  ])
+
+  if (equals) {
+    expect(buf1.equals(buf2)).to.be.true
+  } else {
+    expect(buf1.equals(buf2)).to.be.false
+  }
+}
+
+async function hasTitleExif (path: string) {
+  const result = JSON.parse(await execPromise(`exiftool -json ${path}`))
+
+  return result[0]?.Title === 'should be removed'
+}
+
+describe('Image helpers', function () {
+  const imageDestDir = join(root(), 'test-images')
+
+  const imageDestJPG = join(imageDestDir, 'test.jpg')
+  const imageDestPNG = join(imageDestDir, 'test.png')
+
+  const thumbnailSize = { width: 280, height: 157 }
+
+  it('Should skip processing if the source image is okay', async function () {
+    const input = buildAbsoluteFixturePath('custom-thumbnail-280x157.jpg')
+    await processImage({ path: input, destination: imageDestJPG, newSize: thumbnailSize, keepOriginal: true })
+
+    await checkBuffers(input, imageDestJPG, true)
+  })
+
+  it('Should not skip processing if the source image does not have the appropriate extension', async function () {
+    const input = buildAbsoluteFixturePath('custom-thumbnail.png')
+    await processImage({ path: input, destination: imageDestJPG, newSize: thumbnailSize, keepOriginal: true })
+
+    await checkBuffers(input, imageDestJPG, false)
+  })
+
+  it('Should not skip processing if the source image does not have the appropriate size', async function () {
+    const input = buildAbsoluteFixturePath('custom-thumbnail-big.jpg')
+    await processImage({ path: input, destination: imageDestJPG, newSize: thumbnailSize, keepOriginal: true })
+
+    await checkBuffers(input, imageDestJPG, false)
+  })
+
+  it('Should strip exif for a jpg file that can not be copied', async function () {
+    const input = buildAbsoluteFixturePath('exif.jpg')
+    expect(await hasTitleExif(input)).to.be.true
+
+    await processImage({ path: input, destination: imageDestJPG, newSize: { width: 100, height: 100 }, keepOriginal: true })
+    await checkBuffers(input, imageDestJPG, false)
+
+    expect(await hasTitleExif(imageDestJPG)).to.be.false
+  })
+
+  it('Should strip exif for a jpg file that could be copied', async function () {
+    const input = buildAbsoluteFixturePath('exif.jpg')
+    expect(await hasTitleExif(input)).to.be.true
+
+    await processImage({ path: input, destination: imageDestJPG, newSize: thumbnailSize, keepOriginal: true })
+    await checkBuffers(input, imageDestJPG, false)
+
+    expect(await hasTitleExif(imageDestJPG)).to.be.false
+  })
+
+  it('Should strip exif for png', async function () {
+    const input = buildAbsoluteFixturePath('exif.png')
+    expect(await hasTitleExif(input)).to.be.true
+
+    await processImage({ path: input, destination: imageDestPNG, newSize: thumbnailSize, keepOriginal: true })
+    expect(await hasTitleExif(imageDestPNG)).to.be.false
+  })
+
+  it('Should process animated gif', async function () {
+    const ext = '.gif'
+
+    const input = buildAbsoluteFixturePath(`animated${ext}`)
+
+    const dest = join(imageDestDir, `animated${ext}`)
+    await processImage({ path: input, destination: dest, newSize: thumbnailSize, keepOriginal: true })
+
+    const inputBuffer = await readFile(dest)
+
+    const sharpInstance = sharp(inputBuffer, { animated: true })
+    const metadata = await sharpInstance.metadata()
+
+    expect(metadata.pages).to.equal(25)
+  })
+
+  it('Should not process animated gif/webp with too many frames', async function () {
+    const ext = '.gif'
+
+    const input = buildAbsoluteFixturePath(`animated-many-frames${ext}`)
+
+    const dest = join(imageDestDir, `animated-many-frames${ext}`)
+    await processImage({ path: input, destination: dest, newSize: thumbnailSize, keepOriginal: true })
+
+    const inputBuffer = await readFile(dest)
+
+    const sharpInstance = sharp(inputBuffer, { animated: true })
+    const metadata = await sharpInstance.metadata()
+
+    expect(metadata.pages).to.equal(1)
+  })
+
+  describe('Aspect ratio', function () {
+    async function createRedImage (options: { width: number, height: number, orientation?: number }) {
+      await ensureDir(imageDestDir)
+
+      const path = join(imageDestDir, `source-${options.width}x${options.height}-${options.orientation ?? 1}.jpg`)
+
+      await sharp({ create: { width: options.width, height: options.height, channels: 3, background: '#f00' } })
+        .jpeg()
+        .withMetadata({ orientation: options.orientation ?? 1 })
+        .toFile(path)
+
+      return path
+    }
+
+    async function isWholeImageKept (path: string) {
+      const { data, info } = await sharp(path).raw().toBuffer({ resolveWithObject: true })
+      const center = (Math.floor(info.height / 2) * info.width + Math.floor(info.width / 2)) * info.channels
+
+      return data[0] < data[center] - 50
+    }
+
+    it('Should keep the whole image with avoidCrop when cropping would remove too much of it', async function () {
+      for (
+        const { width, height, avoidCrop, expected } of [
+          { width: 400, height: 300, avoidCrop: false, expected: false },
+          { width: 400, height: 300, avoidCrop: true, expected: true },
+          { width: 400, height: 250, avoidCrop: true, expected: false } // 16:10 is only slightly cropped
+        ]
+      ) {
+        const input = await createRedImage({ width, height })
+        await processImage({ path: input, destination: imageDestJPG, newSize: thumbnailSize, keepOriginal: true, avoidCrop })
+
+        expect(await isWholeImageKept(imageDestJPG), `${width}x${height} avoidCrop=${avoidCrop}`).to.equal(expected)
+      }
+    })
+
+    it('Should apply EXIF orientation', async function () {
+      const input = await createRedImage({ width: 400, height: 300, orientation: 6 })
+      await processImage({
+        path: input,
+        destination: imageDestJPG,
+        newSize: { width: 150, height: 200 },
+        keepOriginal: true,
+        avoidCrop: true
+      })
+
+      expect(await isWholeImageKept(imageDestJPG)).to.be.false
+      expect((await sharp(imageDestJPG).metadata()).orientation).to.not.exist
+    })
+
+    it('Should add black bars to each frame of an animated gif when the orientation changes', async function () {
+      for (const avoidCrop of [ true, false ]) {
+        // 320x180
+        const dest = join(imageDestDir, `animated-letterboxed-${avoidCrop}.gif`)
+        await processImage({
+          path: buildAbsoluteFixturePath('animated.gif'),
+          destination: dest,
+          newSize: { width: 120, height: 120 },
+          keepOriginal: true,
+          avoidCrop
+        })
+
+        const { data, info } = await sharp(dest, { animated: true }).raw().toBuffer({ resolveWithObject: true })
+        expect(info.pages).to.equal(25)
+        expect(info.pageHeight).to.equal(120)
+
+        for (let page = 0; page < info.pages; page++) {
+          const offset = page * info.pageHeight * info.width * info.channels
+
+          expect(data[offset] + data[offset + 1] + data[offset + 2], `frame ${page} avoidCrop=${avoidCrop}`).to.be.below(30)
+        }
+      }
+    })
+  })
+
+  it('Should refuse to process a SVG file with processImage()', async function () {
+    const input = join(tmpdir(), 'not-really-an-image.svg')
+    await writeFile(input, '<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script></svg>')
+
+    try {
+      await processImage({ path: input, destination: join(imageDestDir, 'out.svg'), keepOriginal: true })
+      expect.fail('Should not process a SVG file with processImage()')
+    } catch (err) {
+      expect(err.message).to.contain('processSVG')
+    } finally {
+      await remove(input)
+    }
+  })
+
+  it('Should refuse to decode a SVG file disguised as a jpg file', async function () {
+    await ensureDir(imageDestDir)
+
+    const input = join(imageDestDir, 'svg-disguised-as.jpg')
+    await writeFile(input, '<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"><rect width="10" height="10"/></svg>')
+
+    try {
+      await processImage({ path: input, destination: imageDestJPG, newSize: thumbnailSize, keepOriginal: true })
+      expect.fail('Should not decode a SVG file disguised as a jpg file')
+    } catch (err) {
+      expect(err.message).to.contain('unsupported image format')
+      expect(err.status).to.equal(HttpStatusCode.BAD_REQUEST_400)
+    } finally {
+      await remove(input)
+    }
+  })
+
+  it('Should process webp', async function () {
+    const input = buildAbsoluteFixturePath('avatar.webp')
+    const dest = join(imageDestDir, 'avatar.webp')
+
+    await processImage({ path: input, destination: dest, newSize: { width: 48, height: 48 }, keepOriginal: true })
+
+    const metadata = await sharp(await readFile(dest)).metadata()
+    expect(metadata.format).to.equal('webp')
+    expect(metadata.width).to.equal(48)
+  })
+
+  it('Should process avif and tiff', async function () {
+    await ensureDir(imageDestDir)
+
+    const source = buildAbsoluteFixturePath('custom-thumbnail-big.jpg')
+
+    for (const ext of [ '.avif', '.tiff' ]) {
+      const input = join(imageDestDir, 'source' + ext)
+      await sharp(source).toFile(input)
+
+      const dest = join(imageDestDir, 'from-' + ext.slice(1) + '.jpg')
+      await processImage({ path: input, destination: dest, newSize: thumbnailSize, keepOriginal: true })
+
+      const metadata = await sharp(await readFile(dest)).metadata()
+      expect(metadata.format).to.equal('jpeg')
+      expect(metadata.width).to.equal(thumbnailSize.width)
+    }
+  })
+
+  it('Should refuse an image over the pixel limit', async function () {
+    this.timeout(60000)
+
+    await ensureDir(imageDestDir)
+
+    const input = join(imageDestDir, 'too-many-pixels.png')
+    await sharp({ create: { width: 10000, height: 10000, channels: 3, background: 'red' } }).png().toFile(input)
+
+    try {
+      await processImage({ path: input, destination: imageDestJPG, newSize: thumbnailSize, keepOriginal: true })
+      expect.fail('Should not process an image over the pixel limit')
+    } catch (err) {
+      expect(err.message).to.contain('pixel limit')
+      expect(err.status).to.equal(HttpStatusCode.BAD_REQUEST_400)
+    } finally {
+      await remove(input)
+    }
+  })
+
+  it('Should refuse a destination without an image extension', async function () {
+    const input = buildAbsoluteFixturePath('avatar.png')
+
+    for (const ext of [ '.html', '.svg', '' ]) {
+      try {
+        await processImage({ path: input, destination: join(imageDestDir, 'avatar' + ext), newSize: { width: 48, height: 48 }, keepOriginal: true })
+        expect.fail('Should not process an image to a ' + ext + ' file')
+      } catch (err) {
+        expect(err.message).to.not.contain('Should not process')
+      }
+    }
+  })
+
+  it('Should be able to decode all accepted image extensions', async function () {
+    const extensions = [
+      ...Object.values(MIMETYPES.IMAGE.MIMETYPE_EXT),
+      ...Object.values(MIMETYPES.LOGO_IMAGE.MIMETYPE_EXT),
+      ...CONSTRAINTS_FIELDS.VIDEOS.IMAGE.EXTNAME,
+      ...CONSTRAINTS_FIELDS.VIDEO_PLAYLISTS.IMAGE.EXTNAME,
+      ...CONSTRAINTS_FIELDS.ACTORS.IMAGE.EXTNAME,
+      ...CONSTRAINTS_FIELDS.LOGO.IMAGE.EXTNAME
+    ].filter(ext => ext !== '.svg') // SVG files are sanitized, not decoded
+
+    for (const ext of extensions) {
+      expect(isDecodableImageExtension(ext), ext).to.be.true
+    }
+  })
+
+  after(async function () {
+    await remove(imageDestDir)
+  })
+})
+
+describe('SVG sanitization', function () {
+  const svgDir = join(tmpdir(), 'test-svg')
+  const svgSrc = join(svgDir, 'input.svg')
+  const svgDest = join(svgDir, 'output.svg')
+
+  async function sanitize (content: string) {
+    await ensureDir(svgDir)
+    await writeFile(svgSrc, content)
+
+    await processSVG({ path: svgSrc, destination: svgDest })
+
+    return readFile(svgDest, 'utf-8')
+  }
+
+  it('Should remove script tags', async function () {
+    const result = await sanitize(
+      '<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script><circle cx="5" cy="5" r="5"/></svg>'
+    )
+
+    expect(result).to.not.contain('script')
+    expect(result).to.not.contain('alert')
+    expect(result).to.contain('circle')
+  })
+
+  it('Should remove event handler attributes', async function () {
+    const result = await sanitize(
+      '<svg xmlns="http://www.w3.org/2000/svg" onload="alert(1)"><rect width="10" height="10" onclick="alert(2)"/></svg>'
+    )
+
+    expect(result).to.not.contain('onload')
+    expect(result).to.not.contain('onclick')
+    expect(result).to.not.contain('alert')
+    expect(result).to.contain('rect')
+  })
+
+  it('Should remove foreignObject that can embed arbitrary HTML', async function () {
+    const result = await sanitize(
+      '<svg xmlns="http://www.w3.org/2000/svg">' +
+        '<foreignObject width="100" height="100"><body xmlns="http://www.w3.org/1999/xhtml"><img src=x onerror="alert(1)"></body></foreignObject>' +
+        '</svg>'
+    )
+
+    expect(result).to.not.contain('foreignObject')
+    expect(result).to.not.contain('onerror')
+    expect(result).to.not.contain('alert')
+  })
+
+  it('Should remove javascript: hrefs', async function () {
+    const result = await sanitize(
+      '<svg xmlns="http://www.w3.org/2000/svg">' +
+        '<a href="javascript:alert(1)"><text x="0" y="0">click</text></a>' +
+        '<use xlink:href="javascript:alert(2)"/>' +
+        '</svg>'
+    )
+
+    // oxlint-disable-next-line no-script-url
+    expect(result).to.not.contain('javascript:')
+    expect(result).to.not.contain('alert')
+  })
+
+  it('Should remove animation elements that can inject event handlers', async function () {
+    const result = await sanitize(
+      '<svg xmlns="http://www.w3.org/2000/svg">' +
+        '<rect width="10" height="10"><set attributeName="onload" to="alert(1)"/></rect>' +
+        '<animate attributeName="href" to="javascript:alert(2)"/>' +
+        '</svg>'
+    )
+
+    expect(result).to.not.contain('animate')
+    expect(result.toLowerCase()).to.not.contain('<set')
+    expect(result).to.not.contain('alert')
+    // oxlint-disable-next-line no-script-url
+    expect(result).to.not.contain('javascript:')
+  })
+
+  it('Should keep valid SVG content and case sensitive attributes', async function () {
+    const input = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">' +
+      '<defs><linearGradient id="g" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/></linearGradient></defs>' +
+      '<path d="M10 10 H 90 V 90 H 10 Z" fill="url(#g)" stroke="#000"/>' +
+      '<circle cx="50" cy="50" r="40"/>' +
+      '</svg>'
+
+    const result = await sanitize(input)
+
+    expect(result).to.contain('viewBox="0 0 100 100"')
+    expect(result).to.contain('linearGradient')
+    expect(result).to.contain('gradientUnits="userSpaceOnUse"')
+    expect(result).to.contain('d="M10 10 H 90 V 90 H 10 Z"')
+    expect(result).to.contain('fill="url(#g)"')
+    expect(result).to.contain('circle')
+  })
+
+  after(async function () {
+    await remove(svgDir)
+  })
+})

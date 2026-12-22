@@ -1,0 +1,110 @@
+<my-table
+  #table
+  key="VideoBlockListComponent"
+  [defaultColumns]="columns"
+  i18n-paginatorText
+  paginatorText="videos per page"
+  [dataLoader]="dataLoader"
+  columnConfig="false"
+  [inputFilters]="inputFilters"
+  [bulkActions]="bulkActions"
+  searchInput="true"
+  (dataLoaded)="onDataLoaded()"
+  >
+  <ng-template #totalTitle let-totalRecords>
+    <ng-container i18n>{ totalRecords, plural, =0 {No video} =1 {1 video} other {{{ totalRecords | myNumberFormatter }} videos}}</ng-container>
+  </ng-template>
+
+  <ng-template #tableCells let-videoBlock>
+    <td>
+      <my-video-cell
+        [video]="videoBlock.video"
+        [accountBlockBadges]="videoBlock.video.account ? accountBlocklist.get(videoBlock.video.account.id) : undefined"
+        accountBlockBadgesPlatformOnly="true"
+        size="small"
+      >
+        <div>
+          @if (videoBlock.type === 2) {
+            <span i18n-title title="The video was blocked due to automatic blocking of new videos on this instance" class="pt-badge badge-info badge-small" i18n>Auto block - Instance policy</span>
+          } @else if (videoBlock.type === 3) {
+            <span i18n-title title="The video was blocked due to automatic blocking of videos with specific tags" class="pt-badge badge-info badge-small" i18n>Auto block - Auto-tag policy</span>
+          }
+        </div>
+
+        @if (videoBlock.video.automaticTags?.length) {
+          <div>
+            @for (tag of videoBlock.video.automaticTags; track tag) {
+              <span i18n-title title="Automatic tag" class="pt-badge badge-secondary badge-small me-1">{{ tag }}</span>
+            }
+          </div>
+        }
+      </my-video-cell>
+    </td>
+
+    <td>
+      <my-privacy-badge [video]="videoBlock.video"></my-privacy-badge>
+    </td>
+
+    <td>
+      <my-video-nsfw-badge [video]="videoBlock.video" theme="red"></my-video-nsfw-badge>
+    </td>
+
+    <td>
+      @if (videoBlock.unfederated) {
+        <span class="pt-badge badge-blue" i18n>Unfederated</span>
+      }
+    </td>
+
+    <td class="max-width-300px ellipsis" container="body" placement="left auto" [ngbTooltip]="videoBlock.internalNote">
+      {{ videoBlock.internalNote }}
+    </td>
+
+    <td>
+      {{ videoBlock.createdAt | ptDate: 'short' }}
+    </td>
+  </ng-template>
+
+  <ng-template #actionCell let-videoBlock>
+    <my-action-dropdown
+      placement="bottom-right auto" container="body"
+      i18n-label label="Actions" [actions]="videoBlocklistActions" [entry]="videoBlock"
+    ></my-action-dropdown>
+  </ng-template>
+
+  <ng-template #expandedRow let-videoBlock>
+    @if (videoBlock) {
+      <div class="d-flex moderation-expanded">
+        <div class="left">
+          @if (videoBlock.reasonHtml) {
+            <div class="d-flex">
+              <span class="moderation-expanded-label" i18n>Block reason:</span>
+              <span class="moderation-expanded-text" [innerHTML]="videoBlock.reasonHtml"></span>
+            </div>
+          }
+
+          @if (videoBlock.internalNote) {
+            <div class="d-flex">
+              <span class="moderation-expanded-label" i18n>Internal note:</span>
+              <span class="moderation-expanded-text" [innerHTML]="videoBlock.internalNote | nl2br"></span>
+            </div>
+          }
+        </div>
+
+        <div class="right">
+          <my-embed [video]="videoBlock.video"></my-embed>
+        </div>
+      </div>
+    }
+  </ng-template>
+
+  <ng-template #noResults let-search="search" let-hasFilters="hasFilters">
+    @if (search || hasFilters) {
+      <ng-container i18n>No blocked video found matching current filters.</ng-container>
+    } @else {
+      <ng-container i18n>No blocked video found.</ng-container>
+    }
+  </ng-template>
+</my-table>
+
+<my-video-block-internal-note-modal #internalNoteModal (internalNoteUpdated)="table.loadData()"></my-video-block-internal-note-modal>
+
