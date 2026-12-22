@@ -1692,9 +1692,9 @@
           "type": "object",
           "properties": {
             "enabled": {
-              "description": "Check and notify admins of new Stream Live versions",
+              "description": "Check and notify admins of new Stream Live versions Disabled: the default URL lists upstream PeerTube releases, not Stream Live ones",
               "type": "boolean",
-              "default": true
+              "default": false
             },
             "url": {
               "description": "You can use a custom URL if your want, that respect the format behind https://joinpeertube.org/api/v1/versions.json",

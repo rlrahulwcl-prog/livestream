@@ -2,12 +2,14 @@ name: Test
 
 permissions: {}
 
+# The full matrix is long: only run it on the main branch, pull requests, or manually from the Actions tab
 on:
   push:
+    branches:
+      - main
   pull_request:
     types: [synchronize, opened]
-  schedule:
-    - cron: '0 3 * * 1-5'
+  workflow_dispatch:
 
 jobs:
 
@@ -74,7 +76,7 @@ jobs:
           - client
           - types-package
           - lint
-          - external-plugins
+          # external-plugins tests only run on schedule, which is disabled
 
     env:
       PGUSER: peertube

@@ -1,3 +1,7 @@
 data/
 db/
 redis/
+
+# Instance data and secrets: never commit them
+docker-volume/
+.env

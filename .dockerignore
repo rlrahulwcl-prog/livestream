@@ -7,6 +7,8 @@ support/nginx
 support/systemd
 support/docker/*/Dockerfile.*
 support/docker/*/*.yml
+support/docker/*/.env
+support/docker/*/docker-volume
 storage
 node_modules
 client/node_modules
