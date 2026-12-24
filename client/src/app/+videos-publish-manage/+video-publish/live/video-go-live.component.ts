@@ -102,6 +102,7 @@ export class VideoGoLiveComponent implements OnInit, AfterViewInit, CanComponent
       saveReplay: this.isReplayAllowed() && serverConfig.defaults.live.saveReplay,
       replaySettings: { privacy: this.highestPrivacy() },
       combineReplays: this.firstStepPermanentLive,
+      previewBeforeLive: true,
       schedules: [],
       user: this.authService.getUser()
     })

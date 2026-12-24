@@ -2,7 +2,15 @@ import { catchError } from 'rxjs/operators'
 import { HttpClient, HttpParams } from '@angular/common/http'
 import { Injectable, inject } from '@angular/core'
 import { RestExtractor } from '@app/core'
-import { LiveVideo, LiveVideoCreate, LiveVideoSession, LiveVideoUpdate, ResultList, VideoCreateResult } from '@peertube/peertube-models'
+import {
+  LiveVideo,
+  LiveVideoCreate,
+  LiveVideoPreview,
+  LiveVideoSession,
+  LiveVideoUpdate,
+  ResultList,
+  VideoCreateResult
+} from '@peertube/peertube-models'
 import { environment } from '../../../environments/environment'
 import { VideoService } from '../shared-main/video/video.service'
 import { VideoPasswordService } from '../shared-main/video/video-password.service'
@@ -47,6 +55,33 @@ export class LiveVideoService {
       .put(LiveVideoService.BASE_VIDEO_LIVE_URL + videoId, liveUpdate)
       .pipe(catchError(err => this.restExtractor.handleError(err)))
   }
+
+  // ---------------------------------------------------------------------------
+
+  getPreview (videoId: number | string) {
+    return this.authHttp
+      .get<LiveVideoPreview>(LiveVideoService.BASE_VIDEO_LIVE_URL + videoId + '/preview')
+      .pipe(catchError(err => this.restExtractor.handleError(err)))
+  }
+
+  getPreviewPlaylistUrl (videoUUID: string) {
+    return LiveVideoService.BASE_VIDEO_LIVE_URL + videoUUID + '/preview/files/master.m3u8'
+  }
+
+  // Make the stream in preview visible by viewers
+  goLiveFromPreview (videoId: number | string) {
+    return this.authHttp
+      .post(LiveVideoService.BASE_VIDEO_LIVE_URL + videoId + '/go-live', {})
+      .pipe(catchError(err => this.restExtractor.handleError(err)))
+  }
+
+  backToPreview (videoId: number | string) {
+    return this.authHttp
+      .post(LiveVideoService.BASE_VIDEO_LIVE_URL + videoId + '/back-to-preview', {})
+      .pipe(catchError(err => this.restExtractor.handleError(err)))
+  }
+
+  // ---------------------------------------------------------------------------
 
   // Combine the recordings of a permanent live into a single replay
   finishLive (videoId: number | string) {

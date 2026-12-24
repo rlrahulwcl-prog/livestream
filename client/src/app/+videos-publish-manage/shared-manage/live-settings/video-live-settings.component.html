@@ -33,6 +33,10 @@
       <my-live-combined-replay [video]="videoEdit.getVideoAttributes()" [ended]="false" (finished)="onLiveFinished()"></my-live-combined-replay>
     }
 
+    @if (videoEdit.getVideoAttributes().uuid) {
+      <my-live-preview class="d-block mb-4" [videoUUID]="videoEdit.getVideoAttributes().uuid"></my-live-preview>
+    }
+
     <div class="form-columns reverse" [ngClass]="{ disabled: isStreaming() }">
       <div>
         @if (getLive().rtmpUrl) {
@@ -92,6 +96,18 @@
               You can stream multiple times in a permanent/recurring live. If you enable replays, they can be saved as separate videos or combined into a single video
             </span>
           </div>
+        </div>
+
+        <div class="form-group">
+          <my-peertube-checkbox inputName="liveVideoPreviewBeforeLive" formControlName="previewBeforeLive">
+            <ng-template ptTemplate="label">
+              <ng-container i18n>Preview before going live</ng-container>
+            </ng-template>
+
+            <ng-container ngProjectAs="description">
+              <span i18n>When you start streaming, only the owner of the live sees the stream. Viewers see it once the owner clicks on "Go live"</span>
+            </ng-container>
+          </my-peertube-checkbox>
         </div>
 
         @if (isDvrEnabledByInstance()) {

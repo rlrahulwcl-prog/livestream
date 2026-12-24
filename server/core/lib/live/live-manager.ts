@@ -7,7 +7,7 @@ import {
   hasAudioStream,
   hasVideoStream
 } from '@peertube/peertube-ffmpeg'
-import { LiveVideoError, LiveVideoErrorType, VideoResolution, VideoState } from '@peertube/peertube-models'
+import { LiveVideoError, LiveVideoErrorType, LiveVideoPreview, LiveVideoPreviewStatus, VideoResolution, VideoState } from '@peertube/peertube-models'
 import { retryTransactionWrapper, runTransaction } from '@server/helpers/database-utils.js'
 import { createLogger } from '@server/helpers/logger.js'
 import { CONFIG, registerConfigChangedHandler } from '@server/initializers/config.js'
@@ -20,7 +20,7 @@ import { VideoLiveSessionModel } from '@server/models/video/video-live-session.j
 import { VideoLiveModel } from '@server/models/video/video-live.js'
 import { VideoStreamingPlaylistModel } from '@server/models/video/video-streaming-playlist.js'
 import { VideoModel } from '@server/models/video/video.js'
-import { MUser, MVideo, MVideoLiveVideo, MVideoLiveVideoWithSetting } from '@server/types/models/index.js'
+import { MUser, MVideo, MVideoLive, MVideoLiveVideo, MVideoLiveVideoWithSetting } from '@server/types/models/index.js'
 import { FfprobeData } from 'fluent-ffmpeg'
 import { pathExists } from 'fs-extra/esm'
 import { readFile, readdir } from 'fs/promises'
@@ -41,7 +41,7 @@ import { computeResolutionsToTranscode } from '../transcoding/transcoding-resolu
 import { isUserQuotaValid } from '../user.js'
 import { LiveQuotaStore } from './live-quota-store.js'
 import { cleanupAndDestroyPermanentLive, getLiveSegmentTime, lockLiveFiles, removeLiveDirectoriesOfDeletedVideo } from './live-utils.js'
-import { MuxingSession } from './shared/index.js'
+import { MuxingSession, PreviewSession } from './shared/index.js'
 
 const logger = createLogger('live')
 
@@ -58,6 +58,24 @@ const config = {
   }
 }
 
+type LiveInput = {
+  fps: number
+  bitrate: number
+  ratio: number
+
+  inputResolution: number
+  allResolutions: number[]
+
+  hasAudio: boolean
+  hasVideo: boolean
+  probe: FfprobeData
+}
+
+type LiveInputUrls = {
+  inputLocalUrl: string
+  inputPublicUrl: string
+}
+
 class LiveManager {
   private static instance: LiveManager
 
@@ -67,6 +85,13 @@ class LiveManager {
   // Video UUID -> cleanup of its current/last muxing session, or end of the setup of its current session
   // A permanent live can be streamed again before the previous session finished to write its files on disk
   private readonly sessionCleanups = new Map<string, { sessionId: string, cleanup: Promise<void> }>()
+
+  // Video UUID -> stream only visible by the owner of the live, that didn't go live yet
+  // The RTMP session also owns the video in videoSessions
+  private readonly previews = new Map<string, { session: PreviewSession, input: LiveInput, urls: LiveInputUrls }>()
+
+  // Video UUID -> RTMP session that will be previewed when its live is cleaned up
+  private readonly returnsToPreview = new Map<string, { sessionId: string, input: LiveInput, urls: LiveInputUrls }>()
 
   private rtmpServer: Server
   private rtmpsServer: ServerTLS
@@ -102,6 +127,8 @@ class LiveManager {
     events.on('donePublish', (sessionId: string) => {
       logger.withContext([ sessionId ], () => {
         logger.info('Live session ended.', { sessionId })
+
+        this.stopPreviewOfSession(sessionId)
 
         // The live is still being set up: release its video now, so the publisher can reconnect immediately
         // The setup will stop by itself
@@ -257,9 +284,179 @@ class LiveManager {
     return this.getContext().sessions.has(sessionId)
   }
 
+  // Previews don't use the files of the live, so they are not considered as sessions
   hasSessionOfVideo (videoUUID: string) {
-    return this.videoSessions.has(videoUUID)
+    return this.videoSessions.has(videoUUID) && !this.previews.has(videoUUID)
   }
+
+  // ---------------------------------------------------------------------------
+  // Preview
+  // ---------------------------------------------------------------------------
+
+  async getPreviewInformation (video: MVideo, videoLive: MVideoLive): Promise<LiveVideoPreview> {
+    const preview = this.previews.get(video.uuid)
+
+    return {
+      permanentLive: videoLive.permanentLive,
+      previewBeforeLive: videoLive.previewBeforeLive,
+      onAir: videoLive.onAir,
+      status: this.getPreviewStatus(video, videoLive),
+      playable: await preview?.session.isPlayable() ?? false,
+      failed: preview?.session.hasFailed() ?? false
+    }
+  }
+
+  private getPreviewStatus (video: MVideo, videoLive: MVideoLive): LiveVideoPreviewStatus {
+    if (this.previews.has(video.uuid)) return 'preview'
+    if (this.returnsToPreview.has(video.uuid)) return 'starting-preview'
+    if (!this.videoSessions.has(video.uuid)) return 'offline'
+    if (video.state === VideoState.PUBLISHED) return 'live'
+
+    return videoLive.isInPreviewMode()
+      ? 'starting-preview'
+      : 'going-live'
+  }
+
+  // Returns undefined if the user cannot see the preview
+  getPreviewDirectory (videoUUID: string, userId: number) {
+    const session = this.previews.get(videoUUID)?.session
+    if (session?.ownerUserId !== userId) return undefined
+
+    return session.getDirectory()
+  }
+
+  // Start the live from now, with the stream that is being previewed
+  // Returns false if there is no preview, or if the live cannot be streamed anymore
+  async goLiveFromPreview (videoUUID: string) {
+    const preview = this.previews.get(videoUUID)
+    if (!preview) return false
+
+    // Settings may have changed since the beginning of the preview
+    const videoLive = await VideoLiveModel.loadByStreamKey(preview.session.streamKey)
+    if (!videoLive || videoLive.Video.isBlacklisted()) return false
+
+    const user = await UserModel.loadByLiveId(videoLive.id)
+
+    // Before starting the live: if the stream is interrupted now, it has to go live when it comes back
+    await VideoLiveModel.setOnAir(videoLive.id, true)
+    videoLive.onAir = true
+
+    // The stream was interrupted, or the live is already starting
+    if (this.previews.get(videoUUID) !== preview) return true
+
+    this.previews.delete(videoUUID)
+    preview.session.stop()
+
+    const { sessionId } = preview.session
+
+    logger.info('Going live from the preview of video %s.', videoUUID)
+
+    // Don't wait for the start of the live
+    this.startLive({ sessionId, videoLive, user, input: preview.input, ...preview.urls })
+      .catch(err => {
+        logger.error('Cannot go live from the preview of video %s.', videoUUID, { err })
+
+        // The streaming software will reconnect
+        this.releaseSession(videoUUID, sessionId)
+      })
+
+    return true
+  }
+
+  // Hide the stream from viewers. The current live session is ended, and the stream is previewed if it's still running
+  async returnToPreview (videoLive: MVideoLive, videoUUID: string) {
+    await VideoLiveModel.setOnAir(videoLive.id, false)
+
+    if (this.previews.has(videoUUID)) return
+
+    const sessionId = this.videoSessions.get(videoUUID)
+    if (!sessionId) return
+
+    const muxingSession = this.muxingSessions.get(sessionId)
+
+    // The live is still being set up: close the connection, the streaming software will reconnect and be previewed
+    if (!muxingSession) {
+      await this.stopLocalSessionOfVideo({ videoUUID, error: null })
+      return
+    }
+
+    logger.info('Going back to preview for video %s.', videoUUID)
+
+    this.videoSessions.delete(videoUUID)
+    this.returnsToPreview.set(videoUUID, { sessionId, ...muxingSession.getInputInformation() })
+
+    try {
+      await this.saveEndingSession({ videoUUID, error: null })
+    } catch (err) {
+      logger.error('Cannot save ending session.', { err })
+    }
+
+    // Keep the RTMP session: the preview is started when the live is cleaned up
+    muxingSession.abort()
+  }
+
+  private async previewAfterLiveCleanup (videoUUID: string, sessionId: string) {
+    const options = this.returnsToPreview.get(videoUUID)
+    if (options?.sessionId !== sessionId) return
+
+    this.returnsToPreview.delete(videoUUID)
+
+    // The stream has been interrupted, or it has already been replaced by another one
+    if (!this.hasSession(sessionId)) return
+    if (this.videoSessions.has(videoUUID)) return this.abortSession(sessionId)
+
+    this.videoSessions.set(videoUUID, sessionId)
+
+    try {
+      const video = await VideoModel.load(videoUUID)
+      const videoLive = video
+        ? await VideoLiveModel.loadByVideoId(video.id)
+        : undefined
+
+      // Deleted, finished or changed in the meantime
+      // Close the connection, so a new one goes through all the checks we do when a stream starts
+      if (video?.state !== VideoState.WAITING_FOR_LIVE || !videoLive?.isInPreviewMode()) {
+        return this.releaseSession(videoUUID, sessionId)
+      }
+
+      const user = await UserModel.loadByLiveId(videoLive.id)
+      if (this.isSetupCancelled(videoUUID, sessionId)) return
+
+      this.startPreview({ sessionId, videoUUID, user, streamKey: videoLive.streamKey, input: options.input, urls: options.urls })
+    } catch (err) {
+      this.releaseSession(videoUUID, sessionId)
+
+      throw err
+    }
+  }
+
+  private startPreview (options: {
+    sessionId: string
+    videoUUID: string
+    streamKey: string
+    user: MUser
+    input: LiveInput
+    urls: LiveInputUrls
+  }) {
+    const { sessionId, videoUUID, streamKey, user, input, urls } = options
+
+    const session = new PreviewSession({ sessionId, videoUUID, streamKey, ownerUserId: user.id, inputLocalUrl: urls.inputLocalUrl })
+    this.previews.set(videoUUID, { session, input, urls })
+
+    session.run()
+      .catch(err => logger.error('Cannot run live preview of video %s.', videoUUID, { err }))
+  }
+
+  private stopPreviewOfSession (sessionId: string) {
+    for (const [ videoUUID, { session } ] of this.previews) {
+      if (session.sessionId !== sessionId) continue
+
+      this.previews.delete(videoUUID)
+      session.stop()
+    }
+  }
+
+  // ---------------------------------------------------------------------------
 
   // Live sessions only exist in the primary process, the one running the RTMP server
   // The other processes of the platform ask it to stop a session through Redis
@@ -351,6 +548,8 @@ class LiveManager {
   }
 
   private abortSession (sessionId: string) {
+    this.stopPreviewOfSession(sessionId)
+
     const session = this.getContext().sessions.get(sessionId)
     if (session) {
       session.stop()
@@ -404,6 +603,32 @@ class LiveManager {
 
       this.videoSessions.set(video.uuid, sessionId)
 
+      if (videoLive.isInPreviewMode()) {
+        const urls = { inputLocalUrl, inputPublicUrl }
+        const input = await this.probeLiveInput({ sessionId, video, inputLocalUrl })
+        if (!input) return
+
+        this.startPreview({ sessionId, videoUUID: video.uuid, user, streamKey, input, urls })
+        return
+      }
+
+      return this.startLive({ sessionId, videoLive, user, inputLocalUrl, inputPublicUrl })
+    })
+  }
+
+  // The RTMP session must own the video
+  private async startLive (
+    options: LiveInputUrls & {
+      sessionId: string
+      videoLive: MVideoLiveVideoWithSetting
+      user: MUser
+      input?: LiveInput // Probed if not provided
+    }
+  ) {
+    const { sessionId, videoLive, user, inputLocalUrl, inputPublicUrl } = options
+    const video = videoLive.Video
+
+    await logger.withContext([ video.uuid ], async () => {
       const previous = this.sessionCleanups.get(video.uuid)
 
       let endSetupCleanup: () => void
@@ -473,107 +698,103 @@ class LiveManager {
 
       if (this.isSetupCancelled(video.uuid, sessionId)) return
 
-      logger.debug('Probing live input of video %s', video.uuid)
+      const input = options.input ?? await this.probeLiveInput({ sessionId, video, inputLocalUrl })
+      if (!input) return
 
-      const now = Date.now()
-      let probe: FfprobeData
-
-      try {
-        probe = await ffprobePromise(inputLocalUrl)
-      } catch (err) {
-        // The error contains the input URL
-        if (typeof err?.message === 'string') err.message = redactRTMPStreamKeys(err.message)
-        logger.error('Cannot probe live input of video %s', video.uuid, { err })
-
-        return this.releaseSession(video.uuid, sessionId)
-      }
-
-      const [ { resolution, ratio }, fps, bitrate, hasAudio, hasVideo ] = await Promise.all([
-        getVideoStreamDimensionsInfo(inputLocalUrl, probe),
-        getVideoStreamFPS(inputLocalUrl, probe),
-        getVideoStreamBitrate(inputLocalUrl, probe),
-        hasAudioStream(inputLocalUrl, probe),
-        hasVideoStream(inputLocalUrl, probe)
-      ])
-
-      if (!hasAudio && !hasVideo) {
-        logger.warn('Not audio and video streams were found for video %s. Refusing stream of session %s.', video.uuid, sessionId)
-
-        return this.releaseSession(video.uuid, sessionId)
-      }
-
-      logger.info(
-        'Live input of video %s probing took %d ms (bitrate: %d, fps: %d, resolution: %d)',
-        video.uuid,
-        Date.now() - now,
-        bitrate,
-        fps,
-        resolution
-      )
-
-      const allResolutions = await Hooks.wrapObject(
-        this.buildAllResolutionsToTranscode(resolution, hasAudio),
-        'filter:transcoding.auto.resolutions-to-transcode.result',
-        { video }
-      )
-
-      if (!hasAudio && allResolutions.length === 1 && allResolutions[0] === VideoResolution.H_NOVIDEO) {
-        logger.warn(
-          'Cannot stream live to audio only because no video stream is available for video %s. Refusing stream of session %s.',
-          video.uuid,
-          sessionId
-        )
-
-        return this.releaseSession(video.uuid, sessionId)
-      }
-
-      if (this.isSetupCancelled(video.uuid, sessionId)) return
-
-      logger.info('Handling live video of original resolution %d.', resolution, { allResolutions })
-
-      return this.runMuxingSession({
-        sessionId,
-        videoLive,
-
-        user,
-
-        inputLocalUrl,
-        inputPublicUrl,
-
-        fps,
-        bitrate,
-        ratio,
-
-        inputResolution: resolution,
-        allResolutions,
-
-        hasAudio,
-        hasVideo,
-        probe
-      })
+      return this.runMuxingSession({ sessionId, videoLive, user, inputLocalUrl, inputPublicUrl, ...input })
     })
   }
 
-  private async runMuxingSession (options: {
+  // Returns undefined and releases the RTMP session if the live cannot be started with this input
+  private async probeLiveInput (options: {
     sessionId: string
-    videoLive: MVideoLiveVideoWithSetting
-
-    user: MUser
-
+    video: MVideo
     inputLocalUrl: string
-    inputPublicUrl: string
+  }): Promise<LiveInput | undefined> {
+    const { sessionId, video, inputLocalUrl } = options
 
-    fps: number
-    bitrate: number
-    ratio: number
+    logger.debug('Probing live input of video %s', video.uuid)
 
-    inputResolution: number
-    allResolutions: number[]
+    const now = Date.now()
+    let probe: FfprobeData
 
-    hasAudio: boolean
-    hasVideo: boolean
-    probe: FfprobeData
-  }) {
+    try {
+      probe = await ffprobePromise(inputLocalUrl)
+    } catch (err) {
+      // The error contains the input URL
+      if (typeof err?.message === 'string') err.message = redactRTMPStreamKeys(err.message)
+      logger.error('Cannot probe live input of video %s', video.uuid, { err })
+
+      this.releaseSession(video.uuid, sessionId)
+      return undefined
+    }
+
+    const [ { resolution, ratio }, fps, bitrate, hasAudio, hasVideo ] = await Promise.all([
+      getVideoStreamDimensionsInfo(inputLocalUrl, probe),
+      getVideoStreamFPS(inputLocalUrl, probe),
+      getVideoStreamBitrate(inputLocalUrl, probe),
+      hasAudioStream(inputLocalUrl, probe),
+      hasVideoStream(inputLocalUrl, probe)
+    ])
+
+    if (!hasAudio && !hasVideo) {
+      logger.warn('Not audio and video streams were found for video %s. Refusing stream of session %s.', video.uuid, sessionId)
+
+      this.releaseSession(video.uuid, sessionId)
+      return undefined
+    }
+
+    logger.info(
+      'Live input of video %s probing took %d ms (bitrate: %d, fps: %d, resolution: %d)',
+      video.uuid,
+      Date.now() - now,
+      bitrate,
+      fps,
+      resolution
+    )
+
+    const allResolutions = await Hooks.wrapObject(
+      this.buildAllResolutionsToTranscode(resolution, hasAudio),
+      'filter:transcoding.auto.resolutions-to-transcode.result',
+      { video }
+    )
+
+    if (!hasAudio && allResolutions.length === 1 && allResolutions[0] === VideoResolution.H_NOVIDEO) {
+      logger.warn(
+        'Cannot stream live to audio only because no video stream is available for video %s. Refusing stream of session %s.',
+        video.uuid,
+        sessionId
+      )
+
+      this.releaseSession(video.uuid, sessionId)
+      return undefined
+    }
+
+    if (this.isSetupCancelled(video.uuid, sessionId)) return undefined
+
+    logger.info('Handling live video of original resolution %d.', resolution, { allResolutions })
+
+    return {
+      fps,
+      bitrate,
+      ratio,
+
+      inputResolution: resolution,
+      allResolutions,
+
+      hasAudio,
+      hasVideo,
+      probe
+    }
+  }
+
+  private async runMuxingSession (
+    options: LiveInput & LiveInputUrls & {
+      sessionId: string
+      videoLive: MVideoLiveVideoWithSetting
+      user: MUser
+    }
+  ) {
     const { sessionId, videoLive, user, ratio, allResolutions } = options
     const videoUUID = videoLive.Video.uuid
 
@@ -666,6 +887,7 @@ class LiveManager {
       muxingSession.destroy()
 
       return this.onAfterMuxingCleanup({ videoUUID, liveSessionId: liveSession.id })
+        .then(() => this.previewAfterLiveCleanup(videoUUID, sessionId))
         .catch(err => logger.error('Error in end transmuxing.', { err }))
     })
 
@@ -682,6 +904,12 @@ class LiveManager {
 
         // Resolves the cleanup promise, so a new session of this permanent live is not blocked
         muxingSession.destroy()
+
+        // Its cleanup will never run, so don't wait for it to preview the stream
+        if (this.returnsToPreview.get(videoUUID)?.sessionId === sessionId) {
+          this.returnsToPreview.delete(videoUUID)
+          this.abortSession(sessionId)
+        }
 
         this.stopSessionOfVideo({
           videoUUID,
@@ -727,6 +955,10 @@ class LiveManager {
       live.Video = video
 
       await wait(getLiveSegmentTime(live.latencyMode) * 1000 * VIDEO_LIVE.EDGE_LIVE_DELAY_SEGMENTS_NOTIFICATION)
+
+      // The owner went back to preview: don't notify users of a live they cannot see
+      const refreshedLive = await VideoLiveModel.loadByVideoId(videoId)
+      if (!refreshedLive || (refreshedLive.isInPreviewMode() && live.onAir)) return
 
       scheduleVideoFederation({ video })
 

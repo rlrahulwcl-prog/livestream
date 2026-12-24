@@ -48,6 +48,18 @@ export class VideoLiveModel extends SequelizeModel<VideoLiveModel> {
   @Column
   declare combineReplays: boolean
 
+  // Streams are only visible by the owner of the live until they decide to go live
+  @AllowNull(false)
+  @Default(false)
+  @Column
+  declare previewBeforeLive: boolean
+
+  // Only used with `previewBeforeLive`: the owner went live, so next streams don't need to be previewed
+  @AllowNull(false)
+  @Default(false)
+  @Column
+  declare onAir: boolean
+
   @AllowNull(false)
   @Column
   declare latencyMode: LiveVideoLatencyModeType
@@ -185,6 +197,15 @@ export class VideoLiveModel extends SequelizeModel<VideoLiveModel> {
     return VideoLiveModel.findOne<MVideoLiveVideoWithSettingSchedules>(query)
   }
 
+  static async setOnAir (id: number, onAir: boolean) {
+    await VideoLiveModel.update({ onAir }, { where: { id } })
+  }
+
+  // The next stream must not be visible by viewers
+  isInPreviewMode () {
+    return this.previewBeforeLive && !this.onAir
+  }
+
   hasCombinedReplay () {
     return this.permanentLive && this.saveReplay && this.combineReplays
   }
@@ -193,13 +214,14 @@ export class VideoLiveModel extends SequelizeModel<VideoLiveModel> {
     canSeePrivateInformation: boolean
     isLocal: boolean
   }): LiveVideo {
-    let privateInformation: Pick<LiveVideo, 'rtmpUrl' | 'rtmpsUrl' | 'streamKey'> | {} = {}
+    let privateInformation: Pick<LiveVideo, 'rtmpUrl' | 'rtmpsUrl' | 'streamKey' | 'previewBeforeLive'> | {} = {}
 
     // If we don't have a stream key, it means this is a remote live so we don't specify the rtmp URL
     // We also display these private information only to the live owne/moderators
     if (this.streamKey && options.canSeePrivateInformation === true) {
       privateInformation = {
         streamKey: this.streamKey,
+        previewBeforeLive: this.previewBeforeLive,
 
         rtmpUrl: CONFIG.LIVE.RTMP.ENABLED
           ? WEBSERVER.RTMP_BASE_LIVE_URL

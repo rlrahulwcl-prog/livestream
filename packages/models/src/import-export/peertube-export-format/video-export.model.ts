@@ -42,6 +42,7 @@ export interface VideoExportJSON {
       saveReplay: boolean
       permanentLive: boolean
       combineReplays?: boolean
+      previewBeforeLive?: boolean
       latencyMode: LiveVideoLatencyModeType
       dvrWindow?: number
       streamKey: string

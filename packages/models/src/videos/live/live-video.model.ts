@@ -7,6 +7,9 @@ export interface LiveVideo {
   rtmpUrl?: string
   rtmpsUrl?: string
   streamKey?: string
+
+  // The stream is only visible by the owner until they click on "Go live"
+  previewBeforeLive?: boolean
   // End if owner
 
   saveReplay: boolean

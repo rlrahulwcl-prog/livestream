@@ -230,6 +230,7 @@ export class VideosImporter extends AbstractUserImporter<VideoExportJSON, Import
     if (!isBooleanValid(o.live.saveReplay) || CONFIG.LIVE.ALLOW_REPLAY !== true) o.live.saveReplay = false
 
     if (!isBooleanValid(o.live.combineReplays)) o.live.combineReplays = false
+    if (!isBooleanValid(o.live.previewBeforeLive)) o.live.previewBeforeLive = false
 
     if (o.live.saveReplay) {
       if (!isVideoReplayPrivacyValid(o.live.replaySettings?.privacy)) return false

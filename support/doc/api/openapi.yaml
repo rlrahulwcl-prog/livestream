@@ -4708,6 +4708,9 @@ paths:
                 combineReplays:
                   description: Permanent lives only. Publish a single replay for all the sessions when the live is finished, instead of a replay per session
                   type: boolean
+                previewBeforeLive:
+                  description: Streams are only visible by the owner of the live, until they decide to go live
+                  type: boolean
                 latencyMode:
                   description: User can select live latency mode if enabled by the instance
                   allOf:
@@ -4882,6 +4885,88 @@ paths:
           description: the user cannot manage this live
         '409':
           description: the live is still streaming
+  /api/v1/videos/live/{id}/preview:
+    get:
+      summary: Get the preview information of a live
+      operationId: getLivePreview
+      description: >
+        Know if a stream is being previewed. Only available to the owner of the live
+      security:
+        - OAuth2: []
+      tags:
+        - Live Videos
+      parameters:
+        - $ref: '#/components/parameters/idOrUUID'
+      responses:
+        '200':
+          description: successful operation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LiveVideoPreview'
+        '403':
+          description: the user is not the owner of this live
+  /api/v1/videos/live/{id}/preview/files/{filename}:
+    get:
+      summary: Get a HLS file of the preview of a live
+      operationId: getLivePreviewFile
+      description: >
+        Only available to the owner of the live, while the status of the preview is `preview`. The live id must be an UUID
+      security:
+        - OAuth2: []
+      tags:
+        - Live Videos
+      parameters:
+        - $ref: '#/components/parameters/idOrUUID'
+        - name: filename
+          in: path
+          required: true
+          description: '`master.m3u8`, or a file referenced by this playlist'
+          schema:
+            type: string
+      responses:
+        '200':
+          description: successful operation
+        '404':
+          description: there is no preview, or the user is not the owner of this live
+  /api/v1/videos/live/{id}/go-live:
+    post:
+      summary: Go live
+      operationId: goLiveFromPreview
+      description: >
+        Make the stream that is being previewed visible by viewers from now. What was streamed before is not in the live nor in its replay. Only available to the owner of the live
+      security:
+        - OAuth2: []
+      tags:
+        - Live Videos
+      parameters:
+        - $ref: '#/components/parameters/idOrUUID'
+      responses:
+        '204':
+          description: successful operation, the live is starting
+        '403':
+          description: the user is not the owner of this live
+        '409':
+          description: there is no stream in preview
+  /api/v1/videos/live/{id}/back-to-preview:
+    post:
+      summary: Go back to preview
+      operationId: returnToLivePreview
+      description: >
+        Hide the current and the next streams of a permanent live from viewers. Only available to the owner of the live
+      security:
+        - OAuth2: []
+      tags:
+        - Live Videos
+      parameters:
+        - $ref: '#/components/parameters/idOrUUID'
+      responses:
+        '204':
+          description: successful operation
+        '400':
+          description: the live is not permanent, is finished or does not have `previewBeforeLive` enabled
+        '403':
+          description: the user is not the owner of this live
   /api/v1/videos/{id}/live-session:
     get:
       summary: Get live session of a replay
@@ -15317,6 +15402,9 @@ components:
         combineReplays:
           description: Permanent lives only. Publish a single replay for all the sessions when the live is finished, instead of a replay per session
           type: boolean
+        previewBeforeLive:
+          description: Streams are only visible by the owner of the live, until they decide to go live
+          type: boolean
         latencyMode:
           description: User can select live latency mode if enabled by the instance
           allOf:
@@ -15350,6 +15438,9 @@ components:
         combineReplays:
           description: Permanent lives only. Publish a single replay for all the sessions when the live is finished, instead of a replay per session
           type: boolean
+        previewBeforeLive:
+          description: Streams are only visible by the owner of the live, until they decide to go live. Included in the response if an appropriate token is provided
+          type: boolean
         latencyMode:
           description: User can select live latency mode if enabled by the instance
           allOf:
@@ -15364,6 +15455,30 @@ components:
           maxItems: 10
           items:
             $ref: '#/components/schemas/LiveSchedule'
+
+    LiveVideoPreview:
+      properties:
+        permanentLive:
+          type: boolean
+        previewBeforeLive:
+          type: boolean
+        onAir:
+          type: boolean
+          description: The owner went live, so the next streams are directly visible by viewers until the owner goes back to preview
+        status:
+          type: string
+          enum:
+            - offline
+            - starting-preview
+            - preview
+            - going-live
+            - live
+        playable:
+          type: boolean
+          description: The preview playlist can be played
+        failed:
+          type: boolean
+          description: The preview could not be generated. The owner can still go live
 
     LiveVideoDVRWindow:
       type: integer

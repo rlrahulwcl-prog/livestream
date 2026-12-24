@@ -226,6 +226,26 @@ class MuxingSession extends TypedEventEmitter<MuxingSessionEvents> {
     await this.transcodingWrapper.run()
   }
 
+  // To be able to use the same input after this session
+  getInputInformation () {
+    return {
+      input: {
+        fps: this.fps,
+        bitrate: this.bitrate,
+        ratio: this.ratio,
+        inputResolution: this.inputResolution,
+        allResolutions: this.allResolutions,
+        hasAudio: this.hasAudio,
+        hasVideo: this.hasVideo,
+        probe: this.probe
+      },
+      urls: {
+        inputLocalUrl: this.inputLocalUrl,
+        inputPublicUrl: this.inputPublicUrl
+      }
+    }
+  }
+
   abort () {
     if (this.aborted) return
     this.aborted = true
