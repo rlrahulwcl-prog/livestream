@@ -234,7 +234,7 @@ export class VideoLiveSessionModel extends SequelizeModel<VideoLiveSessionModel>
     })
   }
 
-  // Lives that are not streaming, and whose recordings have been waiting for too long
+  // Lives that are not streaming (they may be finished if a previous attempt failed), and whose recordings have been waiting for too long
   static async listLiveIdsWithOutdatedPendingReplays (delayMs: number) {
     const sessions = await VideoLiveSessionModel.findAll({
       attributes: [ 'id', 'liveVideoId', 'updatedAt' ],
@@ -248,7 +248,7 @@ export class VideoLiveSessionModel extends SequelizeModel<VideoLiveSessionModel>
           model: VideoModel.unscoped(),
           as: 'LiveVideo',
           required: true,
-          where: { state: VideoState.WAITING_FOR_LIVE }
+          where: { state: [ VideoState.WAITING_FOR_LIVE, VideoState.LIVE_ENDED ] }
         }
       ]
     })

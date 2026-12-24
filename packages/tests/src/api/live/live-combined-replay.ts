@@ -2,7 +2,7 @@
 
 import { wait } from '@peertube/peertube-core-utils'
 import { ffprobePromise } from '@peertube/peertube-ffmpeg'
-import { HttpStatusCode, LiveVideoSession, VideoPrivacy } from '@peertube/peertube-models'
+import { HttpStatusCode, LiveVideoSession, VideoPrivacy, VideoState, VideoStateType } from '@peertube/peertube-models'
 import {
   ConfigCommand,
   PeerTubeServer,
@@ -14,6 +14,7 @@ import {
   waitJobs
 } from '@peertube/peertube-server-commands'
 import { checkLiveCleanup } from '@tests/shared/live.js'
+import { SQLCommand } from '@tests/shared/sql-command.js'
 import { expect } from 'chai'
 import { readdir } from 'fs/promises'
 import { join } from 'path'
@@ -50,6 +51,10 @@ describe('Combined replay of a permanent live', function () {
     const { data } = await server.live.listSessions({ videoId })
 
     return data
+  }
+
+  async function checkState (videoId: string, state: VideoStateType) {
+    expect((await server.videos.getWithToken({ id: videoId })).state.id).to.equal(state)
   }
 
   async function countReplays () {
@@ -161,22 +166,79 @@ describe('Combined replay of a permanent live', function () {
       await checkLiveCleanup({ server, videoUUID: liveUUID, permanent: true })
     })
 
+    it('Should have ended the live', async function () {
+      await checkState(liveUUID, VideoState.LIVE_ENDED)
+    })
+
     it('Should not finish the live twice', async function () {
       await server.live.finish({ videoId: liveUUID, expectedStatus: HttpStatusCode.BAD_REQUEST_400 })
     })
 
-    it('Should stream again in the live and create another replay', async function () {
-      this.timeout(120000)
+    it('Should not be able to stream again in the live', async function () {
+      this.timeout(60000)
 
-      await streamSession(liveUUID)
-      await server.live.finish({ videoId: liveUUID })
+      await server.live.runAndTestStreamError({ videoId: liveUUID, shouldHaveError: true })
       await waitJobs([ server ])
 
-      const sessions = await listSessions(liveUUID)
-      expect(sessions).to.have.lengthOf(3)
+      await checkState(liveUUID, VideoState.LIVE_ENDED)
+      expect(await listSessions(liveUUID)).to.have.lengthOf(2)
+      expect(await countReplays()).to.equal(1)
+    })
 
-      expect(new Set(sessions.map(s => s.replayVideo.uuid)).size).to.equal(2)
-      expect(await countReplays()).to.equal(2)
+    it('Should not finish a live that is streaming', async function () {
+      this.timeout(120000)
+
+      const videoId = await createLive()
+      const ffmpegCommand = await server.live.sendRTMPStreamInVideo({ videoId })
+      await server.live.waitUntilPublished({ videoId })
+
+      await server.live.finish({ videoId, expectedStatus: HttpStatusCode.CONFLICT_409 })
+      await checkState(videoId, VideoState.PUBLISHED)
+
+      await stopFfmpeg(ffmpegCommand)
+      await server.live.waitUntilWaiting({ videoId })
+    })
+
+    it('Should finish a live while a stream is starting', async function () {
+      this.timeout(120000)
+
+      for (const delay of [ 200, 1000, 2000 ]) {
+        const videoId = await createLive()
+        const ffmpegCommand = await server.live.sendRTMPStreamInVideo({ videoId })
+        // Handle the error: the server closes the connection
+        ffmpegCommand.on('error', () => {})
+
+        await wait(delay)
+        await server.live.finish({ videoId })
+        await checkState(videoId, VideoState.LIVE_ENDED)
+
+        // The live must not be published or reopened by the session that was starting
+        await wait(10000)
+        await checkState(videoId, VideoState.LIVE_ENDED)
+
+        await stopFfmpeg(ffmpegCommand)
+      }
+    })
+
+    it('Should try again to combine the recordings of a finished live', async function () {
+      this.timeout(120000)
+
+      const videoId = await createLive()
+      await streamSession(videoId)
+      await waitJobs([ server ])
+
+      const recordedSeconds = await getRecordedSeconds(videoId, 1)
+
+      // Same state than a finished live whose job failed
+      const sqlCommand = new SQLCommand(server)
+      await sqlCommand.setVideoField(videoId, 'state', VideoState.LIVE_ENDED + '')
+      await sqlCommand.cleanup()
+
+      await server.live.finish({ videoId })
+      await waitJobs([ server ])
+
+      await checkCombinedReplay({ sessions: await listSessions(videoId), resolutions: [ 720 ], recordedSeconds })
+      await checkState(videoId, VideoState.LIVE_ENDED)
     })
   })
 
@@ -237,10 +299,12 @@ describe('Combined replay of a permanent live', function () {
       await checkLiveCleanup({ server, videoUUID: liveUUID, permanent: true, deleted: true })
     })
 
+    let liveUUID: string
+
     it('Should automatically combine the recordings after a delay', async function () {
       this.timeout(240000)
 
-      const liveUUID = await createLive()
+      liveUUID = await createLive()
       await streamSession(liveUUID)
       await streamSession(liveUUID)
       await waitJobs([ server ])
@@ -256,6 +320,20 @@ describe('Combined replay of a permanent live', function () {
       await waitJobs([ server ])
 
       await checkCombinedReplay({ sessions: await listSessions(liveUUID), resolutions: [ 720, 240, 0 ], recordedSeconds })
+    })
+
+    it('Should keep the live open, and be able to finish it without recordings', async function () {
+      this.timeout(60000)
+
+      await checkState(liveUUID, VideoState.WAITING_FOR_LIVE)
+
+      const total = await countReplays()
+
+      await server.live.finish({ videoId: liveUUID })
+      await waitJobs([ server ])
+
+      await checkState(liveUUID, VideoState.LIVE_ENDED)
+      expect(await countReplays()).to.equal(total)
     })
   })
 

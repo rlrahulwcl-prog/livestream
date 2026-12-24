@@ -4864,8 +4864,9 @@ paths:
       summary: Finish a permanent live
       operationId: finishLive
       description: >
-        Combine the recordings of the sessions of a permanent live into a single replay. Only available if `combineReplays` is enabled in the live.
-        The live can still be used to stream again: next sessions will be part of another replay
+        End a permanent live and combine the recordings of its sessions into a single replay. Only available if `combineReplays` is enabled in the live.
+        This cannot be undone: the state of the live becomes `Live ended` and its stream key is not accepted anymore.
+        If the replay could not be created, this endpoint can be called again to retry
       security:
         - OAuth2: []
       tags:
@@ -4874,9 +4875,9 @@ paths:
         - $ref: '#/components/parameters/idOrUUID'
       responses:
         '204':
-          description: successful operation, the replay will be created asynchronously
+          description: successful operation, the replay will be created asynchronously if the live has recordings
         '400':
-          description: the live does not have recordings to combine
+          description: the live does not combine its replays or is already finished
         '403':
           description: the user cannot manage this live
         '409':

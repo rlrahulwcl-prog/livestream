@@ -1405,6 +1405,16 @@ export class VideoModel extends SequelizeModel<VideoModel> {
     return VideoModel.getAvailableForApi(queryOptions, options.countVideos)
   }
 
+  // Atomic, so we never end a live that has just started streaming
+  static async endWaitingLive (id: number) {
+    const [ updated ] = await VideoModel.update(
+      { state: VideoState.LIVE_ENDED },
+      { where: { id, isLive: true, remote: false, state: VideoState.WAITING_FOR_LIVE } }
+    )
+
+    return updated !== 0
+  }
+
   static countLives (options: {
     remote: boolean
     mode: 'published' | 'not-ended'

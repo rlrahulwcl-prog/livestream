@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, inject, input, OnDestroy, OnInit } from '@angular/core'
+import { ChangeDetectionStrategy, Component, inject, input, OnDestroy, OnInit, output } from '@angular/core'
 import { ConfirmService, Notifier, PeerTubeSocket } from '@app/core'
 import { AlertComponent } from '@app/shared/shared-main/common/alert.component'
 import { Video } from '@app/shared/shared-main/video/video.model'
@@ -20,6 +20,10 @@ export class LiveCombinedReplayComponent implements OnInit, OnDestroy {
   private peertubeSocket = inject(PeerTubeSocket)
 
   readonly video = input.required<Pick<Video, 'id' | 'name'>>()
+
+  readonly ended = input.required<boolean>()
+
+  readonly finished = output()
 
   finishing = false
 
@@ -50,6 +54,11 @@ export class LiveCombinedReplayComponent implements OnInit, OnDestroy {
     return this.sessions.filter(s => s.combineState === 'waiting').length
   }
 
+  // A live that never streamed can just be deleted
+  canFinish () {
+    return !this.ended() && this.sessions.length !== 0
+  }
+
   isProcessing () {
     return this.sessions.some(s => s.combineState === 'processing')
   }
@@ -60,10 +69,22 @@ export class LiveCombinedReplayComponent implements OnInit, OnDestroy {
 
   async finishLive () {
     const res = await this.confirmService.confirm(
-      $localize`Your recordings will be published as a single video. If you stream again in this live, it will be part of another video.`,
+      // eslint-disable-next-line max-len
+      $localize`The live will end permanently: you will not be able to stream in it again and its stream key will stop working. If you are only taking a break, do not finish the live.`,
       $localize`Finish live`
     )
     if (res === false) return
+
+    this.sendFinish()
+  }
+
+  // The live is finished but its video could not be created
+  retryVideoCreation () {
+    this.sendFinish()
+  }
+
+  private sendFinish () {
+    const hasRecordings = this.countWaiting() !== 0
 
     this.finishing = true
 
@@ -71,9 +92,16 @@ export class LiveCombinedReplayComponent implements OnInit, OnDestroy {
       .subscribe({
         next: () => {
           this.finishing = false
-          this.notifier.success($localize`Live finished: your video is being created.`)
+
+          this.notifier.success(
+            hasRecordings
+              ? $localize`Live finished: your video is being created.`
+              : $localize`Live finished.`
+          )
 
           this.loadSessions()
+
+          if (!this.ended()) this.finished.emit()
         },
 
         error: err => {

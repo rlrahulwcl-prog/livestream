@@ -276,15 +276,24 @@ export const videoLiveFinishValidator = [
       })
     ) return
 
+    if (!res.locals.videoLive.hasCombinedReplay()) {
+      return res.fail({ message: req.t('Only permanent lives that combine their replays can be finished') })
+    }
+
+    if (video.state === VideoState.LIVE_ENDED) {
+      // Allow to try again if the recordings could not be combined
+      if (await VideoLiveSessionModel.countPendingReplays(video.id) === 0) {
+        return res.fail({ message: req.t('This live is already finished') })
+      }
+
+      return next()
+    }
+
     if (video.state !== VideoState.WAITING_FOR_LIVE) {
       return res.fail({
         status: HttpStatusCode.CONFLICT_409,
         message: req.t('Cannot finish a live that is still streaming')
       })
-    }
-
-    if (await VideoLiveSessionModel.countPendingReplays(video.id) === 0) {
-      return res.fail({ message: req.t('This live does not have recordings to combine') })
     }
 
     return next()

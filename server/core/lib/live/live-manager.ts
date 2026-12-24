@@ -703,6 +703,14 @@ class LiveManager {
     try {
       const video = await VideoModel.loadFull(videoId)
 
+      // The permanent live has been finished by its owner while this session was starting
+      if (video.state === VideoState.LIVE_ENDED) {
+        logger.info('Live %s is finished, stopping its new session.', video.url)
+
+        await this.stopSessionOfVideo({ videoUUID: video.uuid, error: null })
+        return
+      }
+
       logger.info('Will publish and federate live %s.', video.url)
 
       video.state = VideoState.PUBLISHED
@@ -806,7 +814,8 @@ class LiveManager {
           : VIDEO_LIVE.CLEANUP_DELAY
       })
 
-      fullVideo.state = live.permanentLive
+      // Don't reopen a permanent live that has been finished by its owner while this session was starting
+      fullVideo.state = live.permanentLive && fullVideo.state !== VideoState.LIVE_ENDED
         ? VideoState.WAITING_FOR_LIVE
         : VideoState.LIVE_ENDED
 

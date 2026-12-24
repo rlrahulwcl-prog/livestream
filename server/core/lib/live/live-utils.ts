@@ -43,7 +43,7 @@ export async function lockLiveFiles (videoUUID: string) {
 export async function cleanupAndDestroyPermanentLive (video: MVideo, streamingPlaylist: MStreamingPlaylist) {
   const cleaned = await cleanupTMPLiveFiles(video, streamingPlaylist)
 
-  if (video.state === VideoState.WAITING_FOR_LIVE) {
+  if (video.state === VideoState.WAITING_FOR_LIVE || video.state === VideoState.LIVE_ENDED) {
     // Try to delete local filesystem empty paths
     // Object storage doesn't have the concept of directories so we don't need to duplicate the logic here
     try {

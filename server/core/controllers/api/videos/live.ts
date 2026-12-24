@@ -16,7 +16,7 @@ import { getVideoThumbnailFile } from '@server/helpers/video.js'
 import { ASSETS_PATH, MIMETYPES } from '@server/initializers/constants.js'
 import { scheduleVideoFederation } from '@server/lib/activitypub/videos/index.js'
 import { auditLog, buildVideoAuditEntity, buildVideoLiveAuditEntity, getAuditActorFromRes } from '@server/lib/audit-log/index.js'
-import { combinePendingReplays } from '@server/lib/live/live-combined-replay.js'
+import { finishPermanentLive } from '@server/lib/live/live-combined-replay.js'
 import { LocalVideoCreator } from '@server/lib/local-video-creator.js'
 import { Hooks } from '@server/lib/plugins/hooks.js'
 import { checkCanManageVideo } from '@server/middlewares/validators/shared/videos.js'
@@ -144,7 +144,15 @@ async function listLiveVideoSessions (req: express.Request, res: express.Respons
 async function finishLiveVideo (req: express.Request, res: express.Response) {
   const video = res.locals.videoFull
 
-  await logger.withContext([ video.uuid ], () => combinePendingReplays(video))
+  const finished = await logger.withContext([ video.uuid ], () => finishPermanentLive(video))
+
+  // The stream started after the validation of the request
+  if (!finished) {
+    return res.fail({
+      status: HttpStatusCode.CONFLICT_409,
+      message: req.t('Cannot finish a live that is still streaming')
+    })
+  }
 
   return res.status(HttpStatusCode.NO_CONTENT_204).end()
 }
