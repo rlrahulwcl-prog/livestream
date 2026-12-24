@@ -6,6 +6,7 @@ export interface LiveVideoUpdate {
   permanentLive?: boolean
   saveReplay?: boolean
   replaySettings?: { privacy: VideoPrivacyType }
+  combineReplays?: boolean
   latencyMode?: LiveVideoLatencyModeType
 
   dvrWindow?: number

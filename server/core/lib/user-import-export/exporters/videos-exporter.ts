@@ -225,6 +225,7 @@ export class VideosExporter extends AbstractUserExporter<VideoExportJSON> {
     return {
       saveReplay: live.saveReplay,
       permanentLive: live.permanentLive,
+      combineReplays: live.combineReplays,
       latencyMode: live.latencyMode,
       dvrWindow: live.dvrWindow,
       streamKey: live.streamKey,

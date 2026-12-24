@@ -16,6 +16,9 @@
         @if (session.replayVideo) {
           <a i18n [routerLink]="getVideoUrl(session.replayVideo)" target="_blank">Go to replay</a>
         }
+        @if (session.combineState === 'waiting') {
+          <span i18n>Recording saved for the combined replay</span>
+        }
         @if (isReplayBeingProcessed(session)) {
           <span i18n>Replay is being processed...</span>
         }

@@ -68,6 +68,7 @@ export class JobsComponent {
     'video-file-import',
     'video-files-lifecycle',
     'video-import',
+    'video-live-combine-replays',
     'video-live-ending',
     'video-redundancy',
     'video-studio-edition',

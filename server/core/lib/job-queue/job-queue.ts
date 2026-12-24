@@ -26,6 +26,7 @@ import {
   VideoFileImportPayload,
   VideoFilesLifecyclePayload,
   VideoImportPayload,
+  VideoLiveCombineReplaysPayload,
   VideoLiveEndingPayload,
   VideoRedundancyPayload,
   VideoStudioEditionPayload,
@@ -89,6 +90,7 @@ import { processVideoDuplicate } from './handlers/video-duplicate.js'
 import { processVideoFileImport } from './handlers/video-file-import.js'
 import { processVideoFilesLifecycle } from './handlers/video-files-lifecycle.js'
 import { processVideoImport } from './handlers/video-import.js'
+import { onVideoLiveCombineReplaysFailure, processVideoLiveCombineReplays } from './handlers/video-live-combine-replays.js'
 import { processVideoLiveEnding } from './handlers/video-live-ending.js'
 import { processVideosStats } from './handlers/video-stats.js'
 import { processVideoStudioEdition } from './handlers/video-studio-edition.js'
@@ -115,6 +117,7 @@ export type CreateJobTypeAndPayload =
   | { type: 'activitypub-refresher', payload: RefreshPayload }
   | { type: 'videos-stats', payload: {} }
   | { type: 'video-live-ending', payload: VideoLiveEndingPayload }
+  | { type: 'video-live-combine-replays', payload: VideoLiveCombineReplaysPayload }
   | { type: 'video-redundancy', payload: VideoRedundancyPayload }
   | { type: 'video-studio-edition', payload: VideoStudioEditionPayload }
   | { type: 'video-duplicate', payload: VideoDuplicatePayload }
@@ -166,6 +169,7 @@ const handlers: { [id in JobType]: (job: Job, signal?: AbortSignal) => Promise<a
   'video-file-import': processVideoFileImport,
   'video-files-lifecycle': processVideoFilesLifecycle,
   'video-import': processVideoImport,
+  'video-live-combine-replays': processVideoLiveCombineReplays,
   'video-live-ending': processVideoLiveEnding,
   'video-redundancy': processVideoRedundancy,
   'video-studio-edition': processVideoStudioEdition,
@@ -180,7 +184,8 @@ const handlers: { [id in JobType]: (job: Job, signal?: AbortSignal) => Promise<a
 
 const errorHandlers: { [id in JobType]?: (job: Job, err: any) => Promise<any> } = {
   'move-to-object-storage': onMoveToObjectStorageFailure,
-  'move-to-file-system': onMoveToFileSystemFailure
+  'move-to-file-system': onMoveToFileSystemFailure,
+  'video-live-combine-replays': onVideoLiveCombineReplaysFailure
 }
 
 const jobTypes: JobType[] = [
@@ -207,6 +212,7 @@ const jobTypes: JobType[] = [
   'video-file-import',
   'video-files-lifecycle',
   'video-import',
+  'video-live-combine-replays',
   'video-live-ending',
   'video-redundancy',
   'video-studio-edition',

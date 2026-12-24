@@ -771,15 +771,29 @@ class LiveManager {
         await liveSession.save()
       }
 
+      let replayDirectory = live.saveReplay
+        ? await this.findReplayDirectory(fullVideo)
+        : undefined
+
+      // Keep the recording until the live is finished, instead of creating a replay for this session
+      // Save it before updating the video state, so the live can be finished as soon as it's not streaming anymore
+      if (replayDirectory && live.hasCombinedReplay()) {
+        // Can be the directory of a previous session if this one failed before creating its own directory
+        if (!await VideoLiveSessionModel.hasPendingReplayDirectory(fullVideo.id, replayDirectory)) {
+          liveSession.pendingReplayDirectory = replayDirectory
+          await liveSession.save()
+        }
+
+        replayDirectory = undefined
+      }
+
       JobQueue.Instance.createJobAsync({
         type: 'video-live-ending',
         payload: {
           videoId: fullVideo.id,
           videoUUID: fullVideo.uuid,
 
-          replayDirectory: live.saveReplay
-            ? await this.findReplayDirectory(fullVideo)
-            : undefined,
+          replayDirectory,
 
           liveSessionId: liveSession.id,
           streamingPlaylistId: fullVideo.getHLSPlaylist()?.id,

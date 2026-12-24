@@ -28,6 +28,7 @@ import { TimeDurationFormatterPipe } from '../../../shared/shared-main/date/time
 import { I18nPrimengCalendarService } from '../common/i18n-primeng-calendar.service'
 import { VideoEdit } from '../common/video-edit.model'
 import { VideoManageController } from '../video-manage-controller.service'
+import { LiveCombinedReplayComponent } from './live-combined-replay.component'
 import { LiveDocumentationLinkComponent } from './live-documentation-link.component'
 import { LiveStreamInformationComponent } from './live-stream-information.component'
 
@@ -43,6 +44,7 @@ type Form = {
 
   saveReplay: FormControl<boolean>
   replayPrivacy: FormControl<VideoPrivacyType>
+  combineReplays: FormControl<boolean>
 
   schedules: FormArray<
     FormGroup<{
@@ -67,6 +69,7 @@ type Form = {
     InputTextComponent,
     DatePickerModule,
     PeertubeCheckboxComponent,
+    LiveCombinedReplayComponent,
     LiveDocumentationLinkComponent,
     AlertComponent,
     TimeDurationFormatterPipe,
@@ -154,7 +157,8 @@ export class VideoLiveSettingsComponent implements OnInit, OnDestroy {
         }
       },
       saveReplay: null,
-      replayPrivacy: null
+      replayPrivacy: null,
+      combineReplays: null
     }
 
     const {

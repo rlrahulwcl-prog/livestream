@@ -9,7 +9,7 @@ import {
   MVideoLiveWithSettingSchedules
 } from '@server/types/models/index.js'
 import { Transaction } from 'sequelize'
-import { AllowNull, BeforeDestroy, BelongsTo, Column, CreatedAt, ForeignKey, HasMany, Table, UpdatedAt } from 'sequelize-typescript'
+import { AllowNull, BeforeDestroy, BelongsTo, Column, CreatedAt, Default, ForeignKey, HasMany, Table, UpdatedAt } from 'sequelize-typescript'
 import { SequelizeModel } from '../shared/index.js'
 import { VideoBlacklistModel } from './video-blacklist.js'
 import { VideoLiveReplaySettingModel } from './video-live-replay-setting.js'
@@ -41,6 +41,12 @@ export class VideoLiveModel extends SequelizeModel<VideoLiveModel> {
   @AllowNull(false)
   @Column
   declare permanentLive: boolean
+
+  // Permanent lives only: publish a single replay for all the sessions, instead of a replay per session
+  @AllowNull(false)
+  @Default(false)
+  @Column
+  declare combineReplays: boolean
 
   @AllowNull(false)
   @Column
@@ -179,6 +185,10 @@ export class VideoLiveModel extends SequelizeModel<VideoLiveModel> {
     return VideoLiveModel.findOne<MVideoLiveVideoWithSettingSchedules>(query)
   }
 
+  hasCombinedReplay () {
+    return this.permanentLive && this.saveReplay && this.combineReplays
+  }
+
   toFormattedJSON (this: MVideoLiveWithSettingSchedules, options: {
     canSeePrivateInformation: boolean
     isLocal: boolean
@@ -209,6 +219,7 @@ export class VideoLiveModel extends SequelizeModel<VideoLiveModel> {
       ...privateInformation,
 
       permanentLive: this.permanentLive,
+      combineReplays: this.combineReplays,
       saveReplay: this.saveReplay,
       replaySettings,
       latencyMode: this.latencyMode,

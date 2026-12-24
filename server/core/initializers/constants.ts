@@ -68,7 +68,7 @@ import { buildInstanceHost, buildRemoteHttpScheme, buildRemoteWsScheme } from '.
 
 // ---------------------------------------------------------------------------
 
-export const LAST_MIGRATION_VERSION = 1220
+export const LAST_MIGRATION_VERSION = 1225
 
 // ---------------------------------------------------------------------------
 
@@ -275,6 +275,7 @@ export const JOB_ATTEMPTS: { [id in JobType]: number } = {
   'activitypub-refresher': 1,
   'video-redundancy': 1,
   'video-live-ending': 1,
+  'video-live-combine-replays': 3,
   'video-studio-edition': 1,
   'video-duplicate': 1,
   'video-files-lifecycle': 1,
@@ -309,6 +310,7 @@ export const JOB_CONCURRENCY: { [id in Exclude<JobType, 'video-transcoding' | 'v
   'activitypub-refresher': 1,
   'video-redundancy': 1,
   'video-live-ending': 10,
+  'video-live-combine-replays': 1, // It may have to re-encode the recordings
   'video-studio-edition': 1,
   'video-duplicate': 3,
   'video-files-lifecycle': 1, // Keep it to 1 so we don't delete/move many files at the same time
@@ -346,6 +348,7 @@ export const JOB_TTL: { [id in JobType]: number } = {
   'activitypub-refresher': 60000 * 10, // 10 minutes
   'video-redundancy': CONFIG.REDUNDANCY.VIDEOS.TIMEOUT,
   'video-live-ending': 1000 * 60 * 10, // 10 minutes
+  'video-live-combine-replays': 1000 * 3600 * 48, // 2 days, re-encoding the recordings could be long
   'generate-video-storyboard': 1000 * 3600 * 6, // 6 hours
   'manage-video-torrent': 1000 * 3600 * 3, // 3 hours
   'move-to-object-storage': 1000 * 60 * 60 * 3, // 3 hours
@@ -507,7 +510,8 @@ export const SCHEDULER_INTERVALS_MS = {
   BLOCKLIST_SUBSCRIPTIONS_SYNC: 60000 * 60, // 1 hour
   WATCHED_WORDS_SUBSCRIPTIONS_SYNC: 60000 * 60, // 1 hour
   REMOVE_OLD_USER_LOGIN_DEVICES: 60000 * 60 * 24, // 1 day
-  RUN_MIGRATION_SCRIPTS: 60000 * 60 * 12 // 12 hours
+  RUN_MIGRATION_SCRIPTS: 60000 * 60 * 12, // 12 hours
+  COMBINE_LIVE_REPLAYS: 60000 * 5 // 5 minutes
 }
 
 export const DATABASE_READ_REPLICAS = {
@@ -1462,6 +1466,10 @@ export const VIDEO_LIVE = {
   },
   SEGMENTS_LIST_SIZE: 15, // 15 maximum segments in live playlist
   REPLAY_DIRECTORY: 'replay',
+  // Combine the replays of a permanent live if its owner did not finish it and did not stream again during this delay
+  COMBINE_REPLAYS_DELAY: 1000 * 3600 * 12, // 12 hours
+  // The job was lost if the replays are still not combined after this delay: allow to create another one
+  COMBINE_REPLAYS_LOST_JOB_DELAY: 1000 * 3600 * 24 * 7, // 7 days
   EDGE_LIVE_DELAY_SEGMENTS_NOTIFICATION: 4,
   MAX_SOCKET_WAITING_DATA: 1024 * 1000 * 100, // 100MB
   RTMP: {
@@ -1683,10 +1691,13 @@ if (process.env.PRODUCTION_CONSTANTS !== 'true') {
     OTP.ATTEMPTS_WINDOW_MS = 5000
 
     VIDEO_LIVE.CLEANUP_DELAY = getIntEnv('PEERTUBE_TEST_CONSTANTS_VIDEO_LIVE_CLEANUP_DELAY') ?? 5000
+    VIDEO_LIVE.COMBINE_REPLAYS_DELAY = getIntEnv('PEERTUBE_TEST_CONSTANTS_VIDEO_LIVE_COMBINE_REPLAYS_DELAY') ??
+      VIDEO_LIVE.COMBINE_REPLAYS_DELAY
     VIDEO_LIVE.SEGMENT_TIME_SECONDS.DEFAULT_LATENCY = 2
     VIDEO_LIVE.SEGMENT_TIME_SECONDS.SMALL_LATENCY = 1
     VIDEO_LIVE.EDGE_LIVE_DELAY_SEGMENTS_NOTIFICATION = 1
 
+    SCHEDULER_INTERVALS_MS.COMBINE_LIVE_REPLAYS = 2000
     SCHEDULER_INTERVALS_MS.BLOCKLIST_SUBSCRIPTIONS_SYNC = 5000
     SCHEDULER_INTERVALS_MS.WATCHED_WORDS_SUBSCRIPTIONS_SYNC = 5000
 

@@ -123,9 +123,15 @@ export async function processVideoLiveEnding (job: Job) {
       } else if (permanentLive) {
         await saveReplayToExternalVideo({
           liveVideo: video,
-          liveSession,
+          liveSessions: [ liveSession ],
           publishedAt: payload.publishedAt,
-          replayDirectory
+
+          assignReplayFiles: replayVideo => assignReplayFilesToVideo({ video: replayVideo, replayDirectory }),
+
+          cleanupReplayFiles: async () => {
+            logger.info(`Removing replay directory ${replayDirectory}`)
+            await remove(replayDirectory)
+          }
         })
 
         await cleanupLiveAndFederate({ permanentLive, video, liveSession, streamingPlaylistId: payload.streamingPlaylistId })
@@ -148,22 +154,25 @@ export async function processVideoLiveEnding (job: Job) {
 // Private
 // ---------------------------------------------------------------------------
 
-async function saveReplayToExternalVideo (options: {
-  liveVideo: MVideoThumbnails
-  liveSession: MVideoLiveSession
+export async function saveReplayToExternalVideo (options: {
+  liveVideo: Pick<MVideo, 'id'>
+  liveSessions: MVideoLiveSession[] // Sessions included in the replay, sorted by date
   publishedAt: string
-  replayDirectory: string
+  assignReplayFiles: (replayVideo: MVideo) => Promise<any>
+  cleanupReplayFiles: () => Promise<any>
 }) {
-  const { liveSession, publishedAt, replayDirectory } = options
+  const { liveSessions, publishedAt, assignReplayFiles, cleanupReplayFiles } = options
+
+  const { replaySettingId } = liveSessions[liveSessions.length - 1]
 
   const liveVideo = await VideoModel.loadFull(options.liveVideo.id)
-  const replaySettings = await VideoLiveReplaySettingModel.load(liveSession.replaySettingId)
+  const replaySettings = await VideoLiveReplaySettingModel.load(replaySettingId)
 
   if (!liveVideo || !replaySettings) {
     logger.warn(
       'Live video %d or its replay settings %d do not exist anymore, skipping external replay creation.',
       options.liveVideo.id,
-      liveSession.replaySettingId
+      replaySettingId
     )
     return
   }
@@ -209,8 +218,10 @@ async function saveReplayToExternalVideo (options: {
 
     await setVideoTags({ video: replayVideo, tags: liveVideo.Tags.map(t => t.name) })
 
-    liveSession.replayVideoId = replayVideo.id
-    await liveSession.save()
+    for (const liveSession of liveSessions) {
+      liveSession.replayVideoId = replayVideo.id
+      await liveSession.save()
+    }
 
     // If live is blacklisted, also blacklist the replay
     const blacklist = await VideoBlacklistModel.loadByVideoId(liveVideo.id)
@@ -238,10 +249,8 @@ async function saveReplayToExternalVideo (options: {
       await VideoEmbedPrivacyDomainModel.addDomains(domains.map(d => d.domain), replayVideo.id)
     }
 
-    await assignReplayFilesToVideo({ video: replayVideo, replayDirectory })
-
-    logger.info(`Removing replay directory ${replayDirectory}`)
-    await remove(replayDirectory)
+    await assignReplayFiles(replayVideo)
+    await cleanupReplayFiles()
 
     try {
       await copyOrRegenerateThumbnails({ liveVideo, replayVideo })
@@ -391,18 +400,35 @@ async function assignReplayFilesToVideo (options: {
   logger.info(`Assigning replays ${replayDirectory} to video ${video.uuid}.`, { concatenatedTsFiles })
 
   for (const concatenatedTsFile of concatenatedTsFiles) {
-    // Generating hls playlist can be long, reload the video in this case
-    await video.reload()
-
-    const concatenatedTsFilePath = join(replayDirectory, concatenatedTsFile)
-
-    const probe = await ffprobePromise(concatenatedTsFilePath)
-    const { audioStream } = await getAudioStream(concatenatedTsFilePath, probe)
-    const { resolution } = await getVideoStreamDimensionsInfo(concatenatedTsFilePath, probe)
-    const fps = await getVideoStreamFPS(concatenatedTsFilePath, probe)
+    const { generateHLS } = await prepareReplayFileOfVideo({ video, concatenatedTsFilePath: join(replayDirectory, concatenatedTsFile) })
 
     try {
-      await generateHlsPlaylistResolutionFromTS({
+      await generateHLS()
+    } catch (err) {
+      logger.error('Cannot generate HLS playlist resolution from TS files.', { err })
+    }
+  }
+
+  return video
+}
+
+export async function prepareReplayFileOfVideo (options: {
+  video: MVideo
+  concatenatedTsFilePath: string
+}) {
+  const { video, concatenatedTsFilePath } = options
+
+  // Generating hls playlist can be long, reload the video in this case
+  await video.reload()
+
+  const probe = await ffprobePromise(concatenatedTsFilePath)
+  const { audioStream } = await getAudioStream(concatenatedTsFilePath, probe)
+  const { resolution } = await getVideoStreamDimensionsInfo(concatenatedTsFilePath, probe)
+  const fps = await getVideoStreamFPS(concatenatedTsFilePath, probe)
+
+  return {
+    generateHLS: () =>
+      generateHlsPlaylistResolutionFromTS({
         video,
         inputFileMutexReleaser: null, // Already locked in parent
         preventInputFileLocking: true,
@@ -411,12 +437,7 @@ async function assignReplayFilesToVideo (options: {
         fps,
         isAAC: audioStream?.codec_name === 'aac'
       })
-    } catch (err) {
-      logger.error('Cannot generate HLS playlist resolution from TS files.', { err })
-    }
   }
-
-  return video
 }
 
 async function cleanupLiveAndFederate (options: {

@@ -101,6 +101,7 @@ export class VideoGoLiveComponent implements OnInit, AfterViewInit, CanComponent
       dvrWindow: serverConfig.live.dvr.maxWindow,
       saveReplay: this.isReplayAllowed() && serverConfig.defaults.live.saveReplay,
       replaySettings: { privacy: this.highestPrivacy() },
+      combineReplays: this.firstStepPermanentLive,
       schedules: [],
       user: this.authService.getUser()
     })
@@ -162,7 +163,7 @@ export class VideoGoLiveComponent implements OnInit, AfterViewInit, CanComponent
 
   getPermanentLiveDescription () {
     if (this.isReplayAllowed()) {
-      return $localize`Stream multiple times, replays will be separate videos`
+      return $localize`Stream multiple times, replays can be combined into a single video`
     }
 
     return $localize`Stream multiple times using the same URL`

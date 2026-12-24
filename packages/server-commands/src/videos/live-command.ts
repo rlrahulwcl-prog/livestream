@@ -104,6 +104,22 @@ export class LiveCommand extends AbstractCommand {
     })
   }
 
+  finish (
+    options: OverrideCommandOptions & {
+      videoId: number | string
+    }
+  ) {
+    const path = `/api/v1/videos/live/${options.videoId}/finish`
+
+    return this.postBodyRequest({
+      ...options,
+
+      path,
+      implicitToken: true,
+      defaultExpectedStatus: HttpStatusCode.NO_CONTENT_204
+    })
+  }
+
   async create (
     options: OverrideCommandOptions & {
       fields: Omit<LiveVideoCreate, 'channelId' | 'thumbnailfile' | 'previewfile'> & {

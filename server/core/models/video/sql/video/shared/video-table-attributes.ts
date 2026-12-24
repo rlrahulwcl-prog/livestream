@@ -155,6 +155,7 @@ export class VideoTableAttributes {
       'streamKey',
       'saveReplay',
       'permanentLive',
+      'combineReplays',
       'dvrWindow',
       'latencyMode',
       'videoId',

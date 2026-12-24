@@ -25,6 +25,8 @@
       }
     </my-alert>
 
+    <my-live-combined-replay [video]="videoEdit.getVideoAttributes()"></my-live-combined-replay>
+
     <div class="form-columns reverse" [ngClass]="{ disabled: isStreaming() }">
       <div>
         @if (getLive().rtmpUrl) {
@@ -81,7 +83,7 @@
             <label i18n for="permanentLiveTrue" class="radio">This is a permanent/recurring live</label>
 
             <span class="form-group-description" i18n>
-              You can stream multiple times in a permanent/recurring live. If you enable replays, they will be saved as separate videos
+              You can stream multiple times in a permanent/recurring live. If you enable replays, they can be saved as separate videos or combined into a single video
             </span>
           </div>
         </div>
@@ -135,6 +137,27 @@
             <label i18n for="replayPrivacy">Privacy of the new replay</label>
             <my-select-options inputId="replayPrivacy" [items]="replayPrivacies" formControlName="replayPrivacy"></my-select-options>
           </div>
+
+          @if (isPermanentLiveEnabled()) {
+            <div class="form-group ms-4">
+              <div class="peertube-radio-container">
+                <input type="radio" formControlName="combineReplays" id="combineReplaysTrue" [value]="true">
+                <label i18n for="combineReplaysTrue" class="radio">One combined video</label>
+
+                <span class="form-group-description" i18n>
+                  Your recordings are kept until you finish the live, then published as a single video without the breaks. Use the same resolution and frame
+                  rate each time you stream to speed up the processing
+                </span>
+              </div>
+
+              <div class="peertube-radio-container">
+                <input type="radio" formControlName="combineReplays" id="combineReplaysFalse" [value]="false">
+                <label i18n for="combineReplaysFalse" class="radio">Separate videos</label>
+
+                <span class="form-group-description" i18n>A replay is published each time you stop streaming</span>
+              </div>
+            </div>
+          }
         }
 
         @if (isLatencyModeEnabled()) {
