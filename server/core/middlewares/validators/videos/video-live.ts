@@ -11,14 +11,16 @@ import { areLiveSchedulesValid, isLiveDvrWindowValid, isLiveLatencyModeValid } f
 import { getVideoWithAttributes } from '@server/helpers/video.js'
 import { CONSTRAINTS_FIELDS } from '@server/initializers/constants.js'
 import { getReachedLiveLimit } from '@server/lib/live/live-limits.js'
+import { PreviewSession } from '@server/lib/live/shared/index.js'
 import { VideoLoadType } from '@server/lib/model-loaders/video.js'
 import { isLocalLiveVideoAccepted } from '@server/lib/moderation.js'
 import { Hooks } from '@server/lib/plugins/hooks.js'
 import { VideoLiveSessionModel } from '@server/models/video/video-live-session.js'
 import { VideoLiveModel } from '@server/models/video/video-live.js'
+import { MUserId, MVideoAccountLight } from '@server/types/models/index.js'
 import express from 'express'
-import { body } from 'express-validator'
-import { exists, isBooleanValid, isIdValid, toBooleanOrNull, toIntOrNull } from '../../../helpers/custom-validators/misc.js'
+import { body, param } from 'express-validator'
+import { exists, isBooleanValid, isIdValid, isUUIDValid, toBooleanOrNull, toIntOrNull } from '../../../helpers/custom-validators/misc.js'
 import { isValidPasswordProtectedPrivacy, isVideoNameValid, isVideoReplayPrivacyValid } from '../../../helpers/custom-validators/videos.js'
 import { cleanUpReqFiles } from '../../../helpers/express-utils.js'
 import { createLogger } from '../../../helpers/logger.js'
@@ -75,6 +77,11 @@ export const videoLiveAddValidator = getCommonVideoEditAttributes().concat([
     .optional()
     .customSanitizer(toBooleanOrNull)
     .custom(isBooleanValid).withMessage('Should have a valid combineReplays boolean'),
+
+  body('previewBeforeLive')
+    .optional()
+    .customSanitizer(toBooleanOrNull)
+    .custom(isBooleanValid).withMessage('Should have a valid previewBeforeLive boolean'),
 
   body('replaySettings.privacy')
     .optional()
@@ -194,6 +201,11 @@ export const videoLiveUpdateValidator = [
     .customSanitizer(toBooleanOrNull)
     .custom(isBooleanValid).withMessage('Should have a valid combineReplays boolean'),
 
+  body('previewBeforeLive')
+    .optional()
+    .customSanitizer(toBooleanOrNull)
+    .custom(isBooleanValid).withMessage('Should have a valid previewBeforeLive boolean'),
+
   body('replaySettings.privacy')
     .optional()
     .customSanitizer(toIntOrNull)
@@ -256,9 +268,66 @@ export const videoLiveUpdateValidator = [
 
     if (!await checkPendingReplaysConsistency({ req, res, body })) return
 
+    // Only the owner decides when the stream is visible by viewers
+    if (
+      exists(body.previewBeforeLive) &&
+      body.previewBeforeLive !== res.locals.videoLive.previewBeforeLive &&
+      !isLiveOwner(res.locals.videoFull, user)
+    ) {
+      return res.fail({
+        status: HttpStatusCode.FORBIDDEN_403,
+        message: req.t('Only the owner of the live can change its preview setting')
+      })
+    }
+
     return next()
   }
 ]
+
+// Contrary to other endpoints, channel editors and moderators are refused
+export const videoLiveOwnerValidator = (req: express.Request, res: express.Response, next: express.NextFunction) => {
+  if (!isLiveOwner(res.locals.videoWithRights, res.locals.oauth.token.User)) {
+    return res.fail({
+      status: HttpStatusCode.FORBIDDEN_403,
+      message: req.t('Only the owner of the live can manage its preview')
+    })
+  }
+
+  return next()
+}
+
+export const videoLivePreviewFileValidator = [
+  param('videoUUID')
+    .custom(isUUIDValid),
+
+  param('filename')
+    .custom(v => PreviewSession.isPreviewFilename(v)),
+
+  (req: express.Request, res: express.Response, next: express.NextFunction) => {
+    if (areValidationErrors(req, res)) return
+
+    return next()
+  }
+]
+
+export const videoLiveReturnToPreviewValidator = (req: express.Request, res: express.Response, next: express.NextFunction) => {
+  const videoLive = res.locals.videoLive
+
+  if (!videoLive.previewBeforeLive) {
+    return res.fail({ message: req.t('The preview is not enabled in this live') })
+  }
+
+  // Interrupting a normal live ends it
+  if (!videoLive.permanentLive) {
+    return res.fail({ message: req.t('Only permanent lives can go back to preview') })
+  }
+
+  if (res.locals.videoWithRights.state === VideoState.LIVE_ENDED) {
+    return res.fail({ message: req.t('This live is already finished') })
+  }
+
+  return next()
+}
 
 export const videoLiveFinishValidator = [
   async (req: express.Request, res: express.Response, next: express.NextFunction) => {
@@ -342,6 +411,10 @@ export const videoLiveFindReplaySessionValidator = [
 // ---------------------------------------------------------------------------
 // Private
 // ---------------------------------------------------------------------------
+
+function isLiveOwner (video: MVideoAccountLight, user: MUserId) {
+  return video.isLocal() && video.VideoChannel.Account.userId === user.id
+}
 
 async function isLiveVideoAccepted (req: express.Request, res: express.Response) {
   // Check we accept this video

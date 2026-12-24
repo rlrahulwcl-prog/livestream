@@ -41,6 +41,7 @@ import { VideoFileTokenService } from '@app/shared/shared-main/video/video-file-
 import { Video } from '@app/shared/shared-main/video/video.model'
 import { VideoService } from '@app/shared/shared-main/video/video.service'
 import { SubscribeButtonComponent } from '@app/shared/shared-user-subscription/subscribe-button.component'
+import { LivePreviewComponent } from '@app/shared/shared-video-live/live-preview.component'
 import { LiveVideoService } from '@app/shared/shared-video-live/live-video.service'
 import { VideoPlaylist } from '@app/shared/shared-video-playlist/video-playlist.model'
 import { VideoPlaylistService } from '@app/shared/shared-video-playlist/video-playlist.service'
@@ -142,7 +143,8 @@ type URLOptions = {
     VideoWatchPlaylistComponent,
     VideoTranscriptionComponent,
     DisplayHandlePipe,
-    VideoAIUsageBadgeComponent
+    VideoAIUsageBadgeComponent,
+    LivePreviewComponent
   ]
 })
 export class VideoWatchComponent implements OnInit, OnDestroy {

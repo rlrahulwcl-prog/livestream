@@ -12,5 +12,7 @@ export interface LiveVideoCreate extends VideoCreate {
   replaySettings?: { privacy: VideoPrivacyType }
   combineReplays?: boolean
 
+  previewBeforeLive?: boolean
+
   schedules?: LiveVideoScheduleEdit[]
 }

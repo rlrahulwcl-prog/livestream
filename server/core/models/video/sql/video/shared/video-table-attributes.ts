@@ -156,6 +156,8 @@ export class VideoTableAttributes {
       'saveReplay',
       'permanentLive',
       'combineReplays',
+      'previewBeforeLive',
+      'onAir',
       'dvrWindow',
       'latencyMode',
       'videoId',

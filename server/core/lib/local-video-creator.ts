@@ -60,6 +60,7 @@ type LiveAttributes =
     | 'saveReplay'
     | 'replaySettings'
     | 'combineReplays'
+    | 'previewBeforeLive'
     | 'schedules'
   >
   & {
@@ -268,6 +269,7 @@ export class LocalVideoCreator {
             saveReplay: this.liveAttributes.saveReplay || CONFIG.DEFAULTS.LIVE.SAVE_REPLAY,
             permanentLive: this.liveAttributes.permanentLive || false,
             combineReplays: this.liveAttributes.combineReplays || false,
+            previewBeforeLive: this.liveAttributes.previewBeforeLive || false,
             latencyMode: this.liveAttributes.latencyMode || LiveVideoLatencyMode.DEFAULT,
             dvrWindow: this.liveAttributes.dvrWindow ?? CONFIG.LIVE.DVR.MAX_WINDOW,
             streamKey: this.liveAttributes.streamKey || buildUUID()

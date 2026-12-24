@@ -1,0 +1,21 @@
+.live-preview {
+  padding: 1rem;
+  border: 1px solid var(--input-border-color);
+  border-radius: 8px;
+}
+
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+video {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 16 / 9;
+  background-color: #000;
+}

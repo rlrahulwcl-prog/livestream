@@ -7,6 +7,8 @@ import {
   HttpStatusCode,
   LiveVideo,
   LiveVideoCreate,
+  LiveVideoPreview,
+  LiveVideoPreviewStatus,
   LiveVideoSession,
   LiveVideoUpdate,
   ResultList,
@@ -119,6 +121,84 @@ export class LiveCommand extends AbstractCommand {
       defaultExpectedStatus: HttpStatusCode.NO_CONTENT_204
     })
   }
+
+  // ---------------------------------------------------------------------------
+
+  getPreview (
+    options: OverrideCommandOptions & {
+      videoId: number | string
+    }
+  ) {
+    return this.getRequestBody<LiveVideoPreview>({
+      ...options,
+
+      path: `/api/v1/videos/live/${options.videoId}/preview`,
+      implicitToken: true,
+      defaultExpectedStatus: HttpStatusCode.OK_200
+    })
+  }
+
+  getPreviewFile (
+    options: OverrideCommandOptions & {
+      videoUUID: string
+      filename: string
+    }
+  ) {
+    return this.getRequestText({
+      ...options,
+
+      path: `/api/v1/videos/live/${options.videoUUID}/preview/files/${options.filename}`,
+      implicitToken: true,
+      defaultExpectedStatus: HttpStatusCode.OK_200
+    })
+  }
+
+  goLive (
+    options: OverrideCommandOptions & {
+      videoId: number | string
+    }
+  ) {
+    return this.postBodyRequest({
+      ...options,
+
+      path: `/api/v1/videos/live/${options.videoId}/go-live`,
+      implicitToken: true,
+      defaultExpectedStatus: HttpStatusCode.NO_CONTENT_204
+    })
+  }
+
+  backToPreview (
+    options: OverrideCommandOptions & {
+      videoId: number | string
+    }
+  ) {
+    return this.postBodyRequest({
+      ...options,
+
+      path: `/api/v1/videos/live/${options.videoId}/back-to-preview`,
+      implicitToken: true,
+      defaultExpectedStatus: HttpStatusCode.NO_CONTENT_204
+    })
+  }
+
+  async waitUntilPreview (
+    options: OverrideCommandOptions & {
+      videoId: number | string
+      status: LiveVideoPreviewStatus
+      playable?: boolean
+    }
+  ) {
+    const { status, playable } = options
+
+    while (true) {
+      const preview = await this.getPreview(options)
+      if (preview.status === status && (playable === undefined || preview.playable === playable)) return
+
+      await wait(500)
+    }
+  }
+
+  // ---------------------------------------------------------------------------
 
   async create (
     options: OverrideCommandOptions & {

@@ -1,5 +1,11 @@
 <div class="root" [ngClass]="{ 'theater-enabled': theaterEnabled }" [hidden]="!playlist && !video">
   <div class="margin-content player-margin-content">
+    @if (video?.isLive && isUserOwner()) {
+      @for (uuid of [ video.uuid ]; track uuid) {
+        <my-live-preview class="d-block mb-3" [videoUUID]="uuid"></my-live-preview>
+      }
+    }
+
     <!-- We need the video container for videojs so we just hide it -->
     <div id="video-wrapper" data-nosnippet>
       @if (remoteServerDown) {

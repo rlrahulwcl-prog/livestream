@@ -68,7 +68,7 @@ import { buildInstanceHost, buildRemoteHttpScheme, buildRemoteWsScheme } from '.
 
 // ---------------------------------------------------------------------------
 
-export const LAST_MIGRATION_VERSION = 1225
+export const LAST_MIGRATION_VERSION = 1230
 
 // ---------------------------------------------------------------------------
 
@@ -1383,6 +1383,8 @@ export const LRU_CACHE = {
 export const DIRECTORIES = {
   RESUMABLE_UPLOAD: join(CONFIG.STORAGE.TMP_DIR, 'resumable-uploads'),
 
+  LIVE_PREVIEWS: join(CONFIG.STORAGE.TMP_DIR, 'live-previews'),
+
   HLS_STREAMING_PLAYLIST: {
     PUBLIC: join(CONFIG.STORAGE.STREAMING_PLAYLISTS_DIR, 'hls'),
     PRIVATE: join(CONFIG.STORAGE.STREAMING_PLAYLISTS_DIR, 'hls', 'private')
@@ -1466,6 +1468,11 @@ export const VIDEO_LIVE = {
   },
   SEGMENTS_LIST_SIZE: 15, // 15 maximum segments in live playlist
   REPLAY_DIRECTORY: 'replay',
+  // Private stream of the owner, before going live
+  PREVIEW: {
+    SEGMENT_TIME_SECONDS: 2,
+    SEGMENTS_LIST_SIZE: 10
+  },
   // Combine the replays of a permanent live if its owner did not finish it and did not stream again during this delay
   COMBINE_REPLAYS_DELAY: 1000 * 3600 * 12, // 12 hours
   // The job was lost if the replays are still not combined after this delay: allow to create another one

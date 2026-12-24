@@ -1,0 +1,59 @@
+@if (isDisplayed()) {
+  <div class="live-preview" role="region" i18n-aria-label aria-label="Live preview">
+    @switch (info().status) {
+      @case ('preview') {
+        <div class="status">
+          <span class="pt-badge badge-warning" i18n>Preview</span>
+          <strong i18n>Only you can see this stream</strong>
+        </div>
+
+        <p i18n>
+          Check your picture and sound. When you click on "Go live", viewers see your stream from that moment. Your test is not visible and is not recorded.
+        </p>
+
+        <button type="button" class="peertube-button primary-button mb-3" [disabled]="sending" (click)="goLive()" i18n>Go live</button>
+
+        @if (info().failed) {
+          <p i18n>The preview of your stream cannot be displayed. The server receives your stream, so you can still go live.</p>
+        } @else {
+          <video #videoElement controls muted autoplay playsinline></video>
+
+          @if (!info().playable) {
+            <p i18n>Loading the preview...</p>
+          }
+        }
+      }
+
+      @case ('starting-preview') {
+        <div class="status"><strong i18n>Your preview is starting...</strong></div>
+      }
+
+      @case ('going-live') {
+        <div class="status"><strong i18n>Going live, this takes a few seconds...</strong></div>
+      }
+
+      @case ('live') {
+        <div class="status">
+          <span class="pt-badge badge-danger" i18n>Live</span>
+          <strong i18n>Viewers can see your stream</strong>
+        </div>
+      }
+
+      @default {
+        @if (info().onAir) {
+          <div class="status"><strong i18n>You are not streaming. Your next stream will be directly visible by viewers.</strong></div>
+        } @else {
+          <div class="status"><strong i18n>You are not streaming yet</strong></div>
+
+          <p class="mb-0" i18n>Start streaming in your streaming software to preview your live here. Viewers will not see it until you click on "Go live".</p>
+        }
+      }
+    }
+
+    @if (canGoBackToPreview()) {
+      <p i18n>Go back to preview to hide your stream from viewers, for example to test it before the next day of your event.</p>
+
+      <button type="button" class="peertube-button secondary-button" [disabled]="sending" (click)="backToPreview()" i18n>Back to preview</button>
+    }
+  </div>
+}

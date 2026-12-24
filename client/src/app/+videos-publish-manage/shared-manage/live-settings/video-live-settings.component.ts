@@ -25,6 +25,7 @@ import { SelectOptionsComponent } from '../../../shared/shared-forms/select/sele
 import { GlobalIconComponent } from '../../../shared/shared-icons/global-icon.component'
 import { PeerTubeTemplateDirective } from '../../../shared/shared-main/common/peertube-template.directive'
 import { TimeDurationFormatterPipe } from '../../../shared/shared-main/date/time-duration-formatter.pipe'
+import { LivePreviewComponent } from '../../../shared/shared-video-live/live-preview.component'
 import { I18nPrimengCalendarService } from '../common/i18n-primeng-calendar.service'
 import { VideoEdit } from '../common/video-edit.model'
 import { VideoManageController } from '../video-manage-controller.service'
@@ -45,6 +46,7 @@ type Form = {
   saveReplay: FormControl<boolean>
   replayPrivacy: FormControl<VideoPrivacyType>
   combineReplays: FormControl<boolean>
+  previewBeforeLive: FormControl<boolean>
 
   schedules: FormArray<
     FormGroup<{
@@ -70,6 +72,7 @@ type Form = {
     DatePickerModule,
     PeertubeCheckboxComponent,
     LiveCombinedReplayComponent,
+    LivePreviewComponent,
     LiveDocumentationLinkComponent,
     AlertComponent,
     TimeDurationFormatterPipe,
@@ -158,7 +161,8 @@ export class VideoLiveSettingsComponent implements OnInit, OnDestroy {
       },
       saveReplay: null,
       replayPrivacy: null,
-      combineReplays: null
+      combineReplays: null,
+      previewBeforeLive: null
     }
 
     const {

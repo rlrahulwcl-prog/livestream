@@ -825,6 +825,88 @@ describe('Test video lives API validator', function () {
     })
   })
 
+  describe('When previewing a live', function () {
+    it('Should fail without access token', async function () {
+      const options = { token: '', videoId: video.id, expectedStatus: HttpStatusCode.UNAUTHORIZED_401 }
+
+      await command.getPreview(options)
+      await command.goLive(options)
+      await command.backToPreview(options)
+    })
+
+    it('Should fail with access token of another user', async function () {
+      const options = { token: userAccessToken, videoId: video.id, expectedStatus: HttpStatusCode.FORBIDDEN_403 }
+
+      await command.getPreview(options)
+      await command.goLive(options)
+      await command.backToPreview(options)
+    })
+
+    it('Should fail with a non live video', async function () {
+      const options = { videoId: videoIdNotLive, expectedStatus: HttpStatusCode.NOT_FOUND_404 }
+
+      await command.getPreview(options)
+      await command.goLive(options)
+      await command.backToPreview(options)
+    })
+
+    it('Should fail to get a file with a bad filename', async function () {
+      for (const filename of [ 'toto.m3u8', '..%2Fmaster.m3u8', '0.ts' ]) {
+        await command.getPreviewFile({ videoUUID: video.uuid, filename, expectedStatus: HttpStatusCode.BAD_REQUEST_400 })
+      }
+    })
+
+    it('Should fail to go live without a stream in preview', async function () {
+      await command.goLive({ videoId: video.id, expectedStatus: HttpStatusCode.CONFLICT_409 })
+    })
+
+    it('Should fail to go back to preview if the live does not have this option', async function () {
+      await command.backToPreview({ videoId: video.id, expectedStatus: HttpStatusCode.BAD_REQUEST_400 })
+    })
+
+    it('Should fail with a moderator or an editor of the channel', async function () {
+      const moderatorToken = await server.users.generateUserAndToken('live_preview_moderator', UserRole.MODERATOR)
+
+      const editorToken = await server.users.generateUserAndToken('live_preview_editor')
+      const { id } = await server.channelCollaborators.invite({ channel: 'root_channel', target: 'live_preview_editor' })
+      await server.channelCollaborators.accept({ channel: 'root_channel', id, token: editorToken })
+
+      for (const token of [ moderatorToken, editorToken ]) {
+        const options = { token, videoId: video.id, expectedStatus: HttpStatusCode.FORBIDDEN_403 }
+
+        await command.getPreview(options)
+        await command.goLive(options)
+        await command.backToPreview(options)
+        await command.update({ ...options, fields: { previewBeforeLive: true } })
+
+        // They can still update other settings
+        await command.update({ token, videoId: video.id, fields: { previewBeforeLive: false } })
+      }
+    })
+
+    it('Should succeed to only update the preview setting', async function () {
+      await server.config.enableLive({ allowReplay: true, transcoding: false })
+
+      await command.update({
+        videoId: video.id,
+        fields: { saveReplay: true, replaySettings: { privacy: VideoPrivacy.PUBLIC } }
+      })
+
+      for (const previewBeforeLive of [ true, false ]) {
+        await command.update({ videoId: video.id, fields: { previewBeforeLive } })
+        expect((await command.get({ videoId: video.id })).previewBeforeLive).to.equal(previewBeforeLive)
+      }
+    })
+
+    it('Should fail with a bad previewBeforeLive attribute', async function () {
+      await command.update({
+        videoId: video.id,
+        fields: { previewBeforeLive: null as boolean },
+        expectedStatus: HttpStatusCode.BAD_REQUEST_400
+      })
+    })
+  })
+
   after(async function () {
     await cleanupTests([ server ])
   })

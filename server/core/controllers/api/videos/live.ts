@@ -17,6 +17,7 @@ import { ASSETS_PATH, MIMETYPES } from '@server/initializers/constants.js'
 import { scheduleVideoFederation } from '@server/lib/activitypub/videos/index.js'
 import { auditLog, buildVideoAuditEntity, buildVideoLiveAuditEntity, getAuditActorFromRes } from '@server/lib/audit-log/index.js'
 import { finishPermanentLive } from '@server/lib/live/live-combined-replay.js'
+import { LiveManager } from '@server/lib/live/live-manager.js'
 import { LocalVideoCreator } from '@server/lib/local-video-creator.js'
 import { Hooks } from '@server/lib/plugins/hooks.js'
 import { checkCanManageVideo } from '@server/middlewares/validators/shared/videos.js'
@@ -26,6 +27,9 @@ import {
   videoLiveFinishValidator,
   videoLiveGetValidatorFactory,
   videoLiveListSessionsValidator,
+  videoLiveOwnerValidator,
+  videoLivePreviewFileValidator,
+  videoLiveReturnToPreviewValidator,
   videoLiveUpdateValidator
 } from '@server/middlewares/validators/videos/video-live.js'
 import { VideoChannelActivityModel } from '@server/models/video/video-channel-activity.js'
@@ -42,6 +46,7 @@ import {
   authenticate,
   liveSessionsSortValidator,
   optionalAuthenticate,
+  primaryOnly,
   setLiveSessionsSort
 } from '../../../middlewares/index.js'
 
@@ -90,6 +95,44 @@ liveRouter.post(
   asyncMiddleware(videoLiveGetValidatorFactory('full')),
   asyncMiddleware(videoLiveFinishValidator),
   asyncMiddleware(finishLiveVideo)
+)
+
+// Previews only exist in the primary process, the one running the RTMP server
+
+liveRouter.get(
+  '/live/:videoId/preview',
+  primaryOnly,
+  authenticate,
+  asyncMiddleware(videoLiveGetValidatorFactory('with-rights')),
+  videoLiveOwnerValidator,
+  asyncMiddleware(getLivePreview)
+)
+
+liveRouter.get(
+  '/live/:videoUUID/preview/files/:filename',
+  primaryOnly,
+  authenticate,
+  videoLivePreviewFileValidator,
+  getLivePreviewFile
+)
+
+liveRouter.post(
+  '/live/:videoId/go-live',
+  primaryOnly,
+  authenticate,
+  asyncMiddleware(videoLiveGetValidatorFactory('with-rights')),
+  videoLiveOwnerValidator,
+  asyncMiddleware(goLiveFromPreview)
+)
+
+liveRouter.post(
+  '/live/:videoId/back-to-preview',
+  primaryOnly,
+  authenticate,
+  asyncMiddleware(videoLiveGetValidatorFactory('with-rights')),
+  videoLiveOwnerValidator,
+  videoLiveReturnToPreviewValidator,
+  asyncMiddleware(returnToLivePreview)
 )
 
 liveRouter.get(
@@ -157,6 +200,52 @@ async function finishLiveVideo (req: express.Request, res: express.Response) {
   return res.status(HttpStatusCode.NO_CONTENT_204).end()
 }
 
+async function getLivePreview (req: express.Request, res: express.Response) {
+  return res.json(await LiveManager.Instance.getPreviewInformation(res.locals.videoWithRights, res.locals.videoLive))
+}
+
+function getLivePreviewFile (req: express.Request, res: express.Response, next: express.NextFunction) {
+  const { videoUUID, filename } = req.params
+
+  const directory = LiveManager.Instance.getPreviewDirectory(videoUUID, res.locals.oauth.token.User.id)
+  if (!directory) return res.sendStatus(HttpStatusCode.NOT_FOUND_404)
+
+  res.setHeader('Cache-Control', 'private, no-store')
+
+  return res.sendFile(filename, { root: directory, cacheControl: false }, err => {
+    if (!err) return
+    if (res.headersSent) return res.destroy()
+
+    // The segment has just been removed, or the preview has just been stopped
+    if ((err as any).status === HttpStatusCode.NOT_FOUND_404) return res.sendStatus(HttpStatusCode.NOT_FOUND_404)
+
+    return next(err)
+  })
+}
+
+async function goLiveFromPreview (req: express.Request, res: express.Response) {
+  const video = res.locals.videoWithRights
+
+  const started = await logger.withContext([ video.uuid ], () => LiveManager.Instance.goLiveFromPreview(video.uuid))
+
+  if (!started) {
+    return res.fail({
+      status: HttpStatusCode.CONFLICT_409,
+      message: req.t('Cannot go live because there is no stream in preview')
+    })
+  }
+
+  return res.status(HttpStatusCode.NO_CONTENT_204).end()
+}
+
+async function returnToLivePreview (req: express.Request, res: express.Response) {
+  const video = res.locals.videoWithRights
+
+  await logger.withContext([ video.uuid ], () => LiveManager.Instance.returnToPreview(res.locals.videoLive, video.uuid))
+
+  return res.status(HttpStatusCode.NO_CONTENT_204).end()
+}
+
 async function updateLiveVideo (req: express.Request, res: express.Response) {
   const body: LiveVideoUpdate = req.body
 
@@ -167,7 +256,12 @@ async function updateLiveVideo (req: express.Request, res: express.Response) {
     const oldLiveAuditEntity = auditLog.snapshot(() => buildLiveAuditEntity(video, videoLive, videoLive.ReplaySetting?.privacy))
 
     // A retried transaction must start from the DB state, not from the values set by the rolled back attempt
-    const { replaySettingId: oldReplaySettingId, saveReplay: oldSaveReplay } = videoLive
+    const {
+      replaySettingId: oldReplaySettingId,
+      saveReplay: oldSaveReplay,
+      permanentLive: oldPermanentLive,
+      previewBeforeLive: oldPreviewBeforeLive
+    } = videoLive
 
     await retryTransactionWrapper(() => {
       return runTransaction(async t => {
@@ -181,6 +275,13 @@ async function updateLiveVideo (req: express.Request, res: express.Response) {
 
         if (exists(body.permanentLive)) videoLive.permanentLive = body.permanentLive
         if (exists(body.combineReplays)) videoLive.combineReplays = body.combineReplays
+        if (exists(body.previewBeforeLive)) videoLive.previewBeforeLive = body.previewBeforeLive
+
+        // Not the same kind of live anymore: the next stream has to be previewed
+        if (videoLive.previewBeforeLive !== oldPreviewBeforeLive || videoLive.permanentLive !== oldPermanentLive) {
+          videoLive.onAir = false
+        }
+
         if (exists(body.latencyMode)) videoLive.latencyMode = body.latencyMode
         if (exists(body.dvrWindow)) videoLive.dvrWindow = body.dvrWindow
 
@@ -234,7 +335,7 @@ async function updateReplaySettings (videoLive: MVideoLive, body: LiveVideoUpdat
     ? await VideoLiveReplaySettingModel.load(videoLive.replaySettingId, t)
     : new VideoLiveReplaySettingModel()
 
-  if (exists(body.replaySettings.privacy)) settingModel.privacy = body.replaySettings.privacy
+  if (exists(body.replaySettings?.privacy)) settingModel.privacy = body.replaySettings.privacy
 
   return settingModel.save({ transaction: t })
 }
@@ -256,6 +357,7 @@ async function addLiveVideo (req: express.Request, res: express.Response) {
         'saveReplay',
         'permanentLive',
         'combineReplays',
+        'previewBeforeLive',
         'latencyMode',
         'dvrWindow',
         'replaySettings',
@@ -311,6 +413,7 @@ function buildLiveAuditEntity (video: MVideo, videoLive: MVideoLiveWithSettingSc
     replayPrivacy: replayPrivacy ?? null,
     permanentLive: videoLive.permanentLive,
     combineReplays: videoLive.combineReplays,
+    previewBeforeLive: videoLive.previewBeforeLive,
     latencyMode: videoLive.latencyMode,
     dvrWindow: videoLive.dvrWindow,
     schedules: videoLive.LiveSchedules
