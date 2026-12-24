@@ -105,7 +105,7 @@ type CreateFromLiveOptions =
   & Required<
     Pick<
       LiveVideoCreate,
-      'permanentLive' | 'latencyMode' | 'dvrWindow' | 'saveReplay' | 'replaySettings' | 'schedules'
+      'permanentLive' | 'latencyMode' | 'dvrWindow' | 'saveReplay' | 'replaySettings' | 'combineReplays' | 'schedules'
     >
   >
 
@@ -315,6 +315,7 @@ export class VideoEdit {
       dvrWindow: options.dvrWindow,
 
       saveReplay: options.saveReplay,
+      combineReplays: options.combineReplays,
 
       replaySettings: options.replaySettings
         ? { privacy: options.replaySettings.privacy }
@@ -535,6 +536,7 @@ export class VideoEdit {
         latencyMode: live.latencyMode,
         dvrWindow: live.dvrWindow,
         saveReplay: live.saveReplay,
+        combineReplays: live.combineReplays,
 
         replaySettings: live.replaySettings
           ? { privacy: live.replaySettings.privacy }
@@ -787,6 +789,7 @@ export class VideoEdit {
     if (values.permanentLive !== undefined) this.live.permanentLive = values.permanentLive
     if (values.latencyMode !== undefined) this.live.latencyMode = values.latencyMode
     if (values.saveReplay !== undefined) this.live.saveReplay = values.saveReplay
+    if (values.combineReplays !== undefined) this.live.combineReplays = values.combineReplays
 
     if (values.dvrWindowMinutes !== undefined) {
       this.live.dvrWindow = this.dvrWindowMinutesToSeconds(values.dvrWindowMinutes)
@@ -825,6 +828,7 @@ export class VideoEdit {
       dvrWindowMinutes: this.dvrWindowToMinutes(this.live.dvrWindow),
 
       saveReplay: this.live.saveReplay,
+      combineReplays: this.live.combineReplays,
 
       replayPrivacy: this.live.replaySettings
         ? this.live.replaySettings.privacy
@@ -840,6 +844,7 @@ export class VideoEdit {
     return {
       permanentLive: this.live.permanentLive,
       saveReplay: this.live.saveReplay,
+      combineReplays: this.live.combineReplays,
       replaySettings: this.live.saveReplay
         ? this.live.replaySettings
         : undefined,
@@ -857,6 +862,7 @@ export class VideoEdit {
       latencyMode: this.live.latencyMode,
       dvrWindow: this.live.dvrWindow,
       saveReplay: this.live.saveReplay,
+      combineReplays: this.live.combineReplays,
       replaySettings: this.live.replaySettings,
       schedules: this.live.schedules
     }

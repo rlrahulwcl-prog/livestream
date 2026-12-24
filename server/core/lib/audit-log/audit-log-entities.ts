@@ -82,6 +82,7 @@ export function buildVideoLiveAuditEntity (options: {
   saveReplay: boolean
   replayPrivacy: number | null
   permanentLive: boolean
+  combineReplays: boolean
   latencyMode: number
   dvrWindow: number
   schedules: { startAt: Date | string }[]
@@ -95,6 +96,7 @@ export function buildVideoLiveAuditEntity (options: {
       ? { privacy: options.replayPrivacy }
       : null,
     permanentLive: options.permanentLive,
+    combineReplays: options.combineReplays,
     latencyMode: options.latencyMode,
     dvrWindow: options.dvrWindow,
     schedules: (options.schedules || []).map(s => ({ startAt: s.startAt }))

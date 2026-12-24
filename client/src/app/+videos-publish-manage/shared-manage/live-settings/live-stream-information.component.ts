@@ -52,6 +52,7 @@ export class LiveStreamInformationComponent implements OnInit {
   isReplayBeingProcessed (session: LiveVideoSession) {
     // Running live
     if (!session.endDate) return false
+    if (session.combineState) return session.combineState === 'processing'
 
     return session.saveReplay && !session.endingProcessed
   }

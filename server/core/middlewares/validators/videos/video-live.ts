@@ -71,6 +71,11 @@ export const videoLiveAddValidator = getCommonVideoEditAttributes().concat([
     .customSanitizer(toBooleanOrNull)
     .custom(isBooleanValid).withMessage('Should have a valid saveReplay boolean'),
 
+  body('combineReplays')
+    .optional()
+    .customSanitizer(toBooleanOrNull)
+    .custom(isBooleanValid).withMessage('Should have a valid combineReplays boolean'),
+
   body('replaySettings.privacy')
     .optional()
     .customSanitizer(toIntOrNull)
@@ -184,6 +189,11 @@ export const videoLiveUpdateValidator = [
     .customSanitizer(toBooleanOrNull)
     .custom(isBooleanValid).withMessage('Should have a valid saveReplay boolean'),
 
+  body('combineReplays')
+    .optional()
+    .customSanitizer(toBooleanOrNull)
+    .custom(isBooleanValid).withMessage('Should have a valid combineReplays boolean'),
+
   body('replaySettings.privacy')
     .optional()
     .customSanitizer(toIntOrNull)
@@ -243,6 +253,39 @@ export const videoLiveUpdateValidator = [
         checkIsOwner: false
       })
     ) return
+
+    if (!await checkPendingReplaysConsistency({ req, res, body })) return
+
+    return next()
+  }
+]
+
+export const videoLiveFinishValidator = [
+  async (req: express.Request, res: express.Response, next: express.NextFunction) => {
+    const video = res.locals.videoFull
+
+    if (
+      !await checkCanManageVideo({
+        user: res.locals.oauth.token.User,
+        video,
+        right: UserRight.UPDATE_ANY_VIDEO,
+        req,
+        res,
+        checkIsLocal: true,
+        checkIsOwner: false
+      })
+    ) return
+
+    if (video.state !== VideoState.WAITING_FOR_LIVE) {
+      return res.fail({
+        status: HttpStatusCode.CONFLICT_409,
+        message: req.t('Cannot finish a live that is still streaming')
+      })
+    }
+
+    if (await VideoLiveSessionModel.countPendingReplays(video.id) === 0) {
+      return res.fail({ message: req.t('This live does not have recordings to combine') })
+    }
 
     return next()
   }
@@ -370,6 +413,27 @@ function checkLiveSettingsReplayConsistency (options: {
   }
 
   return true
+}
+
+// Recordings that wait to be combined would never be published
+async function checkPendingReplaysConsistency (options: {
+  req: express.Request
+  res: express.Response
+  body: LiveVideoUpdate
+}) {
+  const { req, res, body } = options
+
+  const stopsCombiningReplays = [ body.permanentLive, body.saveReplay, body.combineReplays ]
+    .some(v => exists(v) && toBooleanOrNull(v) === false)
+
+  if (!stopsCombiningReplays) return true
+  if (await VideoLiveSessionModel.countPendingReplays(res.locals.videoLive.videoId) === 0) return true
+
+  res.fail({
+    status: HttpStatusCode.CONFLICT_409,
+    message: req.t('This live has recordings waiting to be combined: finish the live before changing its replay settings')
+  })
+  return false
 }
 
 function checkLiveDVRConsistency (options: {

@@ -47,4 +47,11 @@ export class LiveVideoService {
       .put(LiveVideoService.BASE_VIDEO_LIVE_URL + videoId, liveUpdate)
       .pipe(catchError(err => this.restExtractor.handleError(err)))
   }
+
+  // Combine the recordings of a permanent live into a single replay
+  finishLive (videoId: number | string) {
+    return this.authHttp
+      .post(LiveVideoService.BASE_VIDEO_LIVE_URL + videoId + '/finish', {})
+      .pipe(catchError(err => this.restExtractor.handleError(err)))
+  }
 }

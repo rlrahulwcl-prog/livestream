@@ -4705,6 +4705,9 @@ paths:
                 permanentLive:
                   description: User can stream multiple times in a permanent live
                   type: boolean
+                combineReplays:
+                  description: Permanent lives only. Publish a single replay for all the sessions when the live is finished, instead of a replay per session
+                  type: boolean
                 latencyMode:
                   description: User can select live latency mode if enabled by the instance
                   allOf:
@@ -4827,6 +4830,8 @@ paths:
             bad parameters (including a `dvrWindow` higher than the max DVR window of the instance) or trying to update a live that has already started
         '403':
           description: trying to save replay of the live but saving replay is not enabled on the instance
+        '409':
+          description: trying to stop combining replays of a live that has recordings waiting to be combined
   /api/v1/videos/live/{id}/sessions:
     get:
       summary: List live sessions
@@ -4854,6 +4859,28 @@ paths:
                     type: array
                     items:
                       $ref: '#/components/schemas/LiveVideoSessionResponse'
+  /api/v1/videos/live/{id}/finish:
+    post:
+      summary: Finish a permanent live
+      operationId: finishLive
+      description: >
+        Combine the recordings of the sessions of a permanent live into a single replay. Only available if `combineReplays` is enabled in the live.
+        The live can still be used to stream again: next sessions will be part of another replay
+      security:
+        - OAuth2: []
+      tags:
+        - Live Videos
+      parameters:
+        - $ref: '#/components/parameters/idOrUUID'
+      responses:
+        '204':
+          description: successful operation, the replay will be created asynchronously
+        '400':
+          description: the live does not have recordings to combine
+        '403':
+          description: the user cannot manage this live
+        '409':
+          description: the live is still streaming
   /api/v1/videos/{id}/live-session:
     get:
       summary: Get live session of a replay
@@ -13571,6 +13598,7 @@ components:
         - video-file-import
         - video-files-lifecycle
         - video-import
+        - video-live-combine-replays
         - video-live-ending
         - video-redundancy
         - video-studio-edition
@@ -15285,6 +15313,9 @@ components:
         permanentLive:
           description: User can stream multiple times in a permanent live
           type: boolean
+        combineReplays:
+          description: Permanent lives only. Publish a single replay for all the sessions when the live is finished, instead of a replay per session
+          type: boolean
         latencyMode:
           description: User can select live latency mode if enabled by the instance
           allOf:
@@ -15314,6 +15345,9 @@ components:
           $ref: '#/components/schemas/LiveVideoReplaySettings'
         permanentLive:
           description: User can stream multiple times in a permanent live
+          type: boolean
+        combineReplays:
+          description: Permanent lives only. Publish a single replay for all the sessions when the live is finished, instead of a replay per session
           type: boolean
         latencyMode:
           description: User can select live latency mode if enabled by the instance
@@ -15508,6 +15542,16 @@ components:
               - `3`: Quota exceeded
               - `4`: Quota FFmpeg error
               - `5`: Video has been blacklisted during the live
+        combineState:
+          type: string
+          enum:
+            - waiting
+            - processing
+          nullable: true
+          description: >
+            Set if the recording of this session has to be combined with the ones of other sessions:
+              - `waiting`: Recording is kept until the live is finished
+              - `processing`: Recordings are being combined
         replayVideo:
           type: object
           description: Video replay information

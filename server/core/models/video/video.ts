@@ -36,6 +36,7 @@ import { getPrivaciesForFederation } from '@server/helpers/video.js'
 import { MVideoToFederate, isPrivacyForFederation } from '@server/lib/activitypub/videos/federate.js'
 import { InternalEventEmitter } from '@server/lib/internal-event-emitter.js'
 import { LiveManager } from '@server/lib/live/live-manager.js'
+import { removeLiveDirectoriesOfDeletedVideo } from '@server/lib/live/live-utils.js'
 import {
   removeHLSFileObjectStorageByFilename,
   removeHLSObjectStorage,
@@ -982,6 +983,9 @@ export class VideoModel extends SequelizeModel<VideoModel> {
         // Remove source files
         ...sources.map(s => instance.removeOriginalFile(s))
       ])
+
+      // A permanent live that is not streaming doesn't have a playlist, but can have recordings waiting to be combined
+      if (instance.isLive) await removeLiveDirectoriesOfDeletedVideo(instance.uuid)
     } finally {
       videoFileMutexReleaser()
     }

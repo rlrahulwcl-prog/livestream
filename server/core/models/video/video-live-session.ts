@@ -1,8 +1,8 @@
-import { LiveVideoSession, type LiveVideoErrorType } from '@peertube/peertube-models'
+import { LiveVideoSession, VideoState, type LiveVideoErrorType, type LiveVideoSessionCombineState } from '@peertube/peertube-models'
 import { uuidToShort } from '@peertube/peertube-node-utils'
 import { AttributesOnly } from '@peertube/peertube-typescript-utils'
 import { MVideoLiveSession, MVideoLiveSessionReplay } from '@server/types/models/index.js'
-import { FindOptions } from 'sequelize'
+import { FindOptions, Op, WhereOptions } from 'sequelize'
 import {
   AllowNull,
   BeforeDestroy,
@@ -15,6 +15,7 @@ import {
   Table,
   UpdatedAt
 } from 'sequelize-typescript'
+import { VIDEO_LIVE } from '@server/initializers/constants.js'
 import { getSort, SequelizeModel } from '../shared/index.js'
 import { VideoLiveReplaySettingModel } from './video-live-replay-setting.js'
 import { VideoModel } from './video.js'
@@ -42,8 +43,8 @@ export enum ScopeNames {
   tableName: 'videoLiveSession',
   indexes: [
     {
-      fields: [ 'replayVideoId' ],
-      unique: true
+      // Not unique: sessions can be combined in the same replay
+      fields: [ 'replayVideoId' ]
     },
     {
       fields: [ 'liveVideoId' ]
@@ -80,6 +81,16 @@ export class VideoLiveSessionModel extends SequelizeModel<VideoLiveSessionModel>
   @AllowNull(false)
   @Column
   declare endingProcessed: boolean
+
+  // Name of the directory that contains the recording of this session, until it is combined with the ones of the other sessions
+  @AllowNull(true)
+  @Column
+  declare pendingReplayDirectory: string
+
+  // Set when a job that combines the recording has been created
+  @AllowNull(true)
+  @Column(DataType.DATE)
+  declare combineRequestedAt: Date
 
   @ForeignKey(() => VideoModel)
   @Column
@@ -140,7 +151,9 @@ export class VideoLiveSessionModel extends SequelizeModel<VideoLiveSessionModel>
     const query = {
       where: {
         replayVideoId
-      }
+      },
+      // The replay can combine multiple sessions
+      order: [ [ 'startDate', 'ASC' ] ] as [string, string][]
     }
 
     return VideoLiveSessionModel.scope(ScopeNames.WITH_REPLAY).findOne(query)
@@ -174,6 +187,99 @@ export class VideoLiveSessionModel extends SequelizeModel<VideoLiveSessionModel>
     })
   }
 
+  // ---------------------------------------------------------------------------
+  // Combined replays
+  // ---------------------------------------------------------------------------
+
+  static countPendingReplays (liveVideoId: number) {
+    return VideoLiveSessionModel.count({ where: this.buildPendingReplayWhere(liveVideoId) })
+  }
+
+  static hasPendingReplayDirectory (liveVideoId: number, pendingReplayDirectory: string) {
+    return VideoLiveSessionModel.count({ where: { liveVideoId, pendingReplayDirectory } })
+      .then(count => count !== 0)
+  }
+
+  static listPendingReplaysByIds (liveVideoId: number, ids: number[]): Promise<MVideoLiveSession[]> {
+    return VideoLiveSessionModel.findAll({
+      where: {
+        ...this.buildPendingReplayWhere(liveVideoId),
+
+        id: ids
+      },
+      order: [ [ 'startDate', 'ASC' ] ]
+    })
+  }
+
+  // Atomic, so concurrent requests can't combine the same recordings twice
+  static async claimPendingReplays (liveVideoId: number) {
+    const [ , sessions ] = await VideoLiveSessionModel.update({ combineRequestedAt: new Date() }, {
+      where: {
+        ...this.buildPendingReplayWhere(liveVideoId),
+        ...this.buildUnclaimedWhere()
+      },
+      returning: true
+    })
+
+    return sessions.map(s => s.id)
+  }
+
+  // Also bumps `updatedAt`, so the scheduler waits before trying again
+  static releasePendingReplays (ids: number[]) {
+    return VideoLiveSessionModel.update({ combineRequestedAt: null }, {
+      where: {
+        id: ids,
+        pendingReplayDirectory: { [Op.ne]: null }
+      }
+    })
+  }
+
+  // Lives that are not streaming, and whose recordings have been waiting for too long
+  static async listLiveIdsWithOutdatedPendingReplays (delayMs: number) {
+    const sessions = await VideoLiveSessionModel.findAll({
+      attributes: [ 'id', 'liveVideoId', 'updatedAt' ],
+      where: {
+        pendingReplayDirectory: { [Op.ne]: null },
+        ...this.buildUnclaimedWhere()
+      },
+      include: [
+        {
+          attributes: [ 'id' ],
+          model: VideoModel.unscoped(),
+          as: 'LiveVideo',
+          required: true,
+          where: { state: VideoState.WAITING_FOR_LIVE }
+        }
+      ]
+    })
+
+    const lastUpdates = new Map<number, number>()
+    for (const session of sessions) {
+      lastUpdates.set(session.liveVideoId, Math.max(session.updatedAt.getTime(), lastUpdates.get(session.liveVideoId) ?? 0))
+    }
+
+    return Array.from(lastUpdates.entries())
+      .filter(([ _, lastUpdate ]) => lastUpdate < Date.now() - delayMs)
+      .map(([ liveVideoId ]) => liveVideoId)
+  }
+
+  private static buildPendingReplayWhere (liveVideoId: number) {
+    return { liveVideoId, pendingReplayDirectory: { [Op.ne]: null } }
+  }
+
+  private static buildUnclaimedWhere (): WhereOptions<AttributesOnly<VideoLiveSessionModel>> {
+    return {
+      combineRequestedAt: {
+        [Op.or]: [
+          { [Op.is]: null },
+          { [Op.lt]: new Date(Date.now() - VIDEO_LIVE.COMBINE_REPLAYS_LOST_JOB_DELAY) }
+        ]
+      }
+    }
+  }
+
+  // ---------------------------------------------------------------------------
+
   static listSessionsOfLiveForAPI (options: {
     videoId: number
     count: number
@@ -190,6 +296,14 @@ export class VideoLiveSessionModel extends SequelizeModel<VideoLiveSessionModel>
     }
 
     return VideoLiveSessionModel.scope(ScopeNames.WITH_REPLAY).findAll(query)
+  }
+
+  getCombineState (): LiveVideoSessionCombineState | null {
+    if (!this.pendingReplayDirectory) return null
+
+    return this.combineRequestedAt
+      ? 'processing'
+      : 'waiting'
   }
 
   toFormattedJSON (this: MVideoLiveSessionReplay): LiveVideoSession {
@@ -214,6 +328,7 @@ export class VideoLiveSessionModel extends SequelizeModel<VideoLiveSessionModel>
       endingProcessed: this.endingProcessed,
       saveReplay: this.saveReplay,
       replaySettings,
+      combineState: this.getCombineState(),
       replayVideo,
       error: this.error
     }

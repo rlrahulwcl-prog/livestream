@@ -673,6 +673,12 @@ describe('Test video lives API validator', function () {
       await command.update({ videoId: video.id, fields, expectedStatus: HttpStatusCode.BAD_REQUEST_400 })
     })
 
+    it('Should fail with a bad combineReplays', async function () {
+      const fields = { combineReplays: null as boolean }
+
+      await command.update({ videoId: video.id, fields, expectedStatus: HttpStatusCode.BAD_REQUEST_400 })
+    })
+
     it('Should fail with save replay enabled but without replay settings', async function () {
       await server.config.enableLive({ allowReplay: true, transcoding: false })
 
@@ -791,6 +797,31 @@ describe('Test video lives API validator', function () {
       await command.runAndTestStreamError({ videoId: video.id, shouldHaveError: true })
 
       await stopFfmpeg(ffmpegCommand)
+    })
+  })
+
+  describe('When finishing a live', function () {
+    it('Should fail without access token', async function () {
+      await command.finish({ token: '', videoId: video.id, expectedStatus: HttpStatusCode.UNAUTHORIZED_401 })
+    })
+
+    it('Should fail with access token of another user', async function () {
+      await command.finish({ token: userAccessToken, videoId: video.id, expectedStatus: HttpStatusCode.FORBIDDEN_403 })
+    })
+
+    it('Should fail with an unknown video id', async function () {
+      await command.finish({ videoId: 454555, expectedStatus: HttpStatusCode.NOT_FOUND_404 })
+    })
+
+    it('Should fail with a non live video', async function () {
+      await command.finish({ videoId: videoIdNotLive, expectedStatus: HttpStatusCode.NOT_FOUND_404 })
+    })
+
+    it('Should fail without recordings to combine', async function () {
+      this.timeout(20000)
+
+      await command.waitUntilWaiting({ videoId: video.id })
+      await command.finish({ videoId: video.id, expectedStatus: HttpStatusCode.BAD_REQUEST_400 })
     })
   })
 

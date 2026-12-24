@@ -16,12 +16,14 @@ import { getVideoThumbnailFile } from '@server/helpers/video.js'
 import { ASSETS_PATH, MIMETYPES } from '@server/initializers/constants.js'
 import { scheduleVideoFederation } from '@server/lib/activitypub/videos/index.js'
 import { auditLog, buildVideoAuditEntity, buildVideoLiveAuditEntity, getAuditActorFromRes } from '@server/lib/audit-log/index.js'
+import { combinePendingReplays } from '@server/lib/live/live-combined-replay.js'
 import { LocalVideoCreator } from '@server/lib/local-video-creator.js'
 import { Hooks } from '@server/lib/plugins/hooks.js'
 import { checkCanManageVideo } from '@server/middlewares/validators/shared/videos.js'
 import {
   videoLiveAddValidator,
   videoLiveFindReplaySessionValidator,
+  videoLiveFinishValidator,
   videoLiveGetValidatorFactory,
   videoLiveListSessionsValidator,
   videoLiveUpdateValidator
@@ -82,6 +84,14 @@ liveRouter.put(
   asyncRetryTransactionMiddleware(updateLiveVideo)
 )
 
+liveRouter.post(
+  '/live/:videoId/finish',
+  authenticate,
+  asyncMiddleware(videoLiveGetValidatorFactory('full')),
+  asyncMiddleware(videoLiveFinishValidator),
+  asyncMiddleware(finishLiveVideo)
+)
+
 liveRouter.get(
   '/:videoId/live-session',
   asyncMiddleware(videoLiveFindReplaySessionValidator),
@@ -131,6 +141,14 @@ async function listLiveVideoSessions (req: express.Request, res: express.Respons
   return res.json(getFormattedObjects(data, data.length))
 }
 
+async function finishLiveVideo (req: express.Request, res: express.Response) {
+  const video = res.locals.videoFull
+
+  await logger.withContext([ video.uuid ], () => combinePendingReplays(video))
+
+  return res.status(HttpStatusCode.NO_CONTENT_204).end()
+}
+
 async function updateLiveVideo (req: express.Request, res: express.Response) {
   const body: LiveVideoUpdate = req.body
 
@@ -154,6 +172,7 @@ async function updateLiveVideo (req: express.Request, res: express.Response) {
         else videoLive.replaySettingId = null
 
         if (exists(body.permanentLive)) videoLive.permanentLive = body.permanentLive
+        if (exists(body.combineReplays)) videoLive.combineReplays = body.combineReplays
         if (exists(body.latencyMode)) videoLive.latencyMode = body.latencyMode
         if (exists(body.dvrWindow)) videoLive.dvrWindow = body.dvrWindow
 
@@ -228,6 +247,7 @@ async function addLiveVideo (req: express.Request, res: express.Response) {
       liveAttributes: pick(videoInfo, [
         'saveReplay',
         'permanentLive',
+        'combineReplays',
         'latencyMode',
         'dvrWindow',
         'replaySettings',
@@ -282,6 +302,7 @@ function buildLiveAuditEntity (video: MVideo, videoLive: MVideoLiveWithSettingSc
     saveReplay: videoLive.saveReplay,
     replayPrivacy: replayPrivacy ?? null,
     permanentLive: videoLive.permanentLive,
+    combineReplays: videoLive.combineReplays,
     latencyMode: videoLive.latencyMode,
     dvrWindow: videoLive.dvrWindow,
     schedules: videoLive.LiveSchedules

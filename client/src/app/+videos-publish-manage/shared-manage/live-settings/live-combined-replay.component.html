@@ -1,0 +1,21 @@
+@if (countWaiting() !== 0) {
+  <my-alert class="d-block mb-4" type="primary">
+    <div i18n>
+      {countWaiting(), plural, =1 {1 recording is waiting} other {{{ countWaiting() }} recordings are waiting}} to be published as a single video.
+    </div>
+
+    <div class="mt-1" i18n>
+      When your event is over, stop streaming then finish the live. Otherwise, the video is automatically created 12 hours after your last stream.
+    </div>
+
+    <button type="button" class="peertube-button primary-button mt-3" [disabled]="isStreaming() || finishing" (click)="finishLive()" i18n>
+      Finish live
+    </button>
+  </my-alert>
+}
+
+@if (isProcessing()) {
+  <my-alert class="d-block mb-4" type="primary" i18n>
+    Your recordings are being combined into a single video. It will appear in your library when it is ready.
+  </my-alert>
+}

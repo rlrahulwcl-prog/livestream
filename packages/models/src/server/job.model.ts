@@ -33,6 +33,7 @@ export type JobType =
   | 'video-files-lifecycle'
   | 'video-import'
   | 'video-duplicate'
+  | 'video-live-combine-replays'
   | 'video-live-ending'
   | 'video-redundancy'
   | 'video-studio-edition'
@@ -200,6 +201,11 @@ export type VideoTranscodingPayload =
   | NewWebVideoResolutionTranscodingPayload
   | OptimizeTranscodingPayload
   | MergeAudioTranscodingPayload
+
+export interface VideoLiveCombineReplaysPayload {
+  videoUUID: string
+  liveSessionIds: number[]
+}
 
 export interface VideoLiveEndingPayload {
   // Deprecated: use `videoUUID` instead

@@ -12,6 +12,10 @@ export interface LiveVideo {
   saveReplay: boolean
   replaySettings?: { privacy: VideoPrivacyType }
   permanentLive: boolean
+
+  // Permanent lives only: publish a single replay for all the sessions, instead of a replay per session
+  combineReplays: boolean
+
   latencyMode: LiveVideoLatencyModeType
 
   // In seconds, DVR is enabled if dvrWindow is > 0

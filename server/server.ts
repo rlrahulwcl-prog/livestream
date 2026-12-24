@@ -230,6 +230,7 @@ import { removeRedundanciesOfOtherStorage } from './core/lib/redundancy.js'
 import { ActorFollowScheduler } from './core/lib/schedulers/actor-follow-scheduler.js'
 import { AutoFollowIndexInstances } from './core/lib/schedulers/auto-follow-index-instances.js'
 import { BlocklistSubscriptionsScheduler } from './core/lib/schedulers/blocklist-subscriptions-scheduler.js'
+import { CombineLiveReplaysScheduler } from './core/lib/schedulers/combine-live-replays-scheduler.js'
 import { GeoIPUpdateScheduler } from './core/lib/schedulers/geo-ip-update-scheduler.js'
 import { LocalVideoStatsBufferScheduler } from './core/lib/schedulers/local-video-stats-buffer-scheduler.js'
 import { MigrationScriptsScheduler } from './core/lib/schedulers/migration-scripts-scheduler.js'
@@ -484,6 +485,7 @@ async function startApplication () {
     VideoChannelSyncLatestScheduler.Instance.enable()
     LocalVideoStatsBufferScheduler.Instance.enable()
     RunnerJobWatchDogScheduler.Instance.enable()
+    CombineLiveReplaysScheduler.Instance.enable()
     RemoveExpiredUserExportsScheduler.Instance.enable()
     MigrationScriptsScheduler.Instance.enable()
   }

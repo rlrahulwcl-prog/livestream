@@ -30,6 +30,38 @@ export function ffprobePromise (
   })
 }
 
+/**
+ * Describe how the streams of a file are encoded
+ * Files that have the same signature can be appended without re-encoding them
+ */
+export function getStreamsSignature (path: string) {
+  return new Promise<string>((res, rej) => {
+    // The hash of the extradata allows to compare parameters ffprobe doesn't display (SPS/PPS of H.264 streams for example)
+    ffmpeg.ffprobe(path, [ '-show_data_hash', 'sha256', ...buildInputFormatWhitelistOptions(path) ], (err, data) => {
+      if (err) return rej(err)
+
+      const signature = data.streams
+        .filter(s => s.codec_type === 'video' || s.codec_type === 'audio')
+        .map(s =>
+          pick(s, [
+            'codec_type',
+            'codec_name',
+            'profile',
+            'level',
+            'width',
+            'height',
+            'pix_fmt',
+            'sample_rate',
+            'channels',
+            'extradata_hash'
+          ])
+        )
+
+      return res(JSON.stringify(signature))
+    })
+  })
+}
+
 // ---------------------------------------------------------------------------
 // Audio
 // ---------------------------------------------------------------------------
