@@ -1,16 +1,30 @@
-@if (countWaiting() !== 0) {
+@if (canFinish() || countWaiting() !== 0) {
   <my-alert class="d-block mb-4" type="primary">
-    <div i18n>
-      {countWaiting(), plural, =1 {1 recording is waiting} other {{{ countWaiting() }} recordings are waiting}} to be published as a single video.
-    </div>
+    @if (countWaiting() !== 0) {
+      <div class="mb-1" i18n>
+        {countWaiting(), plural, =1 {1 recording is waiting} other {{{ countWaiting() }} recordings are waiting}} to be published as a single video.
+      </div>
+    }
 
-    <div class="mt-1" i18n>
-      When your event is over, stop streaming then finish the live. Otherwise, the video is automatically created 12 hours after your last stream.
-    </div>
+    @if (ended()) {
+      <button type="button" class="peertube-button primary-button mt-2" [disabled]="finishing" (click)="retryVideoCreation()" i18n>
+        Create the video
+      </button>
+    } @else {
+      <div i18n>
+        When your event is over, stop streaming then finish the live. It ends the live permanently: you will not be able to stream in it again.
+      </div>
 
-    <button type="button" class="peertube-button primary-button mt-3" [disabled]="isStreaming() || finishing" (click)="finishLive()" i18n>
-      Finish live
-    </button>
+      @if (countWaiting() !== 0) {
+        <div class="mt-1" i18n>
+          If you do not finish it, the video is automatically created 12 hours after your last stream and the live stays open.
+        </div>
+      }
+
+      <button type="button" class="peertube-button primary-button mt-3" [disabled]="isStreaming() || finishing" (click)="finishLive()" i18n>
+        Finish live
+      </button>
+    }
   </my-alert>
 }
 

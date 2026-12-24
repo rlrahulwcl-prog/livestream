@@ -240,6 +240,15 @@ export class VideoLiveSettingsComponent implements OnInit, OnDestroy {
     return this.videoEdit.getVideoAttributes().state === VideoState.LIVE_ENDED
   }
 
+  hasCombinedReplay () {
+    return this.videoEdit.hasSavedCombinedReplay()
+  }
+
+  onLiveFinished () {
+    this.videoEdit.onLiveFinished()
+    this.form.patchValue(this.videoEdit.toLiveFormPatch())
+  }
+
   isStreaming () {
     return this.videoEdit.getVideoAttributes().state === VideoState.PUBLISHED
   }

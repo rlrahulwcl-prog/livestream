@@ -817,7 +817,7 @@ describe('Test video lives API validator', function () {
       await command.finish({ videoId: videoIdNotLive, expectedStatus: HttpStatusCode.NOT_FOUND_404 })
     })
 
-    it('Should fail without recordings to combine', async function () {
+    it('Should fail with a live that does not combine its replays', async function () {
       this.timeout(20000)
 
       await command.waitUntilWaiting({ videoId: video.id })

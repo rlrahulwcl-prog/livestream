@@ -7,7 +7,11 @@
 @if (!isLive()) {
   <my-alert type="danger" i18n>{{ getVideoName() }} is not a live.</my-alert>
 } @else if (hasEnded()) {
-  <my-alert type="primary" i18n>Your live has ended.</my-alert>
+  <my-alert class="d-block mb-4" type="primary" i18n>Your live has ended.</my-alert>
+
+  @if (hasCombinedReplay()) {
+    <my-live-combined-replay [video]="videoEdit.getVideoAttributes()" [ended]="true"></my-live-combined-replay>
+  }
 } @else {
   <form [formGroup]="form" id="video-manage-form">
     <my-alert class="d-block mb-4" type="primary">
@@ -25,7 +29,9 @@
       }
     </my-alert>
 
-    <my-live-combined-replay [video]="videoEdit.getVideoAttributes()"></my-live-combined-replay>
+    @if (hasCombinedReplay()) {
+      <my-live-combined-replay [video]="videoEdit.getVideoAttributes()" [ended]="false" (finished)="onLiveFinished()"></my-live-combined-replay>
+    }
 
     <div class="form-columns reverse" [ngClass]="{ disabled: isStreaming() }">
       <div>
@@ -145,8 +151,8 @@
                 <label i18n for="combineReplaysTrue" class="radio">One combined video</label>
 
                 <span class="form-group-description" i18n>
-                  Your recordings are kept until you finish the live, then published as a single video without the breaks. Use the same resolution and frame
-                  rate each time you stream to speed up the processing
+                  Your recordings are kept until you finish the live, then published as a single video without the breaks. Finishing the live ends it
+                  permanently. Use the same resolution and frame rate each time you stream to speed up the processing
                 </span>
               </div>
 

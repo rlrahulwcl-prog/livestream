@@ -818,6 +818,21 @@ export class VideoEdit {
     this.updateAfterChange()
   }
 
+  // The live has been finished on the server: its settings can't be updated anymore, so drop unsaved changes
+  onLiveFinished () {
+    this.metadata.state = VideoState.LIVE_ENDED
+    this.live = structuredClone(this.saveStore.live)
+
+    this.updateAfterChange()
+  }
+
+  // Uses the settings saved on the server, not the ones being edited
+  hasSavedCombinedReplay () {
+    const live = this.saveStore.live
+
+    return !!live && live.permanentLive && live.saveReplay && live.combineReplays
+  }
+
   toLiveFormPatch (): Required<LiveUpdateForm> {
     return {
       liveStreamKey: this.metadata.live.streamKey,
