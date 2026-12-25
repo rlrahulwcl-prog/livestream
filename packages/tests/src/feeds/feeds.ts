@@ -479,7 +479,7 @@ describe('Test syndication feeds', () => {
 
           expect(channel['itunes:explicit']).to.equal(true)
 
-          expect(channel['itunes:author']).to.equal('Stream Live')
+          expect(channel['itunes:author']).to.equal('PROFESSIONAL PHOTOGRAPHERS')
 
           {
             expect(channel['itunes:image']['@_href']).to.exist

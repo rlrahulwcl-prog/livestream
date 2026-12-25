@@ -345,7 +345,7 @@ function runTest (withObjectStorage: boolean) {
     }
   })
 
-  it('Should have a valid export in Stream Live format', async function () {
+  it('Should have a valid export in PROFESSIONAL PHOTOGRAPHERS format', async function () {
     this.timeout(120000)
 
     const zip = await downloadZIP(server, noahId)
@@ -719,7 +719,7 @@ function runTest (withObjectStorage: boolean) {
       await checkFileExistsInZIP(zip, actor.icon[0].url, '/activity-pub')
     }
 
-    // Stream Live format
+    // PROFESSIONAL PHOTOGRAPHERS format
     {
       const json = await parseZIPJSONFile<AccountExportJSON>(zip, 'peertube/account.json')
       expect(json.avatars).to.have.lengthOf(4)

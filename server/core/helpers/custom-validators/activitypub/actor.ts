@@ -88,7 +88,7 @@ export function sanitizeAndCheckActorObject (actor: ActivityPubActor) {
     (!actor.followers || isActivityPubUrlValid(actor.followers)) &&
     areActorUrlsOnActorHost(actor) &&
     // If this is a group (a channel), it should be attributed to an account
-    // In Stream Live we use this to attach a video channel to a specific account
+    // In PROFESSIONAL PHOTOGRAPHERS we use this to attach a video channel to a specific account
     (actor.type !== 'Group' || actor.attributedTo.length !== 0)
 }
 

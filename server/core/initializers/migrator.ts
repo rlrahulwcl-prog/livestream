@@ -32,8 +32,8 @@ async function migrate () {
   if (actualVersion === null) {
     logger.error(
       'Cannot find migration version. The database is corrupted or incomplete. ' +
-        ' If it is a new install, the first run of Stream Live may have resulted in an error: check your previous logs to find it. ' +
-        ' Then, restart Stream Live with an empty database'
+        ' If it is a new install, the first run of PROFESSIONAL PHOTOGRAPHERS may have resulted in an error: check your previous logs to find it. ' +
+        ' Then, restart PROFESSIONAL PHOTOGRAPHERS with an empty database'
     )
     process.exit(-1)
   }

@@ -95,7 +95,7 @@ export class PasswordConfirmationService {
     return this.server.getHTMLConfig().security.passwordConfirmation.enabled
   }
 
-  // Users of an external auth plugin (OpenID, SAML...) don't have a password Stream Live can check
+  // Users of an external auth plugin (OpenID, SAML...) don't have a password PROFESSIONAL PHOTOGRAPHERS can check
   private canConfirmPassword () {
     const user = this.auth.getUser()
     if (!user.pluginAuth) return true

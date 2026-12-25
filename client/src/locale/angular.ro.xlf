@@ -664,10 +664,10 @@
           <context context-type="linenumber">77</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6311125240007785484" datatype="html" xml:space="preserve">
+      <trans-unit id="4281716947120307262" datatype="html" xml:space="preserve">
         <source>Cannot retrieve OAuth Client credentials: <x id="PH" equiv-text="err.message"/>.
-Ensure you have correctly configured Stream Live (config/ directory), in particular the "webserver" section.</source>
-        <target state="translated">Nu se pot obține acreditările clientului OAuth: <x id="PH" equiv-text="err.message"/>. Asigură-te că ai configurat corect Stream Live (directorul config/), în special secțiunea "webserver".</target>
+Ensure you have correctly configured PROFESSIONAL PHOTOGRAPHERS (config/ directory), in particular the "webserver" section.</source>
+        <target state="translated">Nu se pot obține acreditările clientului OAuth: <x id="PH" equiv-text="err.message"/>. Asigură-te că ai configurat corect PROFESSIONAL PHOTOGRAPHERS (directorul config/), în special secțiunea "webserver".</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/core/auth/auth.service.ts</context><context context-type="linenumber">106</context></context-group></trans-unit>
       <trans-unit id="1519954996184640001" datatype="html" xml:space="preserve">
@@ -962,9 +962,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">52</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5919605085915842837" datatype="html" xml:space="preserve">
-        <source>Stream Live selects the appropriate theme depending on web browser preferences</source>
-        <target state="translated">Stream Live selectează tema potrivită în funcție de preferințele navigatorului web</target>
+      <trans-unit id="8984690974437879776" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS selects the appropriate theme depending on web browser preferences</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS selectează tema potrivită în funcție de preferințele navigatorului web</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/theme/theme.service.ts</context>
           <context context-type="linenumber">54</context>
@@ -2620,9 +2620,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">180</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8308117862908728563" datatype="html" xml:space="preserve">
-        <source>A <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>new version<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> of Stream Live is available: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target state="translated">O <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>nouă versiune<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> de Stream Live este disponibilă: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
+      <trans-unit id="6464598916829238579" datatype="html" xml:space="preserve">
+        <source>A <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>new version<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> of PROFESSIONAL PHOTOGRAPHERS is available: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <target state="translated">O <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>nouă versiune<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> de PROFESSIONAL PHOTOGRAPHERS este disponibilă: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-notifications/user-notification-content.component.html</context>
           <context context-type="linenumber">188</context>
@@ -4634,9 +4634,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">14</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4903480226952037563" datatype="html">
-        <source>Stream Live version</source>
-        <target>Versiunea Stream Live</target>
+      <trans-unit id="7197670829107959305" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS version</source>
+        <target>Versiunea PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-instance/instance-features-table.component.html</context>
           <context context-type="linenumber">8</context>
@@ -5007,9 +5007,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
         <target state="translated">Comunității tale nu i se permite să ruleze transmisiuni live pe platformă</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/community-based-config.component.ts</context><context context-type="linenumber">89</context></context-group></trans-unit>
-      <trans-unit id="275067324375925460" datatype="html" xml:space="preserve">
-        <source>Use https://sepiasearch.org as default search engine to search for content across all known Stream Live platforms</source>
-        <target state="translated">Folosește https://sepiasearch.org ca motor de căutare implicit pentru a căuta conținut pe toate platformele Stream Live cunoscute</target>
+      <trans-unit id="7097482212609356172" datatype="html" xml:space="preserve">
+        <source>Use https://sepiasearch.org as default search engine to search for content across all known PROFESSIONAL PHOTOGRAPHERS platforms</source>
+        <target state="translated">Folosește https://sepiasearch.org ca motor de căutare implicit pentru a căuta conținut pe toate platformele PROFESSIONAL PHOTOGRAPHERS cunoscute</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/community-based-config.component.ts</context><context context-type="linenumber">97</context></context-group></trans-unit>
       <trans-unit id="3246080307662107611" datatype="html" xml:space="preserve">
@@ -5515,9 +5515,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">9</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="703268579714649688" datatype="html" xml:space="preserve">
-        <source>If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcription on this video.</source>
-        <target state="translated">Dacă crezi că Stream Live greșește (videoclip în stare defectă după o cădere etc.), poți forța transcrierea acestui videoclip.</target>
+      <trans-unit id="4268808150290000061" datatype="html" xml:space="preserve">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (video in broken state after a crash etc.), you can force transcription on this video.</source>
+        <target state="translated">Dacă crezi că PROFESSIONAL PHOTOGRAPHERS greșește (videoclip în stare defectă după o cădere etc.), poți forța transcrierea acestui videoclip.</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context><context context-type="linenumber">133</context></context-group></trans-unit>
       <trans-unit id="8379380784906714196" datatype="html">
@@ -5528,17 +5528,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">134</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2418988196657410920" datatype="html">
-        <source>Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</source>
-        <target state="new">Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</target>
+      <trans-unit id="8914175566487298165" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</source>
+        <target state="new">PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2480459306388114754" datatype="html">
-        <source> If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</source>
-        <target state="new"> If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</target>
+      <trans-unit id="7298427089623765755" datatype="html">
+        <source> If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</source>
+        <target state="new"> If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">142</context>
@@ -5621,22 +5621,22 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
         <target state="translated">Forțează transcrierea</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context><context context-type="linenumber">129</context></context-group></trans-unit>
-      <trans-unit id="5316495877470645998" datatype="html">
-        <source>Stream Live considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</source>
-        <target state="new">Stream Live considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</target>
+      <trans-unit id="420935475127644639" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</source>
+        <target state="new">PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">132</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8467218786473750867" datatype="html" xml:space="preserve">
-        <source>Stream Live considers video "<x id="PH" equiv-text="video.name"/>" is already being transcoded.</source>
-        <target state="translated">Stream Live consideră că videoclipul „<x id="PH" equiv-text="video.name"/>” este deja transcodat.</target>
+      <trans-unit id="5010120421620446214" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="video.name"/>" is already being transcoded.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS consideră că videoclipul „<x id="PH" equiv-text="video.name"/>” este deja transcodat.</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context><context context-type="linenumber">493</context></context-group></trans-unit>
-      <trans-unit id="1063815715727239522" datatype="html" xml:space="preserve">
-        <source>If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcoding on this video.</source>
-        <target state="translated">Dacă crezi că Stream Live greșește (videoclip în stare defectă după o cădere etc.), poți forța transcodarea acestui videoclip.</target>
+      <trans-unit id="3766048014657846285" datatype="html" xml:space="preserve">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (video in broken state after a crash etc.), you can force transcoding on this video.</source>
+        <target state="translated">Dacă crezi că PROFESSIONAL PHOTOGRAPHERS greșește (videoclip în stare defectă după o cădere etc.), poți forța transcodarea acestui videoclip.</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context><context context-type="linenumber">494</context></context-group></trans-unit>
       <trans-unit id="7156954400387104530" datatype="html">
@@ -5647,17 +5647,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">495</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1369082046947133270" datatype="html">
-        <source>Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</source>
-        <target state="new">Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</target>
+      <trans-unit id="175865653073932517" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</source>
+        <target state="new">PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">499</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2020353797079933462" datatype="html">
-        <source> If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</source>
-        <target state="new"> If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</target>
+      <trans-unit id="4908898443458124199" datatype="html">
+        <source> If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</source>
+        <target state="new"> If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">502</context>
@@ -6290,17 +6290,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
         <target state="translated">Dacă dorești să publici videoclipuri, <x id="START_LINK" ctype="x-a" equiv-text="&lt;a routerLink=&quot;/about/contact&quot;&gt;"/>contactează-ne<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>.</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+about/about-instance/instance-stat-rules.component.html</context><context context-type="linenumber">202</context></context-group></trans-unit>
-      <trans-unit id="1985674775172177775" datatype="html" xml:space="preserve">
-        <source>This platform is powered by Stream Live</source>
-        <target state="translated">Această platformă funcționează cu Stream Live</target>
+      <trans-unit id="6437894232663928124" datatype="html" xml:space="preserve">
+        <source>This platform is powered by PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Această platformă funcționează cu PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">3,4</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="293698378621318290" datatype="html" xml:space="preserve">
-        <source>Stream Live is a self-hosted ActivityPub-federated video streaming platform using P2P directly in your web browser.</source>
-        <target state="translated">Stream Live este o platformă auto-găzduită de streaming video federată prin ActivityPub care utilizează P2P direct în navigatorul tău web.</target>
+      <trans-unit id="1149483614808368625" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS is a self-hosted ActivityPub-federated video streaming platform using P2P directly in your web browser.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS este o platformă auto-găzduită de streaming video federată prin ActivityPub care utilizează P2P direct în navigatorul tău web.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">10,11</context>
@@ -6891,17 +6891,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6924274145651501854" datatype="html" xml:space="preserve">
-        <source>You can subscribe to the channel via any ActivityPub-capable fediverse instance (Stream Live or Mastodon for example).</source>
-        <target state="translated">Te poți abona la canal prin orice instanță fediverse care suportă ActivityPub (de exemplu Stream Live sau Mastodon).</target>
+      <trans-unit id="4101313319013676567" datatype="html" xml:space="preserve">
+        <source>You can subscribe to the channel via any ActivityPub-capable fediverse instance (PROFESSIONAL PHOTOGRAPHERS or Mastodon for example).</source>
+        <target state="translated">Te poți abona la canal prin orice instanță fediverse care suportă ActivityPub (de exemplu PROFESSIONAL PHOTOGRAPHERS sau Mastodon).</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-user-subscription/remote-subscribe.component.html</context>
           <context context-type="linenumber">25,26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7681488690501069900" datatype="html" xml:space="preserve">
-        <source>You can interact with this via any ActivityPub-capable fediverse instance (Stream Live or Mastodon for example).</source>
-        <target state="translated">Poți interacționa cu acesta prin orice instanță fediverse care suportă ActivityPub (de exemplu Stream Live sau Mastodon).</target>
+      <trans-unit id="2761901127491651884" datatype="html" xml:space="preserve">
+        <source>You can interact with this via any ActivityPub-capable fediverse instance (PROFESSIONAL PHOTOGRAPHERS or Mastodon for example).</source>
+        <target state="translated">Poți interacționa cu acesta prin orice instanță fediverse care suportă ActivityPub (de exemplu PROFESSIONAL PHOTOGRAPHERS sau Mastodon).</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-user-subscription/remote-subscribe.component.html</context>
           <context context-type="linenumber">31,32</context>
@@ -7064,9 +7064,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1750347421815241535" datatype="html">
-        <source>We are sorry, you cannot recover your password because your instance administrator did not configure the Stream Live email system.</source>
-        <target>Ne pare rău, nu vă puteți recupera parola deoarece administratorul instanței dvs. nu a configurat sistemul de e-mail Stream Live.</target>
+      <trans-unit id="2488243342574486333" datatype="html">
+        <source>We are sorry, you cannot recover your password because your instance administrator did not configure the PROFESSIONAL PHOTOGRAPHERS email system.</source>
+        <target>Ne pare rău, nu vă puteți recupera parola deoarece administratorul instanței dvs. nu a configurat sistemul de e-mail PROFESSIONAL PHOTOGRAPHERS.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">149</context>
@@ -7347,9 +7347,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">28,29</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1387047133006383832" datatype="html" xml:space="preserve">
-        <source>A directory containing an export in custom Stream Live JSON format that can be used to re-import your account on another Stream Live instance</source>
-        <target state="translated">Un director care conține un export în format JSON personalizat Stream Live care poate fi folosit pentru a-ți reimporta contul pe o altă instanță Stream Live</target>
+      <trans-unit id="7505941580064208732" datatype="html" xml:space="preserve">
+        <source>A directory containing an export in custom PROFESSIONAL PHOTOGRAPHERS JSON format that can be used to re-import your account on another PROFESSIONAL PHOTOGRAPHERS instance</source>
+        <target state="translated">Un director care conține un export în format JSON personalizat PROFESSIONAL PHOTOGRAPHERS care poate fi folosit pentru a-ți reimporta contul pe o altă instanță PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-export.component.html</context>
           <context context-type="linenumber">29,30</context>
@@ -7463,9 +7463,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">115</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8525835710401707786" datatype="html" xml:space="preserve">
-        <source>Including video files is required if you want to re-import your videos on another Stream Live website</source>
-        <target state="translated">Includerea fișierelor videoclip este necesară dacă dorești să re-importi videoclipurile pe un alt site Stream Live</target>
+      <trans-unit id="5607947265126721838" datatype="html" xml:space="preserve">
+        <source>Including video files is required if you want to re-import your videos on another PROFESSIONAL PHOTOGRAPHERS website</source>
+        <target state="translated">Includerea fișierelor videoclip este necesară dacă dorești să re-importi videoclipurile pe un alt site PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-export.component.html</context>
           <context context-type="linenumber">118</context>
@@ -7500,17 +7500,17 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">4,5</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2381253728302609609" datatype="html" xml:space="preserve">
-        <source>You can import an archive created by another Stream Live website.</source>
-        <target state="translated">Poți importa un arhiv creat de un alt site Stream Live.</target>
+      <trans-unit id="7493304092683995294" datatype="html" xml:space="preserve">
+        <source>You can import an archive created by another PROFESSIONAL PHOTOGRAPHERS website.</source>
+        <target state="translated">Poți importa un arhiv creat de un alt site PROFESSIONAL PHOTOGRAPHERS.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">10,12</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1617168831132090807" datatype="html" xml:space="preserve">
-        <source>This is an <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> tool and not a migration tool. It's the reason why data (like channels or videos) is duplicated and not moved from your previous Stream Live website. </source>
-        <target state="translated">Aceasta este o unealtă de <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> și nu o unealtă de migrare. Din acest motiv, datele (cum ar fi canale sau videoclipuri) sunt duplicate și nu mutate de pe site-ul tău anterior Stream Live. </target>
+      <trans-unit id="7622507348385340542" datatype="html" xml:space="preserve">
+        <source>This is an <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> tool and not a migration tool. It's the reason why data (like channels or videos) is duplicated and not moved from your previous PROFESSIONAL PHOTOGRAPHERS website. </source>
+        <target state="translated">Aceasta este o unealtă de <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> și nu o unealtă de migrare. Din acest motiv, datele (cum ar fi canale sau videoclipuri) sunt duplicate și nu mutate de pe site-ul tău anterior PROFESSIONAL PHOTOGRAPHERS. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">13,17</context>
@@ -7620,9 +7620,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5466645286636730704" datatype="html" xml:space="preserve">
-        <source>You can't re-import an archive because you already have an import that is currently being processed by Stream Live.</source>
-        <target state="translated">Nu poți re-importa un arhiv deoarece ai deja un import care este în curs de procesare de către Stream Live.</target>
+      <trans-unit id="5640945115922899590" datatype="html" xml:space="preserve">
+        <source>You can't re-import an archive because you already have an import that is currently being processed by PROFESSIONAL PHOTOGRAPHERS.</source>
+        <target state="translated">Nu poți re-importa un arhiv deoarece ai deja un import care este în curs de procesare de către PROFESSIONAL PHOTOGRAPHERS.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">55</context>
@@ -8208,9 +8208,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">87</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="673569956787280628" datatype="html" xml:space="preserve">
-        <source>If you confirm, Stream Live will:</source>
-        <target state="translated">Dacă confirmi, Stream Live va:</target>
+      <trans-unit id="8043142894202102782" datatype="html" xml:space="preserve">
+        <source>If you confirm, PROFESSIONAL PHOTOGRAPHERS will:</source>
+        <target state="translated">Dacă confirmi, PROFESSIONAL PHOTOGRAPHERS va:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-preview.component.html</context>
           <context context-type="linenumber">15,17</context>
@@ -8248,9 +8248,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">91</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="592716194447645697" datatype="html" xml:space="preserve">
-        <source>Welcome to Stream Live</source>
-        <target state="translated">Bine ai venit la Stream Live</target>
+      <trans-unit id="7791526785312893384" datatype="html" xml:space="preserve">
+        <source>Welcome to PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Bine ai venit la PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-welcome.component.html</context>
           <context context-type="linenumber">7,9</context>
@@ -8304,33 +8304,33 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">24</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3423329085638006436" datatype="html" xml:space="preserve">
-        <source>Official Stream Live website:</source>
-        <target state="translated">Site-ul oficial Stream Live:</target>
+      <trans-unit id="5479605631030769504" datatype="html" xml:space="preserve">
+        <source>Official PROFESSIONAL PHOTOGRAPHERS website:</source>
+        <target state="translated">Site-ul oficial PROFESSIONAL PHOTOGRAPHERS:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">28,30</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6400421085710367037" datatype="html" xml:space="preserve">
-        <source>Blog post, get help or discover Stream Live</source>
-        <target state="translated">Articol de blog, ajutor sau descoperă Stream Live</target>
+      <trans-unit id="6751025181564500962" datatype="html" xml:space="preserve">
+        <source>Blog post, get help or discover PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Articol de blog, ajutor sau descoperă PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">30,31</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="457329833123739051" datatype="html" xml:space="preserve">
-        <source>Public Stream Live index:</source>
-        <target state="translated">Index public Stream Live:</target>
+      <trans-unit id="6792994219857629098" datatype="html" xml:space="preserve">
+        <source>Public PROFESSIONAL PHOTOGRAPHERS index:</source>
+        <target state="translated">Index public PROFESSIONAL PHOTOGRAPHERS:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">34,36</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5355857533356904741" datatype="html" xml:space="preserve">
-        <source>Put your platform on the official Stream Live public index</source>
-        <target state="translated">Adaugă platforma ta în indexul public oficial Stream Live</target>
+      <trans-unit id="6115680322928364118" datatype="html" xml:space="preserve">
+        <source>Put your platform on the official PROFESSIONAL PHOTOGRAPHERS public index</source>
+        <target state="translated">Adaugă platforma ta în indexul public oficial PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">36,37</context>
@@ -9858,9 +9858,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">34</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2851647998859415478" datatype="html" xml:space="preserve">
-        <source>Platform powered by <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;fw-bold&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
-        <target state="translated">Platformă realizată cu <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;fw-bold&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
+      <trans-unit id="5019680046493376572" datatype="html" xml:space="preserve">
+        <source>Platform powered by <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;fw-bold&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
+        <target state="translated">Platformă realizată cu <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;fw-bold&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/menu/menu.component.html</context>
           <context context-type="linenumber">108</context>
@@ -10135,9 +10135,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Permite importul cu URL HTTP (ex: YouTube)</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">355</context></context-group></trans-unit>
-      <trans-unit id="5387954650417833779" datatype="html" xml:space="preserve">
-        <source>⚠️ If enabled, we recommend to use <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/maintain/configuration#security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to prevent private URL access from your Stream Live server</source>
-        <target state="translated">⚠️ Dacă este activat, recomandăm să folosești <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/maintain/configuration#security&quot;&gt;"/>un proxy HTTP<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> pentru a preveni accesul la URL-uri private din partea serverului tău Stream Live</target>
+      <trans-unit id="5949845813414996588" datatype="html" xml:space="preserve">
+        <source>⚠️ If enabled, we recommend to use <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/maintain/configuration#security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to prevent private URL access from your PROFESSIONAL PHOTOGRAPHERS server</source>
+        <target state="translated">⚠️ Dacă este activat, recomandăm să folosești <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/maintain/configuration#security&quot;&gt;"/>un proxy HTTP<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> pentru a preveni accesul la URL-uri private din partea serverului tău PROFESSIONAL PHOTOGRAPHERS</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">359</context></context-group></trans-unit>
       <trans-unit id="7627544798203088407" datatype="html">
@@ -10223,9 +10223,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Doar audio</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-admin/admin-config.service.ts</context><context context-type="linenumber">59</context></context-group></trans-unit>
-      <trans-unit id="8008020299641094391" datatype="html" xml:space="preserve">
-        <source>"Split audio and video" must be enabled for the Stream Live player to propose an "Audio only" resolution to users</source>
-        <target state="translated">„Separă audio și video” trebuie activat pentru ca playerul Stream Live să propună utilizatorilor o rezoluție „Doar audio”</target>
+      <trans-unit id="9146219550725698023" datatype="html" xml:space="preserve">
+        <source>"Split audio and video" must be enabled for the PROFESSIONAL PHOTOGRAPHERS player to propose an "Audio only" resolution to users</source>
+        <target state="translated">„Separă audio și video” trebuie activat pentru ca playerul PROFESSIONAL PHOTOGRAPHERS să propună utilizatorilor o rezoluție „Doar audio”</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-admin/admin-config.service.ts</context><context context-type="linenumber">61</context></context-group></trans-unit>
       <trans-unit id="7756250490108954499" datatype="html">
@@ -10400,9 +10400,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Unul dintre rapoartele tale de abuz a fost acceptat sau respins de moderatorii platformei</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+my-account/my-account-settings/my-account-notification-preferences/my-account-notification-preferences.component.ts</context><context context-type="linenumber">109</context></context-group></trans-unit>
-      <trans-unit id="5742560084368072056" datatype="html" xml:space="preserve">
-        <source>A new Stream Live version is available</source>
-        <target state="translated">O nouă versiune Stream Live este disponibilă</target>
+      <trans-unit id="4257494910122960507" datatype="html" xml:space="preserve">
+        <source>A new PROFESSIONAL PHOTOGRAPHERS version is available</source>
+        <target state="translated">O nouă versiune PROFESSIONAL PHOTOGRAPHERS este disponibilă</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+my-account/my-account-settings/my-account-notification-preferences/my-account-notification-preferences.component.ts</context><context context-type="linenumber">110</context></context-group></trans-unit>
       <trans-unit id="2560339336098442670" datatype="html" xml:space="preserve">
@@ -11319,9 +11319,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">181</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1234260332915254411" datatype="html" xml:space="preserve">
-        <source>Stream Live instance host</source>
-        <target state="translated">Gazdă instanță Stream Live</target>
+      <trans-unit id="102230108471280252" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS instance host</source>
+        <target state="translated">Gazdă instanță PROFESSIONAL PHOTOGRAPHERS</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+search/search-filters.component.html</context><context context-type="linenumber">191</context></context-group></trans-unit>
       <trans-unit id="8244789432276387088" datatype="html" xml:space="preserve">
@@ -12703,9 +12703,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">8</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="674735790904265013" datatype="html" xml:space="preserve">
-        <source>Chapters can also be set in the video description. Check the format <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot; class=&quot;alert-link&quot;&gt;"/>in the Stream Live documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
-        <target state="translated">Capitolele pot fi setate și în descrierea videoclipului. Verifică formatul <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot; class=&quot;alert-link&quot;&gt;"/>în documentația Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
+      <trans-unit id="8203979184819754927" datatype="html" xml:space="preserve">
+        <source>Chapters can also be set in the video description. Check the format <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot; class=&quot;alert-link&quot;&gt;"/>in the PROFESSIONAL PHOTOGRAPHERS documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
+        <target state="translated">Capitolele pot fi setate și în descrierea videoclipului. Verifică formatul <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot; class=&quot;alert-link&quot;&gt;"/>în documentația PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+videos-publish-manage/shared-manage/chapters/video-chapters.component.html</context>
           <context context-type="linenumber">14,17</context>
@@ -13470,9 +13470,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Activează descărcarea</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+videos-publish-manage/shared-manage/customization/video-customization.component.html</context><context context-type="linenumber">67</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-video/bulk-update-videos-modal.component.ts</context><context context-type="linenumber">125</context></context-group></trans-unit>
-      <trans-unit id="571101449563644352" datatype="html" xml:space="preserve">
-        <source>See <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/use/create-upload-video#publish-a-live&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>the documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to learn how to use the Stream Live live streaming feature. </source>
-        <target state="translated">Consultă <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/use/create-upload-video#publish-a-live&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentația<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> pentru a afla cum să folosești funcția de live Stream Live. </target>
+      <trans-unit id="2436777895599533833" datatype="html" xml:space="preserve">
+        <source>See <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/use/create-upload-video#publish-a-live&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>the documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to learn how to use the PROFESSIONAL PHOTOGRAPHERS live streaming feature. </source>
+        <target state="translated">Consultă <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/use/create-upload-video#publish-a-live&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentația<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> pentru a afla cum să folosești funcția de live PROFESSIONAL PHOTOGRAPHERS. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+videos-publish-manage/shared-manage/live-settings/live-documentation-link.component.html</context>
           <context context-type="linenumber">2,5</context>
@@ -15149,85 +15149,85 @@ The link will expire within 1 hour.</source>
         <source>&lt;strong&gt;Allow&lt;/strong&gt; any user &lt;strong&gt;to register&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;Permite&lt;/strong&gt; oricărui utilizator &lt;strong&gt;să se înregistreze&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">168</context></context-group></trans-unit>
       <trans-unit id="801162573289021003" datatype="html" xml:space="preserve">
         <source>Allow users to &lt;strong&gt;apply for registration&lt;/strong&gt; on your platform</source>
         <target state="translated">Permite utilizatorilor să &lt;strong&gt;solicite înregistrarea&lt;/strong&gt; pe platforma ta</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">178</context></context-group></trans-unit>
       <trans-unit id="7806027071187877900" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Disable&lt;/strong&gt; user &lt;strong&gt;registration&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;Dezactivează&lt;/strong&gt; &lt;strong&gt;înregistrarea&lt;/strong&gt; utilizatorilor</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">188</context></context-group></trans-unit>
       <trans-unit id="3048784583227512257" datatype="html" xml:space="preserve">
         <source>Require &lt;strong&gt;moderator approval&lt;/strong&gt; for videos published by your community</source>
         <target state="translated">Necesită &lt;strong&gt;aprobarea moderatorului&lt;/strong&gt; pentru videoclipurile publicate de comunitatea ta</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">199</context></context-group></trans-unit>
       <trans-unit id="5342918468732313132" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; new users &lt;strong&gt;from uploading videos&lt;/strong&gt; (can be changed by moderators)</source>
         <target state="translated">&lt;strong&gt;Previne&lt;/strong&gt; utilizatorii noi &lt;strong&gt;să încarce videoclipuri&lt;/strong&gt; (poate fi modificat de moderatori)</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">226</context></context-group></trans-unit>
       <trans-unit id="8937536900458817451" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Not limit the amount of videos&lt;/strong&gt; new users can upload</source>
         <target state="translated">&lt;strong&gt;Nu limita numărul de videoclipuri&lt;/strong&gt; pe care utilizatorii noi le pot încărca</target>
         
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">230</context></context-group></trans-unit>
       <trans-unit id="6750683208657917557" datatype="html" xml:space="preserve">
         <source>Set &lt;strong&gt;video quota to <x id="PH" equiv-text="getBytes(this.videoQuota, 0)"/>&lt;/strong&gt; for new users (can be changed by moderators)</source>
         <target state="translated">Setează &lt;strong&gt;cota de videoclipuri la <x id="PH" equiv-text="getBytes(this.videoQuota, 0)"/>&lt;/strong&gt; pentru utilizatorii noi (poate fi modificată de moderatori)</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">234</context></context-group></trans-unit>
       <trans-unit id="5663976721315204489" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to import and synchronize&lt;/strong&gt; videos from remote platforms (YouTube, Vimeo...)</source>
         <target state="translated">&lt;strong&gt;Permiteți utilizatorilor dvs. de pe&lt;/strong&gt; &lt;strong&gt; să importe și să sincronizeze videoclipuri de pe&lt;/strong&gt; de pe platforme externe (YouTube, Vimeo...)</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">260</context></context-group></trans-unit>
       <trans-unit id="4936759942517379026" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; your users &lt;strong&gt;from importing videos&lt;/strong&gt; from remote platforms</source>
         <target state="translated">&lt;strong&gt;Împiedicați utilizatorii&lt;/strong&gt; &lt;strong&gt; să importe videoclipuri&lt;/strong&gt; de pe platforme externe</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">265</context></context-group></trans-unit>
       <trans-unit id="7110073515390971316" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to stream lives&lt;/strong&gt; and chat with their viewers using the &lt;strong&gt;Livechat&lt;/strong&gt; plugin</source>
         <target state="translated">&lt;strong&gt;Permiteți utilizatorilor de pe&lt;/strong&gt; &lt;strong&gt; să creeze un flux live pe&lt;/strong&gt; și să discute cu spectatorii lor folosind pluginul &lt;strong&gt;Livechat&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">284</context></context-group></trans-unit>
       <trans-unit id="3769529336397241157" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; your users from running &lt;strong&gt;live streams&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;Împiedicați utilizatorii site-ului&lt;/strong&gt; să difuzeze fluxuri live pe &lt;strong&gt;&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">288</context></context-group></trans-unit>
       <trans-unit id="3112814596265051794" datatype="html" xml:space="preserve">
         <source>Set the &lt;strong&gt;default video privacy&lt;/strong&gt; to &lt;strong&gt;Internal&lt;/strong&gt;</source>
         <target state="translated">Setați setarea implicită pentru confidențialitatea videoclipurilor din „ &lt;strong&gt;” (&lt;/strong&gt; ) la „ &lt;strong&gt;” (Intern)&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">306</context></context-group></trans-unit>
       <trans-unit id="4274451041982561878" datatype="html" xml:space="preserve">
         <source>Set the &lt;strong&gt;default video privacy&lt;/strong&gt; to &lt;strong&gt;Public&lt;/strong&gt;</source>
         <target state="translated">Setează &lt;strong&gt;confidențialitatea implicită a videoclipului&lt;/strong&gt; la &lt;strong&gt;Public&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">310</context></context-group></trans-unit>
       <trans-unit id="8003967585929454038" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Require approval&lt;/strong&gt; by default of new video comment</source>
         <target state="translated">&lt;strong&gt;Cere aprobarea&lt;/strong&gt; implicită a comentariilor noi la videoclip</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">326</context></context-group></trans-unit>
       <trans-unit id="7441473480860312458" datatype="html">
         <source>&lt;strong&gt;Only recommend videos of your platform&lt;/strong&gt; by default next to new videos</source>
@@ -15236,79 +15236,79 @@ The link will expire within 1 hour.</source>
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">341</context>
         </context-group>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       </trans-unit>
       <trans-unit id="4418462159149044975" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Enable P2P streaming&lt;/strong&gt; by default for anonymous and new users</source>
         <target state="translated">&lt;strong&gt;Activează streaming-ul P2P&lt;/strong&gt; implicit pentru utilizatorii anonimi și cei noi</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">363</context></context-group></trans-unit>
       <trans-unit id="168249800849144901" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Disable P2P streaming&lt;/strong&gt; by default for anonymous and new users</source>
         <target state="translated">&lt;strong&gt;Dezactivează streaming-ul P2P&lt;/strong&gt; implicit pentru utilizatorii anonimi și cei noi</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">367</context></context-group></trans-unit>
       <trans-unit id="3562838477245844067" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; external platforms/users to &lt;strong&gt;subscribe&lt;/strong&gt; to your content</source>
         <target state="translated">&lt;strong&gt;Permite&lt;/strong&gt; platformelor/utilizatorilor externi să se &lt;strong&gt;aboneze&lt;/strong&gt; la conținutul tău</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">389</context></context-group></trans-unit>
       <trans-unit id="3834301287198491897" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; external platforms/users to &lt;strong&gt;subscribe to your content&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;Prevent&lt;/strong&gt; platformele sau utilizatorii externi să se &lt;strong&gt;aboneze la conținutul tău&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">394</context></context-group></trans-unit>
       <trans-unit id="2421351872465897229" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Save a copy&lt;/strong&gt; of the uploaded video file</source>
         <target state="translated">&lt;strong&gt;Salvează o copie&lt;/strong&gt; a fișierului video încărcat</target>
         
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">411</context></context-group></trans-unit>
       <trans-unit id="3196732949948954586" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to replace a video&lt;/strong&gt; that has already been published</source>
         <target state="translated">&lt;strong&gt;Permite&lt;/strong&gt; utilizatorilor tăi &lt;strong&gt;să înlocuiască un video&lt;/strong&gt; care a fost deja publicat</target>
         
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">429</context></context-group></trans-unit>
       <trans-unit id="1216660260185422329" datatype="html" xml:space="preserve">
         <source>Set &lt;a href="https://sepiasearch.org" target="_blank"&gt;SepiaSearch&lt;/a&gt; as &lt;strong&gt;default search engine&lt;/strong&gt;</source>
         <target state="translated">Setează &lt;a href="https://sepiasearch.org" target="_blank"&gt;SepiaSearch&lt;/a&gt; ca &lt;strong&gt;motor de căutare implicit&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">464</context></context-group></trans-unit>
       <trans-unit id="7258464719094694611" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Enable automatic transcription&lt;/strong&gt; of videos to create subtitles and improve accessibility</source>
         <target state="translated">&lt;strong&gt;Activează transcrierea automată&lt;/strong&gt; a videoclipurilor pentru a crea subtitrări și a îmbunătăți accesibilitatea</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">481</context></context-group></trans-unit>
       <trans-unit id="8115142822298621193" datatype="html" xml:space="preserve">
         <source>The plugin &lt;strong&gt;must be configured&lt;/strong&gt; after the pre-configuration wizard confirmation.</source>
         <target state="translated">Pluginul &lt;strong&gt;trebuie configurat&lt;/strong&gt; după confirmarea asistentului de pre-configurare.</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">491</context></context-group></trans-unit>
       <trans-unit id="7555586666437103751" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;LDAP&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">Instalează pluginul de autentificare &lt;strong&gt;LDAP&lt;/strong&gt;.</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">495</context></context-group></trans-unit>
       <trans-unit id="6740504336459164358" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;SAML 2.0&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">Instalează pluginul de autentificare &lt;strong&gt;SAML 2.0&lt;/strong&gt;.</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">501</context></context-group></trans-unit>
       <trans-unit id="5853661417734866559" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;OpenID Connect&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">Instalează pluginul de autentificare &lt;strong&gt;OpenID Connect&lt;/strong&gt;.</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">507</context></context-group></trans-unit>
       <trans-unit id="1068153312491986796" datatype="html" xml:space="preserve">
         <source>Display privacy warning</source>
@@ -15320,9 +15320,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Afișează bara de control a playerului</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-share-modal/share-video.component.html</context><context context-type="linenumber">216</context></context-group></trans-unit>
-      <trans-unit id="461872715205758843" datatype="html" xml:space="preserve">
-        <source>Display Stream Live button link</source>
-        <target state="translated">Afișează linkul butonului Stream Live</target>
+      <trans-unit id="7785843419254168595" datatype="html" xml:space="preserve">
+        <source>Display PROFESSIONAL PHOTOGRAPHERS button link</source>
+        <target state="translated">Afișează linkul butonului PROFESSIONAL PHOTOGRAPHERS</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-share-modal/share-video.component.html</context><context context-type="linenumber">225</context></context-group></trans-unit>
       <trans-unit id="5898371297224932546" datatype="html" xml:space="preserve">
@@ -16067,9 +16067,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">63</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="751011518444973295" datatype="html" xml:space="preserve">
-        <source>You can comment using an account on any ActivityPub-compatible instance (Stream Live/Mastodon account for example).</source>
-        <target state="translated">Poți comenta folosind un cont de pe orice instanță compatibilă ActivityPub (de exemplu, un cont Stream Live/Mastodon).</target>
+      <trans-unit id="8283980690659894146" datatype="html" xml:space="preserve">
+        <source>You can comment using an account on any ActivityPub-compatible instance (PROFESSIONAL PHOTOGRAPHERS/Mastodon account for example).</source>
+        <target state="translated">Poți comenta folosind un cont de pe orice instanță compatibilă ActivityPub (de exemplu, un cont PROFESSIONAL PHOTOGRAPHERS/Mastodon).</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+video-watch/shared/comment/video-comment-add.component.html</context>
           <context context-type="linenumber">72,73</context>
@@ -17536,9 +17536,9 @@ The link will expire within 1 hour.</source>
         <target state="translated"><x id="START_BLOCK_IF" equiv-text="@if (hasMultipleRegistrations()) {"/> Un e-mail va fi trimis fiecărui utilizator pentru a-i explica că i-a fost creat contul, împreună cu răspunsul de moderare pe care îl vei scrie mai jos. <x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Un e-mail va fi trimis la <x id="START_EMPHASISED_TEXT" ctype="x-em" equiv-text="&lt;em&gt;"/><x id="INTERPOLATION" equiv-text="{{ registration.email }}"/><x id="CLOSE_EMPHASISED_TEXT" ctype="x-em" equiv-text="&lt;/em&gt;"/> pentru a-i explica că i-a fost creat contul, împreună cu răspunsul de moderare pe care îl vei scrie mai jos. <x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">55</context></context-group></trans-unit>
-      <trans-unit id="4546735499982572925" datatype="html" xml:space="preserve">
-        <source>Emails are not enabled on this instance so Stream Live won't be able to send an email explaining accounts have been created.</source>
-        <target state="translated">E-mailurile nu sunt activate pe această instanță, deci Stream Live nu va putea trimite un e-mail care să explice că au fost create conturi.</target>
+      <trans-unit id="2445018009721391748" datatype="html" xml:space="preserve">
+        <source>Emails are not enabled on this instance so PROFESSIONAL PHOTOGRAPHERS won't be able to send an email explaining accounts have been created.</source>
+        <target state="translated">E-mailurile nu sunt activate pe această instanță, deci PROFESSIONAL PHOTOGRAPHERS nu va putea trimite un e-mail care să explice că au fost create conturi.</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">65</context></context-group></trans-unit>
       <trans-unit id="616706496397696409" datatype="html" xml:space="preserve">
@@ -17546,9 +17546,9 @@ The link will expire within 1 hour.</source>
         <target state="translated"><x id="START_BLOCK_IF" equiv-text="@if (hasMultipleRegistrations()) {"/> Un e-mail va fi trimis fiecărui utilizator pentru a-i explica că cererea sa de înregistrare a fost <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>respinsă<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> cu răspunsul de moderare pe care îl vei scrie mai jos. <x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> Un e-mail va fi trimis la <x id="START_EMPHASISED_TEXT" ctype="x-em" equiv-text="&lt;em&gt;"/><x id="INTERPOLATION" equiv-text="{{ registration.email }}"/><x id="CLOSE_EMPHASISED_TEXT" ctype="x-em" equiv-text="&lt;/em&gt;"/> pentru a-i explica că cererea sa de înregistrare a fost <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>respinsă<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> cu răspunsul de moderare pe care îl vei scrie mai jos. <x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">78</context></context-group></trans-unit>
-      <trans-unit id="6343918802503991652" datatype="html" xml:space="preserve">
-        <source>Emails are not enabled on this instance so Stream Live won't be able to send an email explaining registration requests have been rejected.</source>
-        <target state="translated">E-mailurile nu sunt activate pe această instanță, deci Stream Live nu va putea trimite un e-mail care să explice că cererile de înregistrare au fost respinse.</target>
+      <trans-unit id="9168756967246466626" datatype="html" xml:space="preserve">
+        <source>Emails are not enabled on this instance so PROFESSIONAL PHOTOGRAPHERS won't be able to send an email explaining registration requests have been rejected.</source>
+        <target state="translated">E-mailurile nu sunt activate pe această instanță, deci PROFESSIONAL PHOTOGRAPHERS nu va putea trimite un e-mail care să explice că cererile de înregistrare au fost respinse.</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">89</context></context-group></trans-unit>
       <trans-unit id="8494092276635837685" datatype="html" xml:space="preserve">
@@ -18501,9 +18501,9 @@ The link will expire within 1 hour.</source>
         <target state="translated"><x id="PH" equiv-text="this.actor().name"/> (pagina instanței)</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-actor-image/actor-avatar.component.ts</context><context context-type="linenumber">62</context></context-group></trans-unit>
-      <trans-unit id="2096267508110459899" datatype="html" xml:space="preserve">
-        <source><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatible<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> that also supports <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>custom Stream Live HTML tags<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatibil<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> care suportă și <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>etichete HTML personalizate Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
+      <trans-unit id="5327985614257019464" datatype="html" xml:space="preserve">
+        <source><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatible<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> that also supports <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>custom PROFESSIONAL PHOTOGRAPHERS HTML tags<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatibil<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> care suportă și <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>etichete HTML personalizate PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-custom-markup/custom-markup-help.component.html</context>
           <context context-type="linenumber">2,3</context>
@@ -19482,9 +19482,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6894325161302143779" datatype="html" xml:space="preserve">
-        <source>This plugin is developed by Framasoft, the not-for-profit that develops Stream Live</source>
-        <target state="translated">Acest plugin este dezvoltat de Framasoft, organizația nonprofit care dezvoltă Stream Live</target>
+      <trans-unit id="3602185809822091096" datatype="html" xml:space="preserve">
+        <source>This plugin is developed by Framasoft, the not-for-profit that develops PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Acest plugin este dezvoltat de Framasoft, organizația nonprofit care dezvoltă PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/plugins/plugin-search/plugin-search.component.html</context>
           <context context-type="linenumber">48</context>
@@ -19498,9 +19498,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">49</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3124362875622956505" datatype="html" xml:space="preserve">
-        <source>This plugin is recommended by Framasoft, the not-for-profit that develops Stream Live</source>
-        <target state="translated">Acest plugin este recomandat de Framasoft, organizația nonprofit care dezvoltă Stream Live</target>
+      <trans-unit id="7287797655285767417" datatype="html" xml:space="preserve">
+        <source>This plugin is recommended by Framasoft, the not-for-profit that develops PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Acest plugin este recomandat de Framasoft, organizația nonprofit care dezvoltă PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/plugins/plugin-search/plugin-search.component.html</context>
           <context context-type="linenumber">53</context>
@@ -19700,9 +19700,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">3</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="471515310587777466" datatype="html" xml:space="preserve">
-        <source>Stream Live thinks your web browser public IP is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</source>
-        <target state="translated">Stream Live consideră că adresa IP publică a navigatorului tău este <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</target>
+      <trans-unit id="666470295839046888" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS thinks your web browser public IP is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS consideră că adresa IP publică a navigatorului tău este <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/debug/debug.component.html</context>
           <context context-type="linenumber">5</context>
@@ -19772,9 +19772,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">25,26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4299591040713992719" datatype="html" xml:space="preserve">
-        <source>Stream Live can send all available email templates to the following email address</source>
-        <target state="translated">Stream Live poate trimite toate șabloanele de email disponibile la următoarea adresă de email</target>
+      <trans-unit id="3798012454162639214" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS can send all available email templates to the following email address</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS poate trimite toate șabloanele de email disponibile la următoarea adresă de email</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/debug/debug.component.html</context>
           <context context-type="linenumber">26,27</context>
@@ -19983,16 +19983,16 @@ The link will expire within 1 hour.</source>
         </context-group>
       </trans-unit>
       <trans-unit id="1858884436955424856" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> allows registration. However, be careful to check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> before creating an account. You may also search for another Stream Live platform to match your exact needs at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> permite înregistrarea. Totuși, fii atent să verifici <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Termenii<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Termenii<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> înainte de a crea un cont. Poți, de asemenea, căuta o altă platformă Stream Live care să îți corespundă nevoilor exacte la: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> allows registration. However, be careful to check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> before creating an account. You may also search for another PROFESSIONAL PHOTOGRAPHERS platform to match your exact needs at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> permite înregistrarea. Totuși, fii atent să verifici <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Termenii<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Termenii<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> înainte de a crea un cont. Poți, de asemenea, căuta o altă platformă PROFESSIONAL PHOTOGRAPHERS care să îți corespundă nevoilor exacte la: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">22</context>
         </context-group>
       </trans-unit>
       <trans-unit id="2504042963227687566" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> doesn't allow for user registration. You may check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> for more details or find a Stream Live platform that gives you the possibility to sign up for an account and upload your videos there. Find yours among multiple platforms at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> nu permite înregistrarea utilizatorilor. Poți verifica <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Termenii<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Termenii<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> pentru mai multe detalii sau poți găsi o platformă Stream Live care îți oferă posibilitatea să creezi un cont și să îți încarci videoclipurile acolo. Găsește-ți platforma potrivită printre mai multe variante la: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> doesn't allow for user registration. You may check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> for more details or find a PROFESSIONAL PHOTOGRAPHERS platform that gives you the possibility to sign up for an account and upload your videos there. Find yours among multiple platforms at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> nu permite înregistrarea utilizatorilor. Poți verifica <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Termenii<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Termenii<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> pentru mai multe detalii sau poți găsi o platformă PROFESSIONAL PHOTOGRAPHERS care îți oferă posibilitatea să creezi un cont și să îți încarci videoclipurile acolo. Găsește-ți platforma potrivită printre mai multe variante la: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">27</context>
@@ -20144,9 +20144,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">194</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2004228313824724753" datatype="html">
-        <source> These logs only come from the primary Stream Live process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </source>
-        <target state="new"> These logs only come from the primary Stream Live process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </target>
+      <trans-unit id="6177879207796097445" datatype="html">
+        <source> These logs only come from the primary PROFESSIONAL PHOTOGRAPHERS process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </source>
+        <target state="new"> These logs only come from the primary PROFESSIONAL PHOTOGRAPHERS process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/logs/logs.component.html</context>
           <context context-type="linenumber">3,8</context>
@@ -20714,9 +20714,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Logouri actualizate</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-logo.component.ts</context><context context-type="linenumber">141</context></context-group></trans-unit>
-      <trans-unit id="4155287612780217181" datatype="html" xml:space="preserve">
-        <source>Process uploaded videos so that they are streamable on any device. Although this is costly in terms of resources, it is a critical part of Stream Live, so proceed with caution.</source>
-        <target state="translated">Procesează videoclipurile încărcate pentru a fi redabile pe orice dispozitiv. Deși acest proces consumă multe resurse, este o parte esențială a Stream Live, așa că procedează cu atenție.</target>
+      <trans-unit id="7349716691475507781" datatype="html" xml:space="preserve">
+        <source>Process uploaded videos so that they are streamable on any device. Although this is costly in terms of resources, it is a critical part of PROFESSIONAL PHOTOGRAPHERS, so proceed with caution.</source>
+        <target state="translated">Procesează videoclipurile încărcate pentru a fi redabile pe orice dispozitiv. Deși acest proces consumă multe resurse, este o parte esențială a PROFESSIONAL PHOTOGRAPHERS, așa că procedează cu atenție.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">13</context>
@@ -20811,9 +20811,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">126</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7306704247111311198" datatype="html" xml:space="preserve">
-        <source>Stream Live uses this setting to explain to your users which law they must follow in the "About" pages</source>
-        <target state="translated">Stream Live folosește această setare pentru a explica utilizatorilor tăi ce lege trebuie să urmeze în paginile „Despre”</target>
+      <trans-unit id="6636546232475747912" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS uses this setting to explain to your users which law they must follow in the "About" pages</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS folosește această setare pentru a explica utilizatorilor tăi ce lege trebuie să urmeze în paginile „Despre”</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
           <context context-type="linenumber">127</context>
@@ -20840,9 +20840,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Text de suport</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context><context context-type="linenumber">153</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.ts</context><context context-type="linenumber">169</context></context-group></trans-unit>
-      <trans-unit id="7579761955862278325" datatype="html" xml:space="preserve">
-        <source>Explain to your users how to support your platform. If set, Stream Live will display a "Support" button in "About" instance pages</source>
-        <target state="translated">Explică utilizatorilor tăi cum să îți sprijine platforma. Dacă este setat, Stream Live va afișa un buton „Sprijin” în paginile „Despre” ale instanței</target>
+      <trans-unit id="4258407251597587206" datatype="html" xml:space="preserve">
+        <source>Explain to your users how to support your platform. If set, PROFESSIONAL PHOTOGRAPHERS will display a "Support" button in "About" instance pages</source>
+        <target state="translated">Explică utilizatorilor tăi cum să îți sprijine platforma. Dacă este setat, PROFESSIONAL PHOTOGRAPHERS va afișa un buton „Sprijin” în paginile „Despre” ale instanței</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
           <context context-type="linenumber">154</context>
@@ -21026,9 +21026,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">317</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5692455162949764935" datatype="html" xml:space="preserve">
-        <source>How will you finance the Stream Live server?</source>
-        <target state="translated">Cum vei finanța serverul Stream Live?</target>
+      <trans-unit id="1268089503726292530" datatype="html" xml:space="preserve">
+        <source>How will you finance the PROFESSIONAL PHOTOGRAPHERS server?</source>
+        <target state="translated">Cum vei finanța serverul PROFESSIONAL PHOTOGRAPHERS?</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context><context context-type="linenumber">326</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.ts</context><context context-type="linenumber">167</context></context-group></trans-unit>
       <trans-unit id="2441006645448216398" datatype="html" xml:space="preserve">
@@ -21618,9 +21618,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Cota de videoclip este verificată la import, astfel încât utilizatorul să nu încarce un fișier arhivă prea mare</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">891</context></context-group></trans-unit>
-      <trans-unit id="8871881748414318763" datatype="html" xml:space="preserve">
-        <source>Video quota (daily quota is not taken into account) is also checked for each video when Stream Live is processing the import</source>
-        <target state="translated">Cota de videoclip (cota zilnică nu este luată în considerare) este verificată și pentru fiecare videoclip atunci când Stream Live procesează importul</target>
+      <trans-unit id="5845460960699567185" datatype="html" xml:space="preserve">
+        <source>Video quota (daily quota is not taken into account) is also checked for each video when PROFESSIONAL PHOTOGRAPHERS is processing the import</source>
+        <target state="translated">Cota de videoclip (cota zilnică nu este luată în considerare) este verificată și pentru fiecare videoclip atunci când PROFESSIONAL PHOTOGRAPHERS procesează importul</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">892</context></context-group></trans-unit>
       <trans-unit id="4793397386811591255" datatype="html" xml:space="preserve">
@@ -21628,9 +21628,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Permite utilizatorilor să-și exporte datele</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">902</context></context-group></trans-unit>
-      <trans-unit id="7382592688845785776" datatype="html" xml:space="preserve">
-        <source>Users can export their Stream Live data in a .zip for backup or re-import. Only one export at a time is allowed per user</source>
-        <target state="translated">Utilizatorii pot exporta datele lor Stream Live într-un fișier .zip pentru copie de rezervă sau reimport. Este permis doar un singur export simultan pe utilizator</target>
+      <trans-unit id="4968226785393701784" datatype="html" xml:space="preserve">
+        <source>Users can export their PROFESSIONAL PHOTOGRAPHERS data in a .zip for backup or re-import. Only one export at a time is allowed per user</source>
+        <target state="translated">Utilizatorii pot exporta datele lor PROFESSIONAL PHOTOGRAPHERS într-un fișier .zip pentru copie de rezervă sau reimport. Este permis doar un singur export simultan pe utilizator</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">904</context></context-group></trans-unit>
       <trans-unit id="7396688046674522189" datatype="html" xml:space="preserve">
@@ -21817,9 +21817,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Indică contul Twitter/X pentru site-ul web sau platforma unde a fost publicat conținutul.</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-advanced.component.html</context><context context-type="linenumber">23</context></context-group></trans-unit>
-      <trans-unit id="1130193148795579728" datatype="html" xml:space="preserve">
-        <source>This is just an extra information injected in Stream Live HTML that is required by Twitter/X. If you don't have a Twitter/X account, just leave the default value.</source>
-        <target state="translated">Aceasta este doar o informație suplimentară injectată în HTML-ul Stream Live, necesară de Twitter/X. Dacă nu ai un cont Twitter/X, păstrează valoarea implicită.</target>
+      <trans-unit id="5056410684001546620" datatype="html" xml:space="preserve">
+        <source>This is just an extra information injected in PROFESSIONAL PHOTOGRAPHERS HTML that is required by Twitter/X. If you don't have a Twitter/X account, just leave the default value.</source>
+        <target state="translated">Aceasta este doar o informație suplimentară injectată în HTML-ul PROFESSIONAL PHOTOGRAPHERS, necesară de Twitter/X. Dacă nu ai un cont Twitter/X, păstrează valoarea implicită.</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-advanced.component.html</context><context context-type="linenumber">25</context></context-group></trans-unit>
       <trans-unit id="1226896451128473265" datatype="html" xml:space="preserve">
@@ -21977,9 +21977,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">256</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5064665323348656014" datatype="html" xml:space="preserve">
-        <source>new live transcoding profiles can be added by Stream Live plugins</source>
-        <target state="translated">profiluri noi de transcodare live pot fi adăugate de pluginurile Stream Live</target>
+      <trans-unit id="4352016822024909929" datatype="html" xml:space="preserve">
+        <source>new live transcoding profiles can be added by PROFESSIONAL PHOTOGRAPHERS plugins</source>
+        <target state="translated">profiluri noi de transcodare live pot fi adăugate de pluginurile PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-live.component.html</context>
           <context context-type="linenumber">257</context>
@@ -22030,9 +22030,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">x264, vizând compatibilitate maximă cu dispozitivele</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-admin/admin-config.service.ts</context><context context-type="linenumber">182</context></context-group></trans-unit>
-      <trans-unit id="7397499636251018731" datatype="html" xml:space="preserve">
-        <source>Estimating a server's capacity to transcode and stream videos isn't easy and we can't tune Stream Live automatically.</source>
-        <target state="translated">Estimarea capacității unui server de a transcodifica și transmite videoclipuri nu este ușoară și nu putem ajusta automat Stream Live.</target>
+      <trans-unit id="5338009113468520197" datatype="html" xml:space="preserve">
+        <source>Estimating a server's capacity to transcode and stream videos isn't easy and we can't tune PROFESSIONAL PHOTOGRAPHERS automatically.</source>
+        <target state="translated">Estimarea capacității unui server de a transcodifica și transmite videoclipuri nu este ușoară și nu putem ajusta automat PROFESSIONAL PHOTOGRAPHERS.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">20</context>
@@ -22174,9 +22174,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">125</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6616192208671721052" datatype="html" xml:space="preserve">
-        <source>If enabled, remote Stream Live instances &lt; 6.3.0 won't be able to play these videos</source>
-        <target state="translated">Dacă este activat, instanțele remote Stream Live &lt; 6.3.0 nu vor putea reda aceste videoclipuri</target>
+      <trans-unit id="3636851222195198844" datatype="html" xml:space="preserve">
+        <source>If enabled, remote PROFESSIONAL PHOTOGRAPHERS instances &lt; 6.3.0 won't be able to play these videos</source>
+        <target state="translated">Dacă este activat, instanțele remote PROFESSIONAL PHOTOGRAPHERS &lt; 6.3.0 nu vor putea reda aceste videoclipuri</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">127</context>
@@ -22301,9 +22301,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Profil de transcodare</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context><context context-type="linenumber">264</context></context-group></trans-unit>
-      <trans-unit id="8477680148465787011" datatype="html" xml:space="preserve">
-        <source>new transcoding profiles can be added by Stream Live plugins</source>
-        <target state="translated">profiile noi de transcodare pot fi adăugate de pluginurile Stream Live</target>
+      <trans-unit id="4895942604142389258" datatype="html" xml:space="preserve">
+        <source>new transcoding profiles can be added by PROFESSIONAL PHOTOGRAPHERS plugins</source>
+        <target state="translated">profiile noi de transcodare pot fi adăugate de pluginurile PROFESSIONAL PHOTOGRAPHERS</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context><context context-type="linenumber">265</context></context-group></trans-unit>
       <trans-unit id="5843661880070076970" datatype="html" xml:space="preserve">
@@ -22825,9 +22825,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">166</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3620521232459666424" datatype="html" xml:space="preserve">
-        <source>Advanced modifications to your Stream Live platform if creating a plugin or a theme is overkill.</source>
-        <target state="translated">Modificări avansate ale platformei tale Stream Live dacă crearea unui modul sau a unui temă este excesivă.</target>
+      <trans-unit id="4992937393027594485" datatype="html" xml:space="preserve">
+        <source>Advanced modifications to your PROFESSIONAL PHOTOGRAPHERS platform if creating a plugin or a theme is overkill.</source>
+        <target state="translated">Modificări avansate ale platformei tale PROFESSIONAL PHOTOGRAPHERS dacă crearea unui modul sau a unui temă este excesivă.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-customization.component.html</context>
           <context context-type="linenumber">168</context>
@@ -23597,9 +23597,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">27</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5772468673098628741" datatype="html" xml:space="preserve">
-        <source>Browse videos on Stream Live to add them in your playlist.</source>
-        <target state="translated">Răsfoiește videoclipuri pe Stream Live pentru a le adăuga în lista ta de redare.</target>
+      <trans-unit id="6907748618475955688" datatype="html" xml:space="preserve">
+        <source>Browse videos on PROFESSIONAL PHOTOGRAPHERS to add them in your playlist.</source>
+        <target state="translated">Răsfoiește videoclipuri pe PROFESSIONAL PHOTOGRAPHERS pentru a le adăuga în lista ta de redare.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-library/my-video-playlists/my-video-playlist-elements.component.html</context>
           <context context-type="linenumber">28,29</context>
@@ -24110,9 +24110,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">13,15</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2844903268927864354" datatype="html" xml:space="preserve">
-        <source>If you need help using Stream Live, you can have a look at the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated">Dacă ai nevoie de ajutor pentru a folosi Stream Live, poți consulta <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentația<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
+      <trans-unit id="4207697824493512372" datatype="html" xml:space="preserve">
+        <source>If you need help using PROFESSIONAL PHOTOGRAPHERS, you can have a look at the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated">Dacă ai nevoie de ajutor pentru a folosi PROFESSIONAL PHOTOGRAPHERS, poți consulta <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentația<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/shared/signup-success-after-email.component.html</context>
           <context context-type="linenumber">16</context>
@@ -24406,8 +24406,8 @@ The link will expire within 1 hour.</source>
         
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+video-channels/video-channels.component.ts</context><context context-type="linenumber">130</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/+video-watch/video-watch.component.ts</context><context context-type="linenumber">1195</context></context-group></trans-unit>
-      <trans-unit id="5593276939675704392" datatype="html">
-        <source>Stream Live</source>
+      <trans-unit id="9191981644645707150" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS</source>
         <target/>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about.component.ts</context>
@@ -24419,9 +24419,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">Rețea</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+about/about.component.ts</context><context context-type="linenumber">52</context></context-group></trans-unit>
-      <trans-unit id="6327033736411694236" datatype="html" xml:space="preserve">
-        <source>About Stream Live</source>
-        <target state="translated">Despre Stream Live</target>
+      <trans-unit id="8962875605064705041" datatype="html" xml:space="preserve">
+        <source>About PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Despre PROFESSIONAL PHOTOGRAPHERS</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+about/routes.ts</context><context context-type="linenumber">33</context></context-group></trans-unit>
       <trans-unit id="2831322084739765298" datatype="html" xml:space="preserve">
@@ -24555,9 +24555,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="796130714045828689" datatype="html" xml:space="preserve">
-        <source>Use Stream Live documentation</source>
-        <target state="translated">Folosește documentația Stream Live</target>
+      <trans-unit id="4978596065893933228" datatype="html" xml:space="preserve">
+        <source>Use PROFESSIONAL PHOTOGRAPHERS documentation</source>
+        <target state="translated">Folosește documentația PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">28</context>
@@ -24571,9 +24571,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8340233596605614545" datatype="html" xml:space="preserve">
-        <source>Stream Live Applications</source>
-        <target state="translated">Aplicații Stream Live</target>
+      <trans-unit id="4536391755405530776" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS Applications</source>
+        <target state="translated">Aplicații PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">40</context>
@@ -24587,25 +24587,25 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6029200684069811099" datatype="html" xml:space="preserve">
-        <source>Contribute on Stream Live</source>
-        <target state="translated">Contribuie la Stream Live</target>
+      <trans-unit id="5068408457085012952" datatype="html" xml:space="preserve">
+        <source>Contribute on PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Contribuie la PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">52</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="576775656496579395" datatype="html" xml:space="preserve">
-        <source>Want to help to improve Stream Live? You can translate the web interface, give your feedback or directly contribute to the code!</source>
-        <target state="translated">Vrei să ajuți la îmbunătățirea Stream Live? Poți traduce interfața web, oferi feedback sau contribui direct la cod!</target>
+      <trans-unit id="8015457261398609689" datatype="html" xml:space="preserve">
+        <source>Want to help to improve PROFESSIONAL PHOTOGRAPHERS? You can translate the web interface, give your feedback or directly contribute to the code!</source>
+        <target state="translated">Vrei să ajuți la îmbunătățirea PROFESSIONAL PHOTOGRAPHERS? Poți traduce interfața web, oferi feedback sau contribui direct la cod!</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">56</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="346452715576669399" datatype="html" xml:space="preserve">
-        <source>Stream Live is creating your account...</source>
-        <target state="translated">Stream Live îți creează contul...</target>
+      <trans-unit id="6699371171127417985" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS is creating your account...</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS îți creează contul...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/+register/register.component.html</context>
           <context context-type="linenumber">105</context>
@@ -24756,8 +24756,8 @@ The link will expire within 1 hour.</source>
         </context-group>
       </trans-unit>
       <trans-unit id="6856641070250733569" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> has been created using <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, a video creation platform developed by Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> is a French non-profit organization that offers alternatives to Big Tech's digital tools </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> a fost creat folosind <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, o platformă de creare a videoclipurilor dezvoltată de Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> este o organizație nonprofit franceză care oferă alternative la instrumentele digitale ale Big Tech </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> has been created using <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, a video creation platform developed by Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> is a French non-profit organization that offers alternatives to Big Tech's digital tools </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> a fost creat folosind <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, o platformă de creare a videoclipurilor dezvoltată de Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> este o organizație nonprofit franceză care oferă alternative la instrumentele digitale ale Big Tech </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/+register/steps/register-step-about.component.html</context>
           <context context-type="linenumber">50,53</context>

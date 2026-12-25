@@ -1,11 +1,11 @@
 # REST API quick start
 
-## Detect a Stream Live instance
+## Detect a PROFESSIONAL PHOTOGRAPHERS instance
 
-There are several ways to know if a website uses the Stream Live software:
+There are several ways to know if a website uses the PROFESSIONAL PHOTOGRAPHERS software:
 
  * The server exposes NodeInfo information: https://peertube2.cpy.re/nodeinfo/2.0.json
- * The server sends a `x-powered-by: Stream Live` header response to API requests
+ * The server sends a `x-powered-by: PROFESSIONAL PHOTOGRAPHERS` header response to API requests
  * HTML pages include a `<meta property="og:platform" content="PeerTube">` tag
 
 ## Authentication

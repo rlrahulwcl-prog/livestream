@@ -1,8 +1,8 @@
-# Stream Live runner
+# PROFESSIONAL PHOTOGRAPHERS runner
 
-Runner program to execute jobs (transcoding...) of remote Stream Live instances.
+Runner program to execute jobs (transcoding...) of remote PROFESSIONAL PHOTOGRAPHERS instances.
 
-Commands below has to be run at the root of Stream Live git repository.
+Commands below has to be run at the root of PROFESSIONAL PHOTOGRAPHERS git repository.
 
 ## Dev
 

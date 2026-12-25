@@ -80,7 +80,7 @@ export class Emailer {
 
     if (!isEmailEnabled()) {
       if (!isTestOrDevInstance()) {
-        logger.error('Cannot use SMTP server because of lack of configuration. Stream Live will not be able to send mails!')
+        logger.error('Cannot use SMTP server because of lack of configuration. PROFESSIONAL PHOTOGRAPHERS will not be able to send mails!')
       }
 
       return

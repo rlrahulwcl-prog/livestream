@@ -58,7 +58,7 @@ describe('Test index HTML generation', function () {
       await servers[0].config.updateExistingConfig({
         newConfig: {
           instance: {
-            name: 'Stream Live updated',
+            name: 'PROFESSIONAL PHOTOGRAPHERS updated',
             shortDescription: 'my short description',
             description: 'my super description',
             terms: 'my super terms',
@@ -75,14 +75,14 @@ describe('Test index HTML generation', function () {
       const config = await servers[0].config.getConfig()
       const res = await makeHTMLRequest(servers[0].url, '/videos/browse')
 
-      checkIndexTags(res.text, 'Stream Live updated', 'my short description', 'body { background-color: red; }', config)
+      checkIndexTags(res.text, 'PROFESSIONAL PHOTOGRAPHERS updated', 'my short description', 'body { background-color: red; }', config)
     })
 
     it('Should have valid index html updated tags (title, description...)', async function () {
       const config = await servers[0].config.getConfig()
       const res = await makeHTMLRequest(servers[0].url, '/videos/browse')
 
-      checkIndexTags(res.text, 'Stream Live updated', 'my short description', 'body { background-color: red; }', config)
+      checkIndexTags(res.text, 'PROFESSIONAL PHOTOGRAPHERS updated', 'my short description', 'body { background-color: red; }', config)
     })
 
     it('Should escape HTML characters in the index html tags', async function () {
@@ -103,13 +103,13 @@ describe('Test index HTML generation', function () {
     it('Should render the instance name and short description', async function () {
       await servers[0].config.updateExistingConfig({
         newConfig: {
-          instance: { name: 'Stream Live & co', shortDescription: 'my **short** description' }
+          instance: { name: 'PROFESSIONAL PHOTOGRAPHERS & co', shortDescription: 'my **short** description' }
         }
       })
 
       const { text } = await makeHTMLRequest(servers[0].url, '/videos/browse')
 
-      expect(text).to.contain('<h1>Stream Live &amp; co</h1><p>my <strong>short</strong> description</p>')
+      expect(text).to.contain('<h1>PROFESSIONAL PHOTOGRAPHERS &amp; co</h1><p>my <strong>short</strong> description</p>')
     })
 
     it('Should render the video name and description', async function () {

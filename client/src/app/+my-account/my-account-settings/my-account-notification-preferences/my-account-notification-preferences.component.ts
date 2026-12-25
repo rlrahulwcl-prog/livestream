@@ -107,7 +107,7 @@ export class MyAccountNotificationPreferencesComponent implements OnInit {
       autoInstanceFollowing: $localize`${config.instance.name} automatically followed another platform`,
       abuseNewMessage: $localize`An abuse report received a new message`,
       abuseStateChange: $localize`One of your abuse reports has been accepted or rejected by moderators`,
-      newPeerTubeVersion: $localize`A new Stream Live version is available`,
+      newPeerTubeVersion: $localize`A new PROFESSIONAL PHOTOGRAPHERS version is available`,
       newPluginVersion: $localize`One of your plugin/theme has a new available version`,
       myVideoStudioEditionFinished:
         $localize`Processing of studio edits has finished or failed, or a copy of your video could not be created`,

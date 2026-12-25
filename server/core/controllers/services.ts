@@ -25,7 +25,7 @@ servicesRouter.use(
   asyncMiddleware(generateOEmbed)
 )
 
-// TODO: deprecated, remove in Stream Live 8.1
+// TODO: deprecated, remove in PROFESSIONAL PHOTOGRAPHERS 8.1
 servicesRouter.use(
   '/redirect/accounts/:handle',
   apiRateLimiter,
@@ -158,7 +158,7 @@ function buildOEmbed (options: {
     title,
     author_name: channel.name,
     author_url: channel.Actor.url,
-    provider_name: 'Stream Live',
+    provider_name: 'PROFESSIONAL PHOTOGRAPHERS',
     provider_url: webserverUrl
   }
 

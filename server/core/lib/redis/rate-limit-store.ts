@@ -21,7 +21,7 @@ type LocalCounter = {
 }
 
 /**
- * Rate limit counters shared by every Stream Live process using Redis
+ * Rate limit counters shared by every PROFESSIONAL PHOTOGRAPHERS process using Redis
  *
  * Cache the hits locally, and sync them with Redis in the background, so other processes may exceed the rate limit
  */

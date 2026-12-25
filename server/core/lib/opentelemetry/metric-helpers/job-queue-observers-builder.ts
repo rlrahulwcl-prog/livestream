@@ -9,7 +9,7 @@ export class JobQueueObserversBuilder {
 
   buildObservers () {
     this.meter.createObservableGauge('peertube_job_queue_total', {
-      description: 'Total jobs in the Stream Live job queue'
+      description: 'Total jobs in the PROFESSIONAL PHOTOGRAPHERS job queue'
     }).addCallback(async observableResult => {
       const stats = await JobQueue.Instance.getStats()
 

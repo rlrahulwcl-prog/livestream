@@ -61,7 +61,7 @@ describe('Test admin notifications', function () {
     sqlCommand = new SQLCommand(server)
   })
 
-  describe('Latest Stream Live version notification', function () {
+  describe('Latest PROFESSIONAL PHOTOGRAPHERS version notification', function () {
     it('Should not send a notification to admins if there is no new version', async function () {
       this.timeout(30000)
 

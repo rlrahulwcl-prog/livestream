@@ -18,7 +18,7 @@ export function storeCachedObject (type: FilesCacheType, inputPath: string, file
     objectStorageKey: buildCachedObjectKey(type, filename),
     bucketInfo: getObjectStorageFileConfig('cache'),
 
-    // Copies of public files of remote instances, Stream Live redirects users to them
+    // Copies of public files of remote instances, PROFESSIONAL PHOTOGRAPHERS redirects users to them
     isPrivate: false,
 
     contentType: getObjectStorageContentType(filename)

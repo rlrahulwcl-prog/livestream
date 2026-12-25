@@ -40,7 +40,7 @@ describe('comparePassword refuses more than 72 bytes', function () {
   // peertube-crypto.comparePassword has its own guard that throws above 72 bytes, instead of
   // calling into bcrypt (which would otherwise silently truncate and compare only the first 72
   // bytes of its input). This is what actually prevents a bcrypt truncation collision in
-  // Stream Live, independently of where isUserPasswordTooLong runs. Pin it down so a refactor that
+  // PROFESSIONAL PHOTOGRAPHERS, independently of where isUserPasswordTooLong runs. Pin it down so a refactor that
   // drops this guard fails here instead of silently in production.
   const basePassword = 'C'.repeat(72)
   let hash: string

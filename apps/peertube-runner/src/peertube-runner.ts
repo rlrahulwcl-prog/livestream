@@ -12,7 +12,7 @@ const program = new Command()
   .version(process.env.PACKAGE_VERSION)
   .option(
     '--id <id>',
-    'Runner server id, so you can run multiple Stream Live server runners with different configurations on the same machine',
+    'Runner server id, so you can run multiple PROFESSIONAL PHOTOGRAPHERS server runners with different configurations on the same machine',
     'default'
   )
   .option('--verbose', 'Run in verbose mode')
@@ -27,7 +27,7 @@ const program = new Command()
   })
 
 program.command('server')
-  .description('Run in server mode, to execute remote jobs of registered Stream Live instances')
+  .description('Run in server mode, to execute remote jobs of registered PROFESSIONAL PHOTOGRAPHERS instances')
   .option(
     '--enable-job <type>',
     'Enable this job type (multiple --enable-job options can be specified). ' +
@@ -52,48 +52,48 @@ program.command('server')
 
       await new RunnerServer(enabledJobs).run()
     } catch (err) {
-      logger.error(err, 'Cannot run Stream Live runner as server mode')
+      logger.error(err, 'Cannot run PROFESSIONAL PHOTOGRAPHERS runner as server mode')
       process.exit(-1)
     }
   })
 
 program.command('register')
-  .description('Register a new Stream Live instance to process runner jobs')
-  .requiredOption('--url <url>', 'Stream Live instance URL', parseUrl)
-  .requiredOption('--registration-token <token>', 'Runner registration token (can be found in Stream Live instance administration')
+  .description('Register a new PROFESSIONAL PHOTOGRAPHERS instance to process runner jobs')
+  .requiredOption('--url <url>', 'PROFESSIONAL PHOTOGRAPHERS instance URL', parseUrl)
+  .requiredOption('--registration-token <token>', 'Runner registration token (can be found in PROFESSIONAL PHOTOGRAPHERS instance administration')
   .requiredOption('--runner-name <name>', 'Runner name')
   .option('--runner-description <description>', 'Runner description')
   .action(async options => {
     try {
       await registerRunner(options)
     } catch (err) {
-      console.error('Cannot register this Stream Live runner.')
+      console.error('Cannot register this PROFESSIONAL PHOTOGRAPHERS runner.')
       console.error(err)
       process.exit(-1)
     }
   })
 
 program.command('unregister')
-  .description('Unregister the runner from Stream Live instance')
-  .requiredOption('--url <url>', 'Stream Live instance URL', parseUrl)
+  .description('Unregister the runner from PROFESSIONAL PHOTOGRAPHERS instance')
+  .requiredOption('--url <url>', 'PROFESSIONAL PHOTOGRAPHERS instance URL', parseUrl)
   .requiredOption('--runner-name <name>', 'Runner name')
   .action(async options => {
     try {
       await unregisterRunner(options)
     } catch (err) {
-      console.error('Cannot unregister this Stream Live runner.')
+      console.error('Cannot unregister this PROFESSIONAL PHOTOGRAPHERS runner.')
       console.error(err)
       process.exit(-1)
     }
   })
 
 program.command('list-registered')
-  .description('List registered Stream Live instances')
+  .description('List registered PROFESSIONAL PHOTOGRAPHERS instances')
   .action(async () => {
     try {
       await listRegistered()
     } catch (err) {
-      console.error('Cannot list registered Stream Live instances.')
+      console.error('Cannot list registered PROFESSIONAL PHOTOGRAPHERS instances.')
       console.error(err)
       process.exit(-1)
     }

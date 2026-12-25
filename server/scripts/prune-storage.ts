@@ -34,7 +34,7 @@ import { askConfirmation } from './shared/common.js'
 
 const program = createCommand()
   .description('Remove unused local objects (video files, captions, user exports...) from object storage or file system')
-  .option('--offline', 'Confirm Stream Live instance is stopped, so this script can prune more directories')
+  .option('--offline', 'Confirm PROFESSIONAL PHOTOGRAPHERS instance is stopped, so this script can prune more directories')
   .option('-y, --yes', 'Auto confirm files deletion')
   .parse(process.argv)
 
@@ -355,7 +355,7 @@ class FSPruner {
 
   private async findFilesToDeleteInDir (directory: string, existFun: (file: string) => Promise<boolean> | boolean) {
     const pathsToDelete: string[] = []
-    // Hidden files are metadata the filesystem put there (.nfs* handles...), not files Stream Live manages
+    // Hidden files are metadata the filesystem put there (.nfs* handles...), not files PROFESSIONAL PHOTOGRAPHERS manages
     const files = await readdirNonHidden(directory)
 
     await promiseMap(files, async file => {
@@ -471,7 +471,7 @@ class FSPruner {
         return redundancy?.storage === FileStorage.FILE_SYSTEM
       }
 
-      // WebTorrent support redundancy has been removed from Stream Live
+      // WebTorrent support redundancy has been removed from PROFESSIONAL PHOTOGRAPHERS
       return false
     }
   }

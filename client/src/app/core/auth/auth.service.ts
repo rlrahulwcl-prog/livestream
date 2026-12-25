@@ -104,7 +104,7 @@ export class AuthService {
 
           if (err.status === HttpStatusCode.FORBIDDEN_403) {
             errorMessage = $localize`Cannot retrieve OAuth Client credentials: ${err.message}.
-Ensure you have correctly configured Stream Live (config/ directory), in particular the "webserver" section.`
+Ensure you have correctly configured PROFESSIONAL PHOTOGRAPHERS (config/ directory), in particular the "webserver" section.`
           }
 
           // We put a bigger timeout: this is an important message

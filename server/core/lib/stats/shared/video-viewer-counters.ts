@@ -32,7 +32,7 @@ type Viewer = {
 }
 
 /**
- * Viewer counters live in Redis so that every Stream Live process sees the same "currently watching" count
+ * Viewer counters live in Redis so that every PROFESSIONAL PHOTOGRAPHERS process sees the same "currently watching" count
  *
  * `getTotalViewersOf()` is called synchronously by the video formatter for every video of a list response so it cannot await Redis
  * So each process keeps a local snapshot of the aggregated counts: fully recomputed from Redis by the periodic loop

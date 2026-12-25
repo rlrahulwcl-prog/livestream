@@ -67,7 +67,7 @@ export class MigrationScriptsScheduler extends AbstractScheduler {
     } catch (err) {
       logger.error(
         `Error in migration script ${script}. ` +
-          `It will be retried in a few hours or at the next Stream Live startup. You can also run it manually (see the CHANGELOG).`,
+          `It will be retried in a few hours or at the next PROFESSIONAL PHOTOGRAPHERS startup. You can also run it manually (see the CHANGELOG).`,
         { err }
       )
 

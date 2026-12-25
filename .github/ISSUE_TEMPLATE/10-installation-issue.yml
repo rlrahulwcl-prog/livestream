@@ -22,8 +22,8 @@ body:
     attributes:
       label: Additional information
       value: |
-          * Stream Live instance URL:
-          * Stream Live version:
+          * PROFESSIONAL PHOTOGRAPHERS instance URL:
+          * PROFESSIONAL PHOTOGRAPHERS version:
           * NodeJS version:
           * Ffmpeg version:
           * Redis version:

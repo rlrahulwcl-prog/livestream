@@ -15,5 +15,5 @@ export async function askConfirmation (message: string) {
 }
 
 export function displayPeerTubeMustBeStoppedWarning () {
-  console.log(`/!\\ Stream Live must be stopped before running this script /!\\\n`)
+  console.log(`/!\\ PROFESSIONAL PHOTOGRAPHERS must be stopped before running this script /!\\\n`)
 }

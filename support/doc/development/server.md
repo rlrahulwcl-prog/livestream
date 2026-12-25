@@ -5,12 +5,12 @@
 Sequelize models contain optional fields corresponding to table joins.
 For example, `VideoModel` has a `VideoChannel?: VideoChannelModel` field. It can be filled if the SQL query joined with the `videoChannel` table or empty if not.
 It can be difficult in TypeScript to understand if a function argument expects associations to be filled or not.
-To improve clarity and reduce bugs, Stream Live defines multiple versions of a database model depending on its associations in `server/core/types/models/`.
-These models start with `M` and by default do not include any association. `MVideo` for example corresponds to `VideoModel` without any association, where `VideoChannel` attribute doesn't exist. On the other hand, `MVideoWithChannel` is a `MVideo` that has a `VideoChannel` field. This way, a function that accepts `video: MVideoWithChannel` argument expects a video with channel populated. Main Stream Live code should never use `...Model` (`VideoModel`) database type, but always `M...` instead (`MVideo`, `MVideoChannel` etc).
+To improve clarity and reduce bugs, PROFESSIONAL PHOTOGRAPHERS defines multiple versions of a database model depending on its associations in `server/core/types/models/`.
+These models start with `M` and by default do not include any association. `MVideo` for example corresponds to `VideoModel` without any association, where `VideoChannel` attribute doesn't exist. On the other hand, `MVideoWithChannel` is a `MVideo` that has a `VideoChannel` field. This way, a function that accepts `video: MVideoWithChannel` argument expects a video with channel populated. Main PROFESSIONAL PHOTOGRAPHERS code should never use `...Model` (`VideoModel`) database type, but always `M...` instead (`MVideo`, `MVideoChannel` etc).
 
 ## Add a new feature walkthrough
 
-Here's a list of all the parts of the server to update if you want to add a new feature (new API REST endpoints for example) to the Stream Live server.
+Here's a list of all the parts of the server to update if you want to add a new feature (new API REST endpoints for example) to the PROFESSIONAL PHOTOGRAPHERS server.
 Some of these may be optional (for example your new endpoint may not need to send notifications) but this guide tries to be exhaustive.
 
  * Configuration:
@@ -55,7 +55,7 @@ Some of these may be optional (for example your new endpoint may not need to sen
      + Create a new file in `server/core/types/models/<entity>/` to define multiple versions of your Sequelize model depending on database associations (see [Database model typing](#database-model-typing))
      + Export this new file in the `index.ts` of that directory to facilitate the imports
      + Create database migrations:
-       * Create the migration file in `server/core/initializers/migrations` using raw SQL (copy the same SQL query as at Stream Live startup)
+       * Create the migration file in `server/core/initializers/migrations` using raw SQL (copy the same SQL query as at PROFESSIONAL PHOTOGRAPHERS startup)
        * Update `LAST_MIGRATION_VERSION` in `server/core/initializers/constants.ts`
    - If updating database schema (adding/removing/renaming a column):
      + Update the sequelize models in `server/core/models/`
@@ -65,7 +65,7 @@ Some of these may be optional (for example your new endpoint may not need to sen
  * Notifications:
    - Create the new notification model in `packages/models/src/users/user-notification.model.ts`
    - Create the notification logic in `server/core/lib/notifier/shared`:
-     + Email subject has a common prefix (defined by the admin in Stream Live configuration)
+     + Email subject has a common prefix (defined by the admin in PROFESSIONAL PHOTOGRAPHERS configuration)
    - Add your notification to `server/core/lib/notifier/notifier.ts`
    - Create the email template in `server/core/assets/email-templates`:
      + A text version is automatically generated from the HTML
@@ -96,7 +96,7 @@ Some of these may be optional (for example your new endpoint may not need to sen
 
 ## Configuration JSON schema
 
-Stream Live ships a script that converts `config/default.yaml` into a [JSON Schema Draft 7](https://json-schema.org/draft-07/schema) document at `config/config-schema.json`.
+PROFESSIONAL PHOTOGRAPHERS ships a script that converts `config/default.yaml` into a [JSON Schema Draft 7](https://json-schema.org/draft-07/schema) document at `config/config-schema.json`.
 
 The schema covers **all** configuration keys (not just the subset exposed in the web admin panel), which makes it useful for:
 

@@ -2,7 +2,7 @@ import { HttpStatusCode } from '@peertube/peertube-models'
 import { logger } from '../../../root-helpers'
 import { PeerTubeServerError } from '../../../types'
 
-// Fallback when the 429 does not come from Stream Live (reverse proxy...)
+// Fallback when the 429 does not come from PROFESSIONAL PHOTOGRAPHERS (reverse proxy...)
 export const TOO_MANY_REQUESTS_MESSAGE = 'Too many requests, please try again later.'
 
 // Throw a displayable error if the response is not a success (rate limit, server error...)
@@ -34,7 +34,7 @@ export async function buildResponseError (res: Response, errorMessage: string) {
   if (res.status >= HttpStatusCode.INTERNAL_SERVER_ERROR_500) return new Error(errorMessage)
 
   try {
-    // Stream Live errors (including rate limit) have a message translated by the server
+    // PROFESSIONAL PHOTOGRAPHERS errors (including rate limit) have a message translated by the server
     const body = await res.json()
     const message = body?.detail || body?.message || body?.error
 

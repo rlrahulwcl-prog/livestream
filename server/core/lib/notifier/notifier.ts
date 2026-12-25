@@ -295,7 +295,7 @@ class Notifier {
     logger.debug('Notify on new peertube version', { currentVersion: application.version, latestVersion })
 
     this.sendNotifications(models, { application, latestVersion })
-      .catch(err => logger.error('Cannot notify on new Stream Live version %s.', latestVersion, { err }))
+      .catch(err => logger.error('Cannot notify on new PROFESSIONAL PHOTOGRAPHERS version %s.', latestVersion, { err }))
   }
 
   notifyOfNewPluginVersion (plugin: MPlugin) {

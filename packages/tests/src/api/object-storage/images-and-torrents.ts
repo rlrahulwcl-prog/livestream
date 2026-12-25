@@ -467,7 +467,7 @@ describe('Object storage for images and torrents', function () {
       expectStartWith(logo.fileUrl, objectStorage.getMockUploadsBaseUrl())
       const res = await makeRawRequest({ url: logo.fileUrl, expectedStatus: HttpStatusCode.OK_200 })
 
-      // Stream Live uploads SVG with `Content-Disposition: attachment` to prevent XSS
+      // PROFESSIONAL PHOTOGRAPHERS uploads SVG with `Content-Disposition: attachment` to prevent XSS
       expect(res.headers['content-disposition']).to.equal('attachment')
     })
   })

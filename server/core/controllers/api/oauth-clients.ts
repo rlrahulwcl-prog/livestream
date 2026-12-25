@@ -17,7 +17,7 @@ oauthClientsRouter.get('/local',
   asyncMiddleware(getLocalClient)
 )
 
-// Get the client credentials for the Stream Live front end
+// Get the client credentials for the PROFESSIONAL PHOTOGRAPHERS front end
 async function getLocalClient (req: express.Request, res: express.Response, next: express.NextFunction) {
   const serverHostname = CONFIG.WEBSERVER.HOSTNAME
   const serverPort = CONFIG.WEBSERVER.PORT

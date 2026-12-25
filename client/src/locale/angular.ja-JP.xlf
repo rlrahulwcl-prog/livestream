@@ -627,9 +627,9 @@
           <context context-type="linenumber">180</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8308117862908728563" datatype="html" xml:space="preserve">
-        <source>A <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>new version<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> of Stream Live is available: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target state="translated">Stream Liveの<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>新しいバージョン<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>が利用可能です: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
+      <trans-unit id="6464598916829238579" datatype="html" xml:space="preserve">
+        <source>A <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>new version<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> of PROFESSIONAL PHOTOGRAPHERS is available: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSの<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>新しいバージョン<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>が利用可能です: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-notifications/user-notification-content.component.html</context>
           <context context-type="linenumber">188</context>
@@ -868,14 +868,14 @@
           <context context-type="linenumber">149</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8467218786473750867" datatype="html" xml:space="preserve">
-        <source>Stream Live considers video "<x id="PH" equiv-text="video.name"/>" is already being transcoded.</source>
-        <target state="translated">Stream Liveは、"<x id="PH" equiv-text="video.name"/>"がすでにトランスコード済みであると判断しました。</target>
+      <trans-unit id="5010120421620446214" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="video.name"/>" is already being transcoded.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSは、"<x id="PH" equiv-text="video.name"/>"がすでにトランスコード済みであると判断しました。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context><context context-type="linenumber">493</context></context-group></trans-unit>
-      <trans-unit id="1063815715727239522" datatype="html">
-        <source>If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcoding on this video.</source>
-        <target state="translated">もしStream Liveの調子がおかしい（クラッシュの後に動画が壊れた状態になる等）と思ったら、この動画を強制的にトランスコードすることができます。</target>
+      <trans-unit id="3766048014657846285" datatype="html">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (video in broken state after a crash etc.), you can force transcoding on this video.</source>
+        <target state="translated">もしPROFESSIONAL PHOTOGRAPHERSの調子がおかしい（クラッシュの後に動画が壊れた状態になる等）と思ったら、この動画を強制的にトランスコードすることができます。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">494</context>
@@ -889,17 +889,17 @@
           <context context-type="linenumber">495</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1369082046947133270" datatype="html">
-        <source>Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</source>
-        <target state="new">Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</target>
+      <trans-unit id="175865653073932517" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</source>
+        <target state="new">PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">499</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2020353797079933462" datatype="html">
-        <source> If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</source>
-        <target state="new"> If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</target>
+      <trans-unit id="4908898443458124199" datatype="html">
+        <source> If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</source>
+        <target state="new"> If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">502</context>
@@ -2355,9 +2355,9 @@
           <context context-type="linenumber">5</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4903480226952037563" datatype="html">
-        <source>Stream Live version</source>
-        <target state="translated">Stream Live バージョン</target>
+      <trans-unit id="7197670829107959305" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS version</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS バージョン</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-instance/instance-features-table.component.html</context>
           <context context-type="linenumber">8</context>
@@ -2761,9 +2761,9 @@
         <target state="translated">動画を公開したい場合は、<x id="START_LINK" ctype="x-a" equiv-text="&lt;a routerLink=&quot;/about/contact&quot;&gt;"/>お問い合わせ<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>をお願いいたします。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+about/about-instance/instance-stat-rules.component.html</context><context context-type="linenumber">202</context></context-group></trans-unit>
-      <trans-unit id="1985674775172177775" datatype="html" xml:space="preserve">
-        <source>This platform is powered by Stream Live</source>
-        <target state="translated">このプラットフォームはStream Liveを利用しています</target>
+      <trans-unit id="6437894232663928124" datatype="html" xml:space="preserve">
+        <source>This platform is powered by PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">このプラットフォームはPROFESSIONAL PHOTOGRAPHERSを利用しています</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">3,4</context>
@@ -3027,16 +3027,16 @@
         </context-group>
       </trans-unit>
       <trans-unit id="1858884436955424856" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> allows registration. However, be careful to check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> before creating an account. You may also search for another Stream Live platform to match your exact needs at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/>は登録を受け付けていますが、アカウントを作成する前に、<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>利用規約<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>利用規約<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>をよく確認してください。あなたが求めるStream Liveプラットフォームを次で探すこともできます: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> allows registration. However, be careful to check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> before creating an account. You may also search for another PROFESSIONAL PHOTOGRAPHERS platform to match your exact needs at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/>は登録を受け付けていますが、アカウントを作成する前に、<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>利用規約<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>利用規約<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>をよく確認してください。あなたが求めるPROFESSIONAL PHOTOGRAPHERSプラットフォームを次で探すこともできます: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">22</context>
         </context-group>
       </trans-unit>
       <trans-unit id="2504042963227687566" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> doesn't allow for user registration. You may check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> for more details or find a Stream Live platform that gives you the possibility to sign up for an account and upload your videos there. Find yours among multiple platforms at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/>は登録を受け付けていません。詳細を<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>利用規約<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>利用規約<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>で確認するか、あなたが登録可能なStream Liveプラットフォームを探し、そこで動画をアップロードする事もできます。他のStream Liveプラットフォームを次から探すことができます: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> doesn't allow for user registration. You may check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> for more details or find a PROFESSIONAL PHOTOGRAPHERS platform that gives you the possibility to sign up for an account and upload your videos there. Find yours among multiple platforms at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/>は登録を受け付けていません。詳細を<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>利用規約<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>利用規約<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>で確認するか、あなたが登録可能なPROFESSIONAL PHOTOGRAPHERSプラットフォームを探し、そこで動画をアップロードする事もできます。他のPROFESSIONAL PHOTOGRAPHERSプラットフォームを次から探すことができます: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">27</context>
@@ -3142,9 +3142,9 @@
           <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1750347421815241535" datatype="html">
-        <source>We are sorry, you cannot recover your password because your instance administrator did not configure the Stream Live email system.</source>
-        <target state="translated">申し訳ありません。インスタンス管理者がStream Liveのメールシステムの設定をしていないため、パスワードを復元することができません。</target>
+      <trans-unit id="2488243342574486333" datatype="html">
+        <source>We are sorry, you cannot recover your password because your instance administrator did not configure the PROFESSIONAL PHOTOGRAPHERS email system.</source>
+        <target state="translated">申し訳ありません。インスタンス管理者がPROFESSIONAL PHOTOGRAPHERSのメールシステムの設定をしていないため、パスワードを復元することができません。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">149</context>
@@ -3389,8 +3389,8 @@ The link will expire within 1 hour.</source>
         </context-group>
       </trans-unit>
       <trans-unit id="6856641070250733569" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> has been created using <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, a video creation platform developed by Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> is a French non-profit organization that offers alternatives to Big Tech's digital tools </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/>は、Framasoftによって開発されている動画プラットフォーム「<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>」を使っています。<x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>はフランス圏の非営利組織によって大手IT企業によって提供されているサービスの代替を提供しています。 </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> has been created using <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, a video creation platform developed by Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> is a French non-profit organization that offers alternatives to Big Tech's digital tools </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/>は、Framasoftによって開発されている動画プラットフォーム「<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>」を使っています。<x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>はフランス圏の非営利組織によって大手IT企業によって提供されているサービスの代替を提供しています。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/+register/steps/register-step-about.component.html</context>
           <context context-type="linenumber">50,53</context>
@@ -3597,9 +3597,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">87</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="673569956787280628" datatype="html" xml:space="preserve">
-        <source>If you confirm, Stream Live will:</source>
-        <target state="translated">問題ない場合、Stream Liveは次の通り設定します:</target>
+      <trans-unit id="8043142894202102782" datatype="html" xml:space="preserve">
+        <source>If you confirm, PROFESSIONAL PHOTOGRAPHERS will:</source>
+        <target state="translated">問題ない場合、PROFESSIONAL PHOTOGRAPHERSは次の通り設定します:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-preview.component.html</context>
           <context context-type="linenumber">15,17</context>
@@ -3637,9 +3637,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">91</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="592716194447645697" datatype="html" xml:space="preserve">
-        <source>Welcome to Stream Live</source>
-        <target state="translated">Stream Liveへようこそ</target>
+      <trans-unit id="7791526785312893384" datatype="html" xml:space="preserve">
+        <source>Welcome to PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSへようこそ</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-welcome.component.html</context>
           <context context-type="linenumber">7,9</context>
@@ -3693,33 +3693,33 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">24</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3423329085638006436" datatype="html" xml:space="preserve">
-        <source>Official Stream Live website:</source>
-        <target state="translated">Stream Live公式Webサイト:</target>
+      <trans-unit id="5479605631030769504" datatype="html" xml:space="preserve">
+        <source>Official PROFESSIONAL PHOTOGRAPHERS website:</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS公式Webサイト:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">28,30</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6400421085710367037" datatype="html" xml:space="preserve">
-        <source>Blog post, get help or discover Stream Live</source>
-        <target state="translated">ブログ記事、Stream Liveについて知ることができます</target>
+      <trans-unit id="6751025181564500962" datatype="html" xml:space="preserve">
+        <source>Blog post, get help or discover PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">ブログ記事、PROFESSIONAL PHOTOGRAPHERSについて知ることができます</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">30,31</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="457329833123739051" datatype="html" xml:space="preserve">
-        <source>Public Stream Live index:</source>
-        <target state="translated">Stream Liveの公開インデックス:</target>
+      <trans-unit id="6792994219857629098" datatype="html" xml:space="preserve">
+        <source>Public PROFESSIONAL PHOTOGRAPHERS index:</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSの公開インデックス:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">34,36</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5355857533356904741" datatype="html" xml:space="preserve">
-        <source>Put your platform on the official Stream Live public index</source>
-        <target state="translated">このプラットフォームをStream Liveの公式公開インデックスに登録する</target>
+      <trans-unit id="6115680322928364118" datatype="html" xml:space="preserve">
+        <source>Put your platform on the official PROFESSIONAL PHOTOGRAPHERS public index</source>
+        <target state="translated">このプラットフォームをPROFESSIONAL PHOTOGRAPHERSの公式公開インデックスに登録する</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">36,37</context>
@@ -4028,7 +4028,7 @@ The link will expire within 1 hour.</source>
       </trans-unit>
       <trans-unit id="5330788940795142335" datatype="html">
         <source>Please consider configuring these fields to help people to choose <x id="START_TAG_STRONG"/>the appropriate instance<x id="CLOSE_TAG_STRONG"/>. Without them, your instance may not be referenced on the <x id="START_LINK"/>JoinPeerTube website<x id="CLOSE_LINK"/>. </source>
-        <target state="translated">Stream Liveを利用しようとする様々なユーザーが<x id="START_TAG_STRONG"/>それぞれにふさわしいインスタンス<x id="CLOSE_TAG_STRONG"/>を選べるように、次の項目を設定することを検討して下さい。 設定されていない場合、あなたのインスタンスは<x id="START_LINK"/>JoinPeerTubeのサイト<x id="CLOSE_LINK"/>で表示されないかもしれません。 </target>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSを利用しようとする様々なユーザーが<x id="START_TAG_STRONG"/>それぞれにふさわしいインスタンス<x id="CLOSE_TAG_STRONG"/>を選べるように、次の項目を設定することを検討して下さい。 設定されていない場合、あなたのインスタンスは<x id="START_LINK"/>JoinPeerTubeのサイト<x id="CLOSE_LINK"/>で表示されないかもしれません。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/instance-config-warning-modal.component.html</context>
           <context context-type="linenumber">41</context>
@@ -4234,9 +4234,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">34</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2851647998859415478" datatype="html" xml:space="preserve">
-        <source>Platform powered by <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
-        <target state="translated">このプラットフォームは <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>を使用しています</target>
+      <trans-unit id="5019680046493376572" datatype="html" xml:space="preserve">
+        <source>Platform powered by <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
+        <target state="translated">このプラットフォームは <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>を使用しています</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/menu/menu.component.html</context>
           <context context-type="linenumber">108</context>
@@ -4385,9 +4385,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">355</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5387954650417833779" datatype="html">
-        <source>⚠️ If enabled, we recommend to use <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to prevent private URL access from your Stream Live server</source>
-        <target state="translated">⚠️ この設定を有効にした場合、Stream LiveサーバーからのプライベートURLアクセスを防止するため、<x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>HTTPプロキシ<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>の利用を推奨します</target>
+      <trans-unit id="5949845813414996588" datatype="html">
+        <source>⚠️ If enabled, we recommend to use <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to prevent private URL access from your PROFESSIONAL PHOTOGRAPHERS server</source>
+        <target state="translated">⚠️ この設定を有効にした場合、PROFESSIONAL PHOTOGRAPHERSサーバーからのプライベートURLアクセスを防止するため、<x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>HTTPプロキシ<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>の利用を推奨します</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context>
           <context context-type="linenumber">359</context>
@@ -5105,9 +5105,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">181</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1234260332915254411" datatype="html">
-        <source>Stream Live instance host</source>
-        <target state="translated">Stream Liveインスタンスのドメイン名</target>
+      <trans-unit id="102230108471280252" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS instance host</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSインスタンスのドメイン名</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+search/search-filters.component.html</context>
           <context context-type="linenumber">191</context>
@@ -5426,9 +5426,9 @@ The link will expire within 1 hour.</source>
         <target state="translated"><x id="PH" equiv-text="this.actor.name"/> (インスタンスページ)</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-actor-image/actor-avatar.component.ts</context><context context-type="linenumber">62</context></context-group></trans-unit>
-      <trans-unit id="2096267508110459899" datatype="html" xml:space="preserve">
-        <source><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatible<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> that also supports <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>custom Stream Live HTML tags<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown記法<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>は<x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Stream LiveのHTMLタグへのカスタマイズ<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>もサポートしています。 </target>
+      <trans-unit id="5327985614257019464" datatype="html" xml:space="preserve">
+        <source><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatible<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> that also supports <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>custom PROFESSIONAL PHOTOGRAPHERS HTML tags<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown記法<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>は<x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERSのHTMLタグへのカスタマイズ<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>もサポートしています。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-custom-markup/custom-markup-help.component.html</context>
           <context context-type="linenumber">2,3</context>
@@ -5984,9 +5984,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">8</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="674735790904265013" datatype="html" xml:space="preserve">
-        <source>Chapters can also be set in the video description. Check the format <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>in the Stream Live documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
-        <target state="translated">チャプターは、動画の説明欄にも記載することができます。<x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>Stream Liveのドキュメント<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>で記述フォーマットをご確認ください</target>
+      <trans-unit id="8203979184819754927" datatype="html" xml:space="preserve">
+        <source>Chapters can also be set in the video description. Check the format <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>in the PROFESSIONAL PHOTOGRAPHERS documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
+        <target state="translated">チャプターは、動画の説明欄にも記載することができます。<x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERSのドキュメント<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>で記述フォーマットをご確認ください</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+videos-publish-manage/shared-manage/chapters/video-chapters.component.html</context>
           <context context-type="linenumber">14</context>
@@ -7877,85 +7877,85 @@ The link will expire within 1 hour.</source>
         <source>&lt;strong&gt;Allow&lt;/strong&gt; any user &lt;strong&gt;to register&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;誰でも&lt;/strong&gt; ユーザー登録 &lt;strong&gt;可能&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">168</context></context-group></trans-unit>
       <trans-unit id="801162573289021003" datatype="html" xml:space="preserve">
         <source>Allow users to &lt;strong&gt;apply for registration&lt;/strong&gt; on your platform</source>
         <target state="translated">このプラットフォームは、ユーザーの&lt;strong&gt;登録が可能&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">178</context></context-group></trans-unit>
       <trans-unit id="7806027071187877900" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Disable&lt;/strong&gt; user &lt;strong&gt;registration&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;ユーザー登録&lt;/strong&gt; は &lt;strong&gt;無効&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">188</context></context-group></trans-unit>
       <trans-unit id="3048784583227512257" datatype="html" xml:space="preserve">
         <source>Require &lt;strong&gt;moderator approval&lt;/strong&gt; for videos published by your community</source>
         <target state="translated">動画の公開には、&lt;strong&gt;モデレーターの承認&lt;/strong&gt;が必要</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">199</context></context-group></trans-unit>
       <trans-unit id="5342918468732313132" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; new users &lt;strong&gt;from uploading videos&lt;/strong&gt; (can be changed by moderators)</source>
         <target state="translated">新規ユーザーの&lt;strong&gt;動画アップロード&lt;/strong&gt; は &lt;strong&gt;無効&lt;/strong&gt; (モデレーターにより変更可能)</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">226</context></context-group></trans-unit>
       <trans-unit id="8937536900458817451" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Not limit the amount of videos&lt;/strong&gt; new users can upload</source>
         <target state="translated">新規ユーザーの&lt;strong&gt;動画アップロード数に制限はありません&lt;/strong&gt;</target>
         
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">230</context></context-group></trans-unit>
       <trans-unit id="6750683208657917557" datatype="html" xml:space="preserve">
         <source>Set &lt;strong&gt;video quota to <x id="PH" equiv-text="getBytes(this.videoQuota, 0)"/>&lt;/strong&gt; for new users (can be changed by moderators)</source>
         <target state="translated">新規ユーザーの&lt;strong&gt;動画アップロード容量は<x id="PH" equiv-text="getBytes(this.videoQuota, 0)"/>&lt;/strong&gt;(モデレーターにより変更可能)</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">234</context></context-group></trans-unit>
       <trans-unit id="5663976721315204489" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to import and synchronize&lt;/strong&gt; videos from remote platforms (YouTube, Vimeo...)</source>
         <target state="translated">新規ユーザーは、外部プラットフォームから動画とチャンネルの&lt;strong&gt;インポートと同期&lt;/strong&gt;が &lt;strong&gt;可能&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">260</context></context-group></trans-unit>
       <trans-unit id="4936759942517379026" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; your users &lt;strong&gt;from importing videos&lt;/strong&gt; from remote platforms</source>
         <target state="translated">外部プラットフォームから動画の&lt;strong&gt;&lt;/strong&gt; インポート &lt;strong&gt;不可&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">265</context></context-group></trans-unit>
       <trans-unit id="7110073515390971316" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to stream lives&lt;/strong&gt; and chat with their viewers using the &lt;strong&gt;Livechat&lt;/strong&gt; plugin</source>
         <target state="translated">ユーザーは&lt;strong&gt;ライブ配信&lt;/strong&gt; が &lt;strong&gt;可能&lt;/strong&gt; で、&lt;strong&gt;ライブチャット&lt;/strong&gt;プラグインを使用して視聴者と交流可能</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">284</context></context-group></trans-unit>
       <trans-unit id="3769529336397241157" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; your users from running &lt;strong&gt;live streams&lt;/strong&gt;</source>
         <target state="translated">ユーザーは&lt;strong&gt;ライブ配信&lt;/strong&gt;は&lt;strong&gt;不可能&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">288</context></context-group></trans-unit>
       <trans-unit id="3112814596265051794" datatype="html" xml:space="preserve">
         <source>Set the &lt;strong&gt;default video privacy&lt;/strong&gt; to &lt;strong&gt;Internal&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;デフォルトの動画プライバシー設定&lt;/strong&gt; は &lt;strong&gt;非公開&lt;/strong&gt;に設定</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">306</context></context-group></trans-unit>
       <trans-unit id="4274451041982561878" datatype="html" xml:space="preserve">
         <source>Set the &lt;strong&gt;default video privacy&lt;/strong&gt; to &lt;strong&gt;Public&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;デフォルトの動画プライバシー設定&lt;/strong&gt; を &lt;strong&gt;一般公開&lt;/strong&gt;に設定</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">310</context></context-group></trans-unit>
       <trans-unit id="8003967585929454038" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Require approval&lt;/strong&gt; by default of new video comment</source>
         <target state="translated">デフォルトの新規動画へのコメントは&lt;strong&gt;承認が必要&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">326</context></context-group></trans-unit>
       <trans-unit id="7441473480860312458" datatype="html">
         <source>&lt;strong&gt;Only recommend videos of your platform&lt;/strong&gt; by default next to new videos</source>
@@ -7964,79 +7964,79 @@ The link will expire within 1 hour.</source>
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">341</context>
         </context-group>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       </trans-unit>
       <trans-unit id="4418462159149044975" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Enable P2P streaming&lt;/strong&gt; by default for anonymous and new users</source>
         <target state="translated">デフォルトで、匿名および新規ユーザーへの&lt;strong&gt;P2Pストリーミングを有効&lt;/strong&gt;にする</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">363</context></context-group></trans-unit>
       <trans-unit id="168249800849144901" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Disable P2P streaming&lt;/strong&gt; by default for anonymous and new users</source>
         <target state="translated">デフォルトで、匿名および新規ユーザーへの&lt;strong&gt;P2Pストリーミングを無効&lt;/strong&gt;にする</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">367</context></context-group></trans-unit>
       <trans-unit id="3562838477245844067" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; external platforms/users to &lt;strong&gt;subscribe&lt;/strong&gt; to your content</source>
         <target state="translated">あなたコンテンツに対する外部プラットフォーム/ユーザーからの&lt;strong&gt;購読&lt;/strong&gt; を &lt;strong&gt;許可&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">389</context></context-group></trans-unit>
       <trans-unit id="3834301287198491897" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; external platforms/users to &lt;strong&gt;subscribe to your content&lt;/strong&gt;</source>
         <target state="translated">あなたコンテンツに対する外部プラットフォーム/ユーザーからの&lt;strong&gt;購読&lt;/strong&gt;は&lt;strong&gt;許可しない&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">394</context></context-group></trans-unit>
       <trans-unit id="2421351872465897229" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Save a copy&lt;/strong&gt; of the uploaded video file</source>
         <target state="translated">アップロードした動画ファイルの&lt;strong&gt;コピーを保存&lt;/strong&gt;</target>
         
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">411</context></context-group></trans-unit>
       <trans-unit id="3196732949948954586" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to replace a video&lt;/strong&gt; that has already been published</source>
         <target state="translated">ユーザーに既にアップロード済みの&lt;strong&gt;動画の置き換え&lt;/strong&gt;を&lt;strong&gt;許可&lt;/strong&gt;</target>
         
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">429</context></context-group></trans-unit>
       <trans-unit id="1216660260185422329" datatype="html" xml:space="preserve">
         <source>Set &lt;a href="https://sepiasearch.org" target="_blank"&gt;SepiaSearch&lt;/a&gt; as &lt;strong&gt;default search engine&lt;/strong&gt;</source>
         <target state="translated">&lt;a href="https://sepiasearch.org" target="_blank"&gt;セピア検索&lt;/a&gt;を&lt;strong&gt;デフォルトの検索エンジン&lt;/strong&gt;として設定</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">464</context></context-group></trans-unit>
       <trans-unit id="7258464719094694611" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Enable automatic transcription&lt;/strong&gt; of videos to create subtitles and improve accessibility</source>
         <target state="translated">字幕を作成し、アクセシビリティ向上のため&lt;strong&gt;動画の自動文字起こしを有効にする&lt;/strong&gt;</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">481</context></context-group></trans-unit>
       <trans-unit id="8115142822298621193" datatype="html" xml:space="preserve">
         <source>The plugin &lt;strong&gt;must be configured&lt;/strong&gt; after the pre-configuration wizard confirmation.</source>
         <target state="translated">事前構成ウィザード確認後、プラグインが&lt;strong&gt;構成されている&lt;/strong&gt;必要があります。</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">491</context></context-group></trans-unit>
       <trans-unit id="7555586666437103751" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;LDAP&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">&lt;strong&gt;LDAP&lt;/strong&gt;認証プラグインをインストールします。</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">495</context></context-group></trans-unit>
       <trans-unit id="6740504336459164358" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;SAML 2.0&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">&lt;strong&gt;SAML 2.0&lt;/strong&gt;認証プラグインをインストールします。</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">501</context></context-group></trans-unit>
       <trans-unit id="5853661417734866559" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;OpenID Connect&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">&lt;strong&gt;OpenID Connect&lt;/strong&gt; 認証プラグインをインストールします。</target>
         
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       <context-group purpose="location"><context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context><context context-type="linenumber">507</context></context-group></trans-unit>
       <trans-unit id="1068153312491986796" datatype="html">
         <source>Display privacy warning</source>
@@ -8054,9 +8054,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">216</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="461872715205758843" datatype="html">
-        <source>Display Stream Live button link</source>
-        <target state="translated">「Stream Live」のボタンリンクを表示</target>
+      <trans-unit id="7785843419254168595" datatype="html">
+        <source>Display PROFESSIONAL PHOTOGRAPHERS button link</source>
+        <target state="translated">「PROFESSIONAL PHOTOGRAPHERS」のボタンリンクを表示</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-share-modal/share-video.component.html</context>
           <context context-type="linenumber">225</context>
@@ -8656,9 +8656,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">63</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="751011518444973295" datatype="html" xml:space="preserve">
-        <source>You can comment using an account on any ActivityPub-compatible instance (Stream Live/Mastodon account for example).</source>
-        <target state="translated">Stream Liveをはじめ、MastodonやMisskeyなどのActivityPub互換インスタンスのアカウントを使用してコメントが可能です。</target>
+      <trans-unit id="8283980690659894146" datatype="html" xml:space="preserve">
+        <source>You can comment using an account on any ActivityPub-compatible instance (PROFESSIONAL PHOTOGRAPHERS/Mastodon account for example).</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSをはじめ、MastodonやMisskeyなどのActivityPub互換インスタンスのアカウントを使用してコメントが可能です。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+video-watch/shared/comment/video-comment-add.component.html</context>
           <context context-type="linenumber">72,73</context>
@@ -8915,9 +8915,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1387047133006383832" datatype="html" xml:space="preserve">
-        <source>A directory containing an export in custom Stream Live JSON format that can be used to re-import your account on another Stream Live instance</source>
-        <target state="translated">別のStream Liveインスタンスにアカウントを再インポートするために使用できるStream Live JSON形式のエクスポートを含むディレクトリ</target>
+      <trans-unit id="7505941580064208732" datatype="html" xml:space="preserve">
+        <source>A directory containing an export in custom PROFESSIONAL PHOTOGRAPHERS JSON format that can be used to re-import your account on another PROFESSIONAL PHOTOGRAPHERS instance</source>
+        <target state="translated">別のPROFESSIONAL PHOTOGRAPHERSインスタンスにアカウントを再インポートするために使用できるPROFESSIONAL PHOTOGRAPHERS JSON形式のエクスポートを含むディレクトリ</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-export.component.html</context>
           <context context-type="linenumber">29</context>
@@ -11168,9 +11168,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6894325161302143779" datatype="html">
-        <source>This plugin is developed by Framasoft, the not-for-profit that develops Stream Live</source>
-        <target state="translated">このプラグインは、Stream Liveを開発している非営利団体のFramasoftによって開発されています</target>
+      <trans-unit id="3602185809822091096" datatype="html">
+        <source>This plugin is developed by Framasoft, the not-for-profit that develops PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">このプラグインは、PROFESSIONAL PHOTOGRAPHERSを開発している非営利団体のFramasoftによって開発されています</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/plugins/plugin-search/plugin-search.component.html</context>
           <context context-type="linenumber">48</context>
@@ -11184,9 +11184,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">49</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3124362875622956505" datatype="html">
-        <source>This plugin is recommended by Framasoft, the not-for-profit that develops Stream Live</source>
-        <target state="translated">このプラグインは、Stream Liveを開発している非営利団体のFramasoftによって推奨されています</target>
+      <trans-unit id="7287797655285767417" datatype="html">
+        <source>This plugin is recommended by Framasoft, the not-for-profit that develops PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">このプラグインは、PROFESSIONAL PHOTOGRAPHERSを開発している非営利団体のFramasoftによって推奨されています</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/plugins/plugin-search/plugin-search.component.html</context>
           <context context-type="linenumber">53</context>
@@ -11539,9 +11539,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">194</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2004228313824724753" datatype="html">
-        <source> These logs only come from the primary Stream Live process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </source>
-        <target state="new"> These logs only come from the primary Stream Live process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </target>
+      <trans-unit id="6177879207796097445" datatype="html">
+        <source> These logs only come from the primary PROFESSIONAL PHOTOGRAPHERS process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </source>
+        <target state="new"> These logs only come from the primary PROFESSIONAL PHOTOGRAPHERS process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/logs/logs.component.html</context>
           <context context-type="linenumber">3,8</context>
@@ -11820,9 +11820,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">141</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4155287612780217181" datatype="html" xml:space="preserve">
-        <source>Process uploaded videos so that they are streamable on any device. Although this is costly in terms of resources, it is a critical part of Stream Live, so proceed with caution.</source>
-        <target state="translated">アップロードされた動画を処理して、どのデバイスでもストリーミングできるようにします。これはサーバーリソース的に負荷が高いものの、Stream Liveの重要な機能なので注意して進めてください。</target>
+      <trans-unit id="7349716691475507781" datatype="html" xml:space="preserve">
+        <source>Process uploaded videos so that they are streamable on any device. Although this is costly in terms of resources, it is a critical part of PROFESSIONAL PHOTOGRAPHERS, so proceed with caution.</source>
+        <target state="translated">アップロードされた動画を処理して、どのデバイスでもストリーミングできるようにします。これはサーバーリソース的に負荷が高いものの、PROFESSIONAL PHOTOGRAPHERSの重要な機能なので注意して進めてください。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">13</context>
@@ -12230,8 +12230,8 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">317</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5692455162949764935" datatype="html">
-        <source>How will you finance the Stream Live server?</source>
+      <trans-unit id="1268089503726292530" datatype="html">
+        <source>How will you finance the PROFESSIONAL PHOTOGRAPHERS server?</source>
         <target state="translated">インスタンスを運営するための資金をどのようにして確保していく予定ですか？</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
@@ -13072,9 +13072,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">動画のアップロード容量制限はインポートに対しても有効なため、ユーザーは制限を超えたアーカイブファイルはアップロードできません</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">891</context></context-group></trans-unit>
-      <trans-unit id="8871881748414318763" datatype="html" xml:space="preserve">
-        <source>Video quota (daily quota is not taken into account) is also checked for each video when Stream Live is processing the import</source>
-        <target state="translated">Stream Liveがインポートを処理する際に、1つの動画毎に動画のアップロード容量制限 (1日あたりのアップロード容量制限は対象外)を超えていないかチェックされます</target>
+      <trans-unit id="5845460960699567185" datatype="html" xml:space="preserve">
+        <source>Video quota (daily quota is not taken into account) is also checked for each video when PROFESSIONAL PHOTOGRAPHERS is processing the import</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSがインポートを処理する際に、1つの動画毎に動画のアップロード容量制限 (1日あたりのアップロード容量制限は対象外)を超えていないかチェックされます</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">892</context></context-group></trans-unit>
       <trans-unit id="4793397386811591255" datatype="html" xml:space="preserve">
@@ -13082,9 +13082,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">ユーザーに自身のデータをエクスポートすることを許可する</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">902</context></context-group></trans-unit>
-      <trans-unit id="7382592688845785776" datatype="html" xml:space="preserve">
-        <source>Users can export their Stream Live data in a .zip for backup or re-import. Only one export at a time is allowed per user</source>
-        <target state="translated">ユーザーは、バックアップまたは再インポートを目的として自身のStream Liveのデータをzipファイルでエクスポートできます。1ユーザーごとに1度に1つのエクスポートが許可されます</target>
+      <trans-unit id="4968226785393701784" datatype="html" xml:space="preserve">
+        <source>Users can export their PROFESSIONAL PHOTOGRAPHERS data in a .zip for backup or re-import. Only one export at a time is allowed per user</source>
+        <target state="translated">ユーザーは、バックアップまたは再インポートを目的として自身のPROFESSIONAL PHOTOGRAPHERSのデータをzipファイルでエクスポートできます。1ユーザーごとに1度に1つのエクスポートが許可されます</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context><context context-type="linenumber">904</context></context-group></trans-unit>
       <trans-unit id="7396688046674522189" datatype="html" xml:space="preserve">
@@ -13320,9 +13320,9 @@ The link will expire within 1 hour.</source>
         <target state="translated">コンテンツが公開された Web サイトまたはプラットフォームの Twitter/Xアカウントを示します。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-advanced.component.html</context><context context-type="linenumber">23</context></context-group></trans-unit>
-      <trans-unit id="1130193148795579728" datatype="html" xml:space="preserve">
-        <source>This is just an extra information injected in Stream Live HTML that is required by Twitter/X. If you don't have a Twitter/X account, just leave the default value.</source>
-        <target state="translated">Twitter/Xで必要なStream Live HTMLに挿入される追加情報です。Twitter/Xアカウントをお持ちでない場合は、デフォルトのままにしてください。</target>
+      <trans-unit id="5056410684001546620" datatype="html" xml:space="preserve">
+        <source>This is just an extra information injected in PROFESSIONAL PHOTOGRAPHERS HTML that is required by Twitter/X. If you don't have a Twitter/X account, just leave the default value.</source>
+        <target state="translated">Twitter/Xで必要なPROFESSIONAL PHOTOGRAPHERS HTMLに挿入される追加情報です。Twitter/Xアカウントをお持ちでない場合は、デフォルトのままにしてください。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-advanced.component.html</context><context context-type="linenumber">25</context></context-group></trans-unit>
       <trans-unit id="1226896451128473265" datatype="html" xml:space="preserve">
@@ -13538,9 +13538,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">256</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5064665323348656014" datatype="html">
-        <source>new live transcoding profiles can be added by Stream Live plugins</source>
-        <target state="translated">新しいライブ配信のトランスコードのプロファイルは、Stream Liveのプラグインによって追加が可能です</target>
+      <trans-unit id="4352016822024909929" datatype="html">
+        <source>new live transcoding profiles can be added by PROFESSIONAL PHOTOGRAPHERS plugins</source>
+        <target state="translated">新しいライブ配信のトランスコードのプロファイルは、PROFESSIONAL PHOTOGRAPHERSのプラグインによって追加が可能です</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-live.component.html</context>
           <context context-type="linenumber">257</context>
@@ -13840,9 +13840,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">125</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6616192208671721052" datatype="html" xml:space="preserve">
-        <source>If enabled, remote Stream Live instances &lt; 6.3.0 won't be able to play these videos</source>
-        <target state="translated">この設定が有効な場合、 設定有効後に生成された動画はバージョン6.3.0未満のリモートのStream Liveインスタンスでは再生できません</target>
+      <trans-unit id="3636851222195198844" datatype="html" xml:space="preserve">
+        <source>If enabled, remote PROFESSIONAL PHOTOGRAPHERS instances &lt; 6.3.0 won't be able to play these videos</source>
+        <target state="translated">この設定が有効な場合、 設定有効後に生成された動画はバージョン6.3.0未満のリモートのPROFESSIONAL PHOTOGRAPHERSインスタンスでは再生できません</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">127</context>
@@ -13988,9 +13988,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">264</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8477680148465787011" datatype="html">
-        <source>new transcoding profiles can be added by Stream Live plugins</source>
-        <target state="translated">新しいトランスコードプロファイルは、Stream Liveのプラグインによって追加できます</target>
+      <trans-unit id="4895942604142389258" datatype="html">
+        <source>new transcoding profiles can be added by PROFESSIONAL PHOTOGRAPHERS plugins</source>
+        <target state="translated">新しいトランスコードプロファイルは、PROFESSIONAL PHOTOGRAPHERSのプラグインによって追加できます</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">265</context>
@@ -14465,9 +14465,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">166</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3620521232459666424" datatype="html" xml:space="preserve">
-        <source>Advanced modifications to your Stream Live platform if creating a plugin or a theme is overkill.</source>
-        <target state="translated">プラグインやテーマを作るほどではない場合に行う、Stream Liveプラットフォームへの高度な修正です。</target>
+      <trans-unit id="4992937393027594485" datatype="html" xml:space="preserve">
+        <source>Advanced modifications to your PROFESSIONAL PHOTOGRAPHERS platform if creating a plugin or a theme is overkill.</source>
+        <target state="translated">プラグインやテーマを作るほどではない場合に行う、PROFESSIONAL PHOTOGRAPHERSプラットフォームへの高度な修正です。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-customization.component.html</context>
           <context context-type="linenumber">168</context>
@@ -14898,9 +14898,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">126</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7306704247111311198" datatype="html" xml:space="preserve">
-        <source>Stream Live uses this setting to explain to your users which law they must follow in the "About" pages</source>
-        <target state="translated">Stream Liveは、この設定を使用し、ユーザーはどの国の法律や条令に従う必要があるかを「インスタンスについて」ページ上で説明します</target>
+      <trans-unit id="6636546232475747912" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS uses this setting to explain to your users which law they must follow in the "About" pages</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSは、この設定を使用し、ユーザーはどの国の法律や条令に従う必要があるかを「インスタンスについて」ページ上で説明します</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
           <context context-type="linenumber">127</context>
@@ -14927,8 +14927,8 @@ The link will expire within 1 hour.</source>
         <target state="translated">サポートテキスト</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context><context context-type="linenumber">153</context></context-group><context-group purpose="location"><context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.ts</context><context context-type="linenumber">169</context></context-group></trans-unit>
-      <trans-unit id="7579761955862278325" datatype="html" xml:space="preserve">
-        <source>Explain to your users how to support your platform. If set, Stream Live will display a "Support" button in "About" instance pages</source>
+      <trans-unit id="4258407251597587206" datatype="html" xml:space="preserve">
+        <source>Explain to your users how to support your platform. If set, PROFESSIONAL PHOTOGRAPHERS will display a "Support" button in "About" instance pages</source>
         <target state="translated">ユーザーに対して、このプラットフォームをサポートする方法を説明してください。設定されている場合、「インスタンスについて」の"サポート"ボタンで表示できるようになります</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
@@ -16022,9 +16022,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">27</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5772468673098628741" datatype="html" xml:space="preserve">
-        <source>Browse videos on Stream Live to add them in your playlist.</source>
-        <target state="translated">Stream Liveで動画を探してプレイリストに追加しましょう。</target>
+      <trans-unit id="6907748618475955688" datatype="html" xml:space="preserve">
+        <source>Browse videos on PROFESSIONAL PHOTOGRAPHERS to add them in your playlist.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSで動画を探してプレイリストに追加しましょう。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-library/my-video-playlists/my-video-playlist-elements.component.html</context>
           <context context-type="linenumber">28,29</context>
@@ -16379,9 +16379,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2844903268927864354" datatype="html">
-        <source>If you need help using Stream Live, you can have a look at the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated">Stream Liveを利用する際にヘルプが必要な場合は、<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>ドキュメント<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>をご覧ください。 </target>
+      <trans-unit id="4207697824493512372" datatype="html">
+        <source>If you need help using PROFESSIONAL PHOTOGRAPHERS, you can have a look at the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSを利用する際にヘルプが必要な場合は、<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>ドキュメント<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>をご覧ください。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/shared/signup-success-after-email.component.html</context>
           <context context-type="linenumber">16</context>
@@ -16716,9 +16716,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">14,15</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5593276939675704392">
-        <source>Stream Live</source>
-        <target>Stream Live</target>
+      <trans-unit id="9191981644645707150">
+        <source>PROFESSIONAL PHOTOGRAPHERS</source>
+        <target>PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about.component.ts</context>
           <context context-type="linenumber">47</context>
@@ -16889,9 +16889,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">5</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="293698378621318290" datatype="html">
-        <source>Stream Live is a self-hosted ActivityPub-federated video streaming platform using P2P directly in your web browser.</source>
-        <target state="translated">Stream LiveはActivityPubによる連合機能を備えた、セルフホスティングタイプの動画ストリーミングプラットフォームです。あなたのWebブラウザー上でP2P技術を直接利用します。</target>
+      <trans-unit id="1149483614808368625" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS is a self-hosted ActivityPub-federated video streaming platform using P2P directly in your web browser.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSはActivityPubによる連合機能を備えた、セルフホスティングタイプの動画ストリーミングプラットフォームです。あなたのWebブラウザー上でP2P技術を直接利用します。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">10</context>
@@ -16913,9 +16913,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="796130714045828689" datatype="html">
-        <source>Use Stream Live documentation</source>
-        <target state="translated">Stream Liveのドキュメントを読む</target>
+      <trans-unit id="4978596065893933228" datatype="html">
+        <source>Use PROFESSIONAL PHOTOGRAPHERS documentation</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSのドキュメントを読む</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">28</context>
@@ -16929,9 +16929,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8340233596605614545" datatype="html">
-        <source>Stream Live Applications</source>
-        <target state="translated">Stream Liveアプリケーション</target>
+      <trans-unit id="4536391755405530776" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS Applications</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSアプリケーション</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">40</context>
@@ -16945,17 +16945,17 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6029200684069811099" datatype="html">
-        <source>Contribute on Stream Live</source>
-        <target state="translated">Stream Liveにコントリビュートする</target>
+      <trans-unit id="5068408457085012952" datatype="html">
+        <source>Contribute on PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSにコントリビュートする</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">52</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="576775656496579395" datatype="html">
-        <source>Want to help to improve Stream Live? You can translate the web interface, give your feedback or directly contribute to the code!</source>
-        <target state="translated">Stream Liveをより良くするために、コントリビュートをしたいですか？Webクライアントの翻訳、あなたからの意見や感想のフィードバック、またはStream Liveのコードに直接コントリビュートできます！</target>
+      <trans-unit id="8015457261398609689" datatype="html">
+        <source>Want to help to improve PROFESSIONAL PHOTOGRAPHERS? You can translate the web interface, give your feedback or directly contribute to the code!</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSをより良くするために、コントリビュートをしたいですか？Webクライアントの翻訳、あなたからの意見や感想のフィードバック、またはPROFESSIONAL PHOTOGRAPHERSのコードに直接コントリビュートできます！</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">56</context>
@@ -17045,9 +17045,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6327033736411694236" datatype="html">
-        <source>About Stream Live</source>
-        <target state="translated">Stream Liveについて</target>
+      <trans-unit id="8962875605064705041" datatype="html">
+        <source>About PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSについて</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/routes.ts</context>
           <context context-type="linenumber">33</context>
@@ -17214,9 +17214,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">100</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="346452715576669399" datatype="html">
-        <source>Stream Live is creating your account...</source>
-        <target state="translated">Stream Liveはあなたのアカウントを作成しています...</target>
+      <trans-unit id="6699371171127417985" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS is creating your account...</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSはあなたのアカウントを作成しています...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/+register/register.component.html</context>
           <context context-type="linenumber">105</context>
@@ -17943,9 +17943,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">59</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8008020299641094391" datatype="html" xml:space="preserve">
-        <source>"Split audio and video" must be enabled for the Stream Live player to propose an "Audio only" resolution to users</source>
-        <target state="translated">ユーザーがStream Liveプレーヤー上で"音声のみ"を選択できるようにするには、"音声と動画を分離"を有効にする必要があります</target>
+      <trans-unit id="9146219550725698023" datatype="html" xml:space="preserve">
+        <source>"Split audio and video" must be enabled for the PROFESSIONAL PHOTOGRAPHERS player to propose an "Audio only" resolution to users</source>
+        <target state="translated">ユーザーがPROFESSIONAL PHOTOGRAPHERSプレーヤー上で"音声のみ"を選択できるようにするには、"音声と動画を分離"を有効にする必要があります</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-admin/admin-config.service.ts</context><context context-type="linenumber">61</context></context-group></trans-unit>
       <trans-unit id="7756250490108954499" datatype="html">
@@ -18105,9 +18105,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">182</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7397499636251018731" datatype="html">
-        <source>Estimating a server's capacity to transcode and stream videos isn't easy and we can't tune Stream Live automatically.</source>
-        <target state="translated">動画をトランスコードしてストリーミングするためのサーバーの容量を見積もるのは簡単ではなく、Stream Liveを自動的に調整することもできません。</target>
+      <trans-unit id="5338009113468520197" datatype="html">
+        <source>Estimating a server's capacity to transcode and stream videos isn't easy and we can't tune PROFESSIONAL PHOTOGRAPHERS automatically.</source>
+        <target state="translated">動画をトランスコードしてストリーミングするためのサーバーの容量を見積もるのは簡単ではなく、PROFESSIONAL PHOTOGRAPHERSを自動的に調整することもできません。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">20</context>
@@ -18115,7 +18115,7 @@ The link will expire within 1 hour.</source>
       </trans-unit>
       <trans-unit id="8538708819525283296" datatype="html">
         <source>However, you may want to read <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://docs.joinpeertube.org/admin-configuration?id=transcoding&quot;&gt;"/>our guidelines<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> before tweaking the following values. </source>
-        <target state="translated">しかし、次の項目を調整する前に<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://docs.joinpeertube.org/admin-configuration?id=transcoding&quot;&gt;"/>Stream Liveガイドライン<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>をお読み頂く事をオススメします。 </target>
+        <target state="translated">しかし、次の項目を調整する前に<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://docs.joinpeertube.org/admin-configuration?id=transcoding&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERSガイドライン<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>をお読み頂く事をオススメします。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">26</context>
@@ -18151,7 +18151,7 @@ The link will expire within 1 hour.</source>
       </trans-unit>
       <trans-unit id="3203902538239082422" datatype="html">
         <source>You enabled signup: we automatically enabled the "Block new videos automatically" checkbox of the "Videos" section just below.</source>
-        <target state="translated">アカウント作成を有効にしました: Stream Liveは以下の「動画」の欄にある「自動的に新しい動画をブロック」機能を自動的に有効にしました。</target>
+        <target state="translated">アカウント作成を有効にしました: PROFESSIONAL PHOTOGRAPHERSは以下の「動画」の欄にある「自動的に新しい動画をブロック」機能を自動的に有効にしました。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.ts</context>
           <context context-type="linenumber">642</context>
@@ -19601,9 +19601,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">3</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="471515310587777466" datatype="html" xml:space="preserve">
-        <source>Stream Live thinks your web browser public IP is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</source>
-        <target state="translated">Stream LiveはあなたのWebブラウザーのパブリックIPアドレスを<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>と認識しています。</target>
+      <trans-unit id="666470295839046888" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS thinks your web browser public IP is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSはあなたのWebブラウザーのパブリックIPアドレスを<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>と認識しています。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/debug/debug.component.html</context>
           <context context-type="linenumber">5</context>
@@ -19673,9 +19673,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">25,26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4299591040713992719" datatype="html" xml:space="preserve">
-        <source>Stream Live can send all available email templates to the following email address</source>
-        <target state="translated">Stream Liveは次のメールアドレスにすべてのメールテンプレートを送信します</target>
+      <trans-unit id="3798012454162639214" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS can send all available email templates to the following email address</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSは次のメールアドレスにすべてのメールテンプレートを送信します</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/debug/debug.component.html</context>
           <context context-type="linenumber">26,27</context>
@@ -20014,9 +20014,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">52</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5919605085915842837" datatype="html" xml:space="preserve">
-        <source>Stream Live selects the appropriate theme depending on web browser preferences</source>
-        <target state="translated">Stream Liveがお使いのWebブラウザの設定に合わせてテーマを適切に選択します</target>
+      <trans-unit id="8984690974437879776" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS selects the appropriate theme depending on web browser preferences</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSがお使いのWebブラウザの設定に合わせてテーマを適切に選択します</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/theme/theme.service.ts</context>
           <context context-type="linenumber">54</context>
@@ -20374,9 +20374,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4546735499982572925" datatype="html" xml:space="preserve">
-        <source>Emails are not enabled on this instance so Stream Live won't be able to send an email explaining accounts have been created.</source>
-        <target state="translated">このインスタンスではeメールが有効になっていないため、Stream Liveからアカウントが作成されたことを通知するeメールを送ることができません。</target>
+      <trans-unit id="2445018009721391748" datatype="html" xml:space="preserve">
+        <source>Emails are not enabled on this instance so PROFESSIONAL PHOTOGRAPHERS won't be able to send an email explaining accounts have been created.</source>
+        <target state="translated">このインスタンスではeメールが有効になっていないため、PROFESSIONAL PHOTOGRAPHERSからアカウントが作成されたことを通知するeメールを送ることができません。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">65</context></context-group></trans-unit>
       <trans-unit id="616706496397696409" datatype="html">
@@ -20387,9 +20387,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">78</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6343918802503991652" datatype="html" xml:space="preserve">
-        <source>Emails are not enabled on this instance so Stream Live won't be able to send an email explaining registration requests have been rejected.</source>
-        <target state="translated">このインスタンスではeメールが有効になっていないため、Stream Liveから登録リクエストが拒否されたことを通知するeメールを送ることができません。</target>
+      <trans-unit id="9168756967246466626" datatype="html" xml:space="preserve">
+        <source>Emails are not enabled on this instance so PROFESSIONAL PHOTOGRAPHERS won't be able to send an email explaining registration requests have been rejected.</source>
+        <target state="translated">このインスタンスではeメールが有効になっていないため、PROFESSIONAL PHOTOGRAPHERSから登録リクエストが拒否されたことを通知するeメールを送ることができません。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">89</context></context-group></trans-unit>
       <trans-unit id="8494092276635837685" datatype="html">
@@ -21399,9 +21399,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">109</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5742560084368072056" datatype="html">
-        <source>A new Stream Live version is available</source>
-        <target state="translated">新しいバージョンのStream Liveがリリースされた</target>
+      <trans-unit id="4257494910122960507" datatype="html">
+        <source>A new PROFESSIONAL PHOTOGRAPHERS version is available</source>
+        <target state="translated">新しいバージョンのPROFESSIONAL PHOTOGRAPHERSがリリースされた</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-settings/my-account-notification-preferences/my-account-notification-preferences.component.ts</context>
           <context context-type="linenumber">110</context>
@@ -21596,17 +21596,17 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6924274145651501854" datatype="html" xml:space="preserve">
-        <source>You can subscribe to the channel via any ActivityPub-capable fediverse instance (Stream Live or Mastodon for example).</source>
-        <target state="translated">Stream Liveをはじめ、MastodonやMisskeyなどのActivityPub互換インスタンスのアカウントを使用してチャンネル登録が可能です。</target>
+      <trans-unit id="4101313319013676567" datatype="html" xml:space="preserve">
+        <source>You can subscribe to the channel via any ActivityPub-capable fediverse instance (PROFESSIONAL PHOTOGRAPHERS or Mastodon for example).</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSをはじめ、MastodonやMisskeyなどのActivityPub互換インスタンスのアカウントを使用してチャンネル登録が可能です。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-user-subscription/remote-subscribe.component.html</context>
           <context context-type="linenumber">25,26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7681488690501069900" datatype="html" xml:space="preserve">
-        <source>You can interact with this via any ActivityPub-capable fediverse instance (Stream Live or Mastodon for example).</source>
-        <target state="translated">Stream Liveをはじめ、MastodonやMisskeyなどのActivityPub互換インスタンスのアカウントを使用してリアクションが可能です。</target>
+      <trans-unit id="2761901127491651884" datatype="html" xml:space="preserve">
+        <source>You can interact with this via any ActivityPub-capable fediverse instance (PROFESSIONAL PHOTOGRAPHERS or Mastodon for example).</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERSをはじめ、MastodonやMisskeyなどのActivityPub互換インスタンスのアカウントを使用してリアクションが可能です。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-user-subscription/remote-subscribe.component.html</context>
           <context context-type="linenumber">31,32</context>
@@ -23338,10 +23338,10 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">77</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6311125240007785484" datatype="html">
+      <trans-unit id="4281716947120307262" datatype="html">
         <source>Cannot retrieve OAuth Client credentials: <x id="PH" equiv-text="err.message"/>.
-Ensure you have correctly configured Stream Live (config/ directory), in particular the "webserver" section.</source>
-        <target state="translated">OAuthクライアントの認証情報を取得できません: <x id="PH" equiv-text="err.message"/>. Stream Live (config/ directory)が正しく設定されているか、特に"webserver"の項目が正しく設定されているか確認してください。</target>
+Ensure you have correctly configured PROFESSIONAL PHOTOGRAPHERS (config/ directory), in particular the "webserver" section.</source>
+        <target state="translated">OAuthクライアントの認証情報を取得できません: <x id="PH" equiv-text="err.message"/>. PROFESSIONAL PHOTOGRAPHERS (config/ directory)が正しく設定されているか、特に"webserver"の項目が正しく設定されているか確認してください。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/auth/auth.service.ts</context>
           <context context-type="linenumber">106</context>
@@ -25125,9 +25125,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="571101449563644352" datatype="html">
-        <source>See <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>the documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/> to learn how to use the Stream Live live streaming feature. </source>
-        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>ドキュメント<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt; "/>を読んで、Stream Liveのライブ配信の特徴を学びましょう。 </target>
+      <trans-unit id="2436777895599533833" datatype="html">
+        <source>See <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>the documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/> to learn how to use the PROFESSIONAL PHOTOGRAPHERS live streaming feature. </source>
+        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>ドキュメント<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt; "/>を読んで、PROFESSIONAL PHOTOGRAPHERSのライブ配信の特徴を学びましょう。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+videos-publish-manage/shared-manage/live-settings/live-documentation-link.component.html</context>
           <context context-type="linenumber">2</context>
@@ -26196,9 +26196,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">89</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="275067324375925460" datatype="html" xml:space="preserve">
-        <source>Use https://sepiasearch.org as default search engine to search for content across all known Stream Live platforms</source>
-        <target state="translated">既知のすべてのStream Liveプラットフォームのコンテンツを検索するためのデフォルト検索エンジンとして https://sepiasearch.org を使用する</target>
+      <trans-unit id="7097482212609356172" datatype="html" xml:space="preserve">
+        <source>Use https://sepiasearch.org as default search engine to search for content across all known PROFESSIONAL PHOTOGRAPHERS platforms</source>
+        <target state="translated">既知のすべてのPROFESSIONAL PHOTOGRAPHERSプラットフォームのコンテンツを検索するためのデフォルト検索エンジンとして https://sepiasearch.org を使用する</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/community-based-config.component.ts</context>
           <context context-type="linenumber">97</context>
@@ -26504,9 +26504,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">5,6</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="703268579714649688" datatype="html" xml:space="preserve">
-        <source>If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcription on this video.</source>
-        <target state="translated">Stream Live側に問題がある（クラッシュなどが原因で、動画が予期せぬ状態であるなど）と思われる場合、この動画の文字起こしを手動で実行できます。</target>
+      <trans-unit id="4268808150290000061" datatype="html" xml:space="preserve">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (video in broken state after a crash etc.), you can force transcription on this video.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS側に問題がある（クラッシュなどが原因で、動画が予期せぬ状態であるなど）と思われる場合、この動画の文字起こしを手動で実行できます。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context><context context-type="linenumber">133</context></context-group></trans-unit>
       <trans-unit id="8379380784906714196" datatype="html">
@@ -26517,17 +26517,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">134</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2418988196657410920" datatype="html">
-        <source>Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</source>
-        <target state="new">Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</target>
+      <trans-unit id="8914175566487298165" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</source>
+        <target state="new">PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2480459306388114754" datatype="html">
-        <source> If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</source>
-        <target state="new"> If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</target>
+      <trans-unit id="7298427089623765755" datatype="html">
+        <source> If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</source>
+        <target state="new"> If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">142</context>
@@ -26610,9 +26610,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
         <target state="translated">文字起こしを手動実行</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context><context context-type="linenumber">129</context></context-group></trans-unit>
-      <trans-unit id="5316495877470645998" datatype="html">
-        <source>Stream Live considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</source>
-        <target state="new">Stream Live considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</target>
+      <trans-unit id="420935475127644639" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</source>
+        <target state="new">PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">132</context>
@@ -27095,7 +27095,7 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
       </trans-unit>
       <trans-unit id="380450014369168564" datatype="html">
         <source>Infringes your copyright wrt. the regional laws with which the server must comply.</source>
-        <target state="translated">あなたの動画への著作権が侵害された場合。Stream Liveインスタンスの運営者は、インスタンスのサーバー所在地の国や地域の法律に従う義務があります。</target>
+        <target state="translated">あなたの動画への著作権が侵害された場合。PROFESSIONAL PHOTOGRAPHERSインスタンスの運営者は、インスタンスのサーバー所在地の国や地域の法律に従う義務があります。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-moderation/abuse.service.ts</context>
           <context context-type="linenumber">165</context>
@@ -27660,9 +27660,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">115</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8525835710401707786" datatype="html" xml:space="preserve">
-        <source>Including video files is required if you want to re-import your videos on another Stream Live website</source>
-        <target state="translated">他のStream Liveインスタンスに動画を再インポートしたい場合は、この設定を有効にしてください</target>
+      <trans-unit id="5607947265126721838" datatype="html" xml:space="preserve">
+        <source>Including video files is required if you want to re-import your videos on another PROFESSIONAL PHOTOGRAPHERS website</source>
+        <target state="translated">他のPROFESSIONAL PHOTOGRAPHERSインスタンスに動画を再インポートしたい場合は、この設定を有効にしてください</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-export.component.html</context>
           <context context-type="linenumber">118</context>
@@ -27712,17 +27712,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">4</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2381253728302609609" datatype="html" xml:space="preserve">
-        <source>You can import an archive created by another Stream Live website.</source>
-        <target state="translated">他のStream Liveインスタンスにより作成されたアーカイブをインポートできます。</target>
+      <trans-unit id="7493304092683995294" datatype="html" xml:space="preserve">
+        <source>You can import an archive created by another PROFESSIONAL PHOTOGRAPHERS website.</source>
+        <target state="translated">他のPROFESSIONAL PHOTOGRAPHERSインスタンスにより作成されたアーカイブをインポートできます。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">10</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1617168831132090807" datatype="html" xml:space="preserve">
-        <source>This is an <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> tool and not a migration tool. It's the reason why data (like channels or videos) is duplicated and not moved from your previous Stream Live website. </source>
-        <target state="translated">これは、 <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>インポート<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> ツールであり、移行ツールではありません。データ（チャンネルや動画など）が複製され、以前のStream Liveインスタンスからそのまま移動されないのはそれが理由です。 </target>
+      <trans-unit id="7622507348385340542" datatype="html" xml:space="preserve">
+        <source>This is an <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> tool and not a migration tool. It's the reason why data (like channels or videos) is duplicated and not moved from your previous PROFESSIONAL PHOTOGRAPHERS website. </source>
+        <target state="translated">これは、 <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>インポート<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> ツールであり、移行ツールではありません。データ（チャンネルや動画など）が複製され、以前のPROFESSIONAL PHOTOGRAPHERSインスタンスからそのまま移動されないのはそれが理由です。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">13</context>
@@ -27832,8 +27832,8 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5466645286636730704" datatype="html" xml:space="preserve">
-        <source>You can't re-import an archive because you already have an import that is currently being processed by Stream Live.</source>
+      <trans-unit id="5640945115922899590" datatype="html" xml:space="preserve">
+        <source>You can't re-import an archive because you already have an import that is currently being processed by PROFESSIONAL PHOTOGRAPHERS.</source>
         <target state="translated">既に処理が開始されているインポートがあるため、アーカイブを再インポートできません。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>

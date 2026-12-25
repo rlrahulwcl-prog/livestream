@@ -57,7 +57,8 @@ export class AdminConfigService {
         id: '0p',
         label: $localize`Audio-only`,
         description: type === 'vod'
-          ? $localize`"Split audio and video" must be enabled for the Stream Live player to propose an "Audio only" resolution to users`
+          // eslint-disable-next-line max-len
+          ? $localize`"Split audio and video" must be enabled for the PROFESSIONAL PHOTOGRAPHERS player to propose an "Audio only" resolution to users`
           : undefined
       },
       {

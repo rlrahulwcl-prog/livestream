@@ -46,7 +46,7 @@ async function run () {
     console.log('\n\n# Contributors to our 2020 crowdfunding :heart:\n')
     console.log(
       `*We ran [a crowdfunding campaign](https://joinpeertube.org/roadmap) in 2020 to implement live streaming to the version ` +
-        `3.0.0 of Stream Live. Thanks to everyone who pitched in and shared the news!*\n\n`
+        `3.0.0 of PROFESSIONAL PHOTOGRAPHERS. Thanks to everyone who pitched in and shared the news!*\n\n`
     )
   }
 
@@ -54,7 +54,7 @@ async function run () {
     console.log('\n\n# Contributors to our 2018 crowdfunding :heart:')
     console.log(
       `\n*We ran [a crowdfunding campaign](https://www.kisskissbankbank.com/en/projects/peertube-a-free-and-federated-video-platform) ` +
-        `in 2018 to pave the road to the version 1.0.0 of Stream Live, with 1,379 backers. ` +
+        `in 2018 to pave the road to the version 1.0.0 of PROFESSIONAL PHOTOGRAPHERS, with 1,379 backers. ` +
         `Thanks to everyone who pitched in and shared the news!*\n\n`
     )
   }

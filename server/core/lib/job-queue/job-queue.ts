@@ -795,7 +795,7 @@ class JobQueue {
     }
   }
 
-  // Removes repeatable jobs (job schedulers and legacy repeatable jobs added by older Stream Live versions)
+  // Removes repeatable jobs (job schedulers and legacy repeatable jobs added by older PROFESSIONAL PHOTOGRAPHERS versions)
   private async pruneRepeatableJobs (queue: Queue, keepSchedulerId?: string) {
     const jobSchedulers = await queue.getJobSchedulers()
 

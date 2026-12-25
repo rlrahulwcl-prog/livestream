@@ -1,6 +1,6 @@
-# Stream Live typings
+# PROFESSIONAL PHOTOGRAPHERS typings
 
-These **Typescript** *types* are mainly used to write **Stream Live** plugins.
+These **Typescript** *types* are mainly used to write **PROFESSIONAL PHOTOGRAPHERS** plugins.
 
 ## Installation
 

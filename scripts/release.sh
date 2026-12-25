@@ -24,7 +24,7 @@ if [ -z "$GITHUB_TOKEN" ]; then
   exit -1
 fi
 
-# Stream Live release key (support/security/peertube-release-key.asc)
+# PROFESSIONAL PHOTOGRAPHERS release key (support/security/peertube-release-key.asc)
 release_key=${RELEASE_GPG_KEY:-"0336DF981C56F77851CC4FB73BEF14A3B1574BA7"}
 
 peertube_directory=$(basename $(pwd))

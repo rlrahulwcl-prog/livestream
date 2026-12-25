@@ -43,7 +43,7 @@ export const clientFilterHookObject = {
   'filter:api.video-watch.video-thread-replies.list.result': true,
 
   // Filter params/result of the function that fetch the replies of a comment nested in a thread of the video-watch page
-  // Stream Live >= 8.3
+  // PROFESSIONAL PHOTOGRAPHERS >= 8.3
   'filter:api.video-watch.video-comment-replies.list.params': true,
   'filter:api.video-watch.video-comment-replies.list.result': true,
 
@@ -102,10 +102,10 @@ export const clientFilterHookObject = {
 
   'filter:video-watch.video-plugin-metadata.result': true,
 
-  // Filter videojs options built for Stream Live player
+  // Filter videojs options built for PROFESSIONAL PHOTOGRAPHERS player
   'filter:internal.player.videojs.options.result': true,
 
-  // Filter p2p media loader options built for Stream Live player
+  // Filter p2p media loader options built for PROFESSIONAL PHOTOGRAPHERS player
   'filter:internal.player.p2p-media-loader.options.result': true,
 
   // Filter bulk actions in user list
@@ -177,7 +177,7 @@ export const clientActionHookObject = {
   // Fired when the registration page is being initialized
   'action:signup.register.init': true,
 
-  // Stream Live >= 3.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 3.2
   // Fired when the admin plugin settings page is being initialized
   'action:admin-plugin-settings.init': true,
 

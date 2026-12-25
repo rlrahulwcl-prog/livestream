@@ -279,7 +279,7 @@ describe('Test channel synchronizations', function () {
       })
 
       // FIXME: youtube-dl/yt-dlp doesn't work when speicifying a port after the hostname
-      // it('Should import a remote Stream Live channel', async function () {
+      // it('Should import a remote PROFESSIONAL PHOTOGRAPHERS channel', async function () {
       //   this.timeout(240_000)
 
       //   await servers[1].videos.quickUpload({ name: 'remote 1' })
@@ -310,7 +310,7 @@ describe('Test channel synchronizations', function () {
       //   expect(data[0].name).to.equal('remote 1')
       // })
 
-      // it('Should keep synced a remote Stream Live channel', async function () {
+      // it('Should keep synced a remote PROFESSIONAL PHOTOGRAPHERS channel', async function () {
       //   this.timeout(240_000)
 
       //   await servers[1].videos.quickUpload({ name: 'remote 2' })

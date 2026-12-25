@@ -217,7 +217,7 @@ export async function initPNPM () {
       await remove(join(pluginDirectory, 'yarn.lock'))
     } catch (err) {
       logger.error(
-        'Cannot migrate from yarn.lock in plugin directory. Please fix this error to not break Stream Live plugins/themes.',
+        'Cannot migrate from yarn.lock in plugin directory. Please fix this error to not break PROFESSIONAL PHOTOGRAPHERS plugins/themes.',
         { err }
       )
     }

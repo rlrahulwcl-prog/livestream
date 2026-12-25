@@ -1,6 +1,6 @@
 name: Docker
 
-# Builds the Stream Live images from this repository and publishes them to the GitHub Container Registry:
+# Builds the PROFESSIONAL PHOTOGRAPHERS images from this repository and publishes them to the GitHub Container Registry:
 #  * ghcr.io/<owner>/<repository>:latest            (application)
 #  * ghcr.io/<owner>/<repository>-webserver:latest  (nginx)
 # Building here avoids running the memory hungry client build on the production server

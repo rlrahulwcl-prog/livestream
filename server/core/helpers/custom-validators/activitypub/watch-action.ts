@@ -36,7 +36,7 @@ function isLocationValid (location: any) {
 }
 
 function areWatchSectionsValid (sections: WatchActionObject['watchSections']) {
-  // Each section is stored as a row, and Stream Live never sends more sections than its local viewers can have
+  // Each section is stored as a row, and PROFESSIONAL PHOTOGRAPHERS never sends more sections than its local viewers can have
   return Array.isArray(sections) &&
     sections.length <= MAX_LOCAL_VIEWER_WATCH_SECTIONS &&
     sections.every(s => {

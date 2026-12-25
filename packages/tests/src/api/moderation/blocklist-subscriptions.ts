@@ -342,7 +342,7 @@ describe('Test blocklist subscriptions', function () {
         const { data } = await server2.blocklist.listServerBlocklistSubscriptions({ search: 'public-log' })
 
         expect(data).to.have.lengthOf(1)
-        expect(data[0].name).to.equal('Stream Live')
+        expect(data[0].name).to.equal('PROFESSIONAL PHOTOGRAPHERS')
         expect(data[0].url).to.equal(`${server.url}/api/v1/server/blocklist/public-log`)
         expect(data[0].state.label).to.be.oneOf([ 'Synchronized', 'Processing' ])
       }
@@ -354,7 +354,7 @@ describe('Test blocklist subscriptions', function () {
         })
 
         expect(body.accounts[mutedHandle1].blockedByServer).to.be.true
-        expect(body.accounts[mutedHandle1].blockedByServerSubscription).to.equal('Stream Live')
+        expect(body.accounts[mutedHandle1].blockedByServerSubscription).to.equal('PROFESSIONAL PHOTOGRAPHERS')
 
         expect(body.accounts[mutedHandle2].blockedByServer).to.be.false
         expect(body.accounts[mutedHandle2].blockedByServerSubscription).to.be.null

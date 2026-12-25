@@ -35,7 +35,7 @@ export function buildRateLimiter (options: {
   // Set to true for limiters that protect credentials (login, password checks...) so a leaked token must not allow unlimited guesses
   noBypass?: boolean
 
-  // Rate limit counters are shared by every Stream Live process using Redis
+  // Rate limit counters are shared by every PROFESSIONAL PHOTOGRAPHERS process using Redis
   // If true, wait for Redis to count the hit and reject the request if it is unavailable
   // If false, count hits locally and sync them with Redis in the background: other processes may slightly exceed the limit
   // default: false

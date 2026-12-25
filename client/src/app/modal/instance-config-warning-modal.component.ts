@@ -69,7 +69,8 @@ export class InstanceConfigWarningModalComponent implements OnInit {
   }
 
   isDefaultShortDescription (description: string) {
-    return description === 'Stream Live, an ActivityPub-federated video streaming platform using P2P directly in your web browser.'
+    // eslint-disable-next-line max-len
+    return description === 'PROFESSIONAL PHOTOGRAPHERS, an ActivityPub-federated video streaming platform using P2P directly in your web browser.'
   }
 
   private hasMissingInformation (instance: CustomConfig['instance']) {

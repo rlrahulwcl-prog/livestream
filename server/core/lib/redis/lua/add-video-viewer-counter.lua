@@ -68,7 +68,7 @@ redis.call('sadd', videosKey, videoId)
 local total = redis.call('hget', viewersKey, 'TOTAL')
 
 -- Viewers written before the total was introduced
--- TODO: remove in v11 of Stream Live
+-- TODO: remove in v11 of PROFESSIONAL PHOTOGRAPHERS
 if not total then
   total = 0
 

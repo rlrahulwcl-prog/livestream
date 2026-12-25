@@ -75,7 +75,7 @@ function pong (req: express.Request, res: express.Response) {
 }
 
 function badRequest (req: express.Request, res: express.Response) {
-  logger.debug(`API express handler not found: bad Stream Live request for ${req.method} - ${req.originalUrl}`)
+  logger.debug(`API express handler not found: bad PROFESSIONAL PHOTOGRAPHERS request for ${req.method} - ${req.originalUrl}`)
 
   return res.type('json')
     .status(HttpStatusCode.BAD_REQUEST_400)

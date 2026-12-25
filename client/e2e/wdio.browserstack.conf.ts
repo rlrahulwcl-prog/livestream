@@ -9,7 +9,7 @@ if (!key) throw new Error('Miss browser stack key')
 
 function buildMainOptions (sessionName: string) {
   return {
-    projectName: 'Stream Live',
+    projectName: 'PROFESSIONAL PHOTOGRAPHERS',
     buildName: 'Main E2E - ' + new Date().toISOString(),
     sessionName,
     consoleLogs: 'info',

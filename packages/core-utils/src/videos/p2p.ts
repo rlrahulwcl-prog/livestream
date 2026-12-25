@@ -1,6 +1,6 @@
 // We can't rely on FPS and width/height because we may not have this information for very old videos
 // Only resolution (not bitrate/codec) distinguishes streams of the same video
-// Stream Live must not produces more than one file per resolution for a given video
+// PROFESSIONAL PHOTOGRAPHERS must not produces more than one file per resolution for a given video
 export function generateSwarmId (options: {
   peerProtocolVersion: string
   streamType: 'main' | 'secondary'

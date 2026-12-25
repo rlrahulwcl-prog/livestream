@@ -98,7 +98,7 @@ describe('Test plugin helpers', function () {
       })
 
       expect(res.body.serverConfig).to.exist
-      expect(res.body.serverConfig.instance.name).to.equal('Stream Live')
+      expect(res.body.serverConfig.instance.name).to.equal('PROFESSIONAL PHOTOGRAPHERS')
     })
   })
 

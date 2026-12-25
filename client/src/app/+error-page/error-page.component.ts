@@ -28,7 +28,7 @@ export class ErrorPageComponent implements OnInit {
   ngOnInit () {
     if (this.pathname.includes('teapot')) {
       this.status = HttpStatusCode.I_AM_A_TEAPOT_418
-      this.titleService.setTitle($localize`I'm a teapot` + ' - Stream Live')
+      this.titleService.setTitle($localize`I'm a teapot` + ' - PROFESSIONAL PHOTOGRAPHERS')
     }
   }
 

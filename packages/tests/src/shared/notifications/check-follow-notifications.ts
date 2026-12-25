@@ -75,7 +75,7 @@ export async function checkNewInstanceFollower (
   function emailNotificationFinder (email: object) {
     const text: string = email['text']
 
-    return text.includes('Stream Live has a new follower') && text.includes(followerHost)
+    return text.includes('PROFESSIONAL PHOTOGRAPHERS has a new follower') && text.includes(followerHost)
   }
 
   await checkNotification({ ...options, notificationChecker, emailNotificationFinder })

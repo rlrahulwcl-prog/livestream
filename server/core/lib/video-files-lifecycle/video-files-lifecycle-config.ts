@@ -20,7 +20,7 @@ export function checkVideoFilesLifecycleConfig () {
   }
 
   if (lifecycle.POLICIES.length === 0) {
-    logger.warn('Video files lifecycle is enabled but no policy is configured, so Stream Live has nothing to do.')
+    logger.warn('Video files lifecycle is enabled but no policy is configured, so PROFESSIONAL PHOTOGRAPHERS has nothing to do.')
     return
   }
 

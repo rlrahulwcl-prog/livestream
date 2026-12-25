@@ -2,7 +2,7 @@
 
 :warning: **Warning**: dependencies guide is maintained by the community. Some parts may be outdated! :warning:
 
-Main dependencies supported by Stream Live:
+Main dependencies supported by PROFESSIONAL PHOTOGRAPHERS:
 
  * `node` LTS (**>= 22.22 and <25**)
  * `pnpm` >= 12.x
@@ -61,7 +61,7 @@ installing, and if it is too old, install a supported release from the
     Debian 11 (bullseye) and Ubuntu 20.04 ship PostgreSQL 13 or older: on these releases install PostgreSQL from the
     [PostgreSQL APT repository](https://www.postgresql.org/download/linux/ubuntu/) instead.
 
-Now that dependencies are installed, before running Stream Live you should start PostgreSQL and Redis:
+Now that dependencies are installed, before running PROFESSIONAL PHOTOGRAPHERS you should start PostgreSQL and Redis:
 
 ```sh
 sudo systemctl start redis postgresql
@@ -75,7 +75,7 @@ Run:
 sudo pacman -S nodejs-lts-iron ffmpeg postgresql openssl redis git wget unzip python python-pip base-devel npm nginx pnpm
 ```
 
-Now that dependencies are installed, before running Stream Live you should start PostgreSQL and Redis:
+Now that dependencies are installed, before running PROFESSIONAL PHOTOGRAPHERS you should start PostgreSQL and Redis:
 
 ```sh
 sudo systemctl start redis postgresql
@@ -105,7 +105,7 @@ sudo systemctl start redis postgresql
     sudo yum install nginx postgresql postgresql-server postgresql-contrib openssl gcc-c++ make wget redis git devtoolset-7
     ```
 
-    :warning: The CentOS 7 base repository provides PostgreSQL 9.2, which is too old for Stream Live. Install PostgreSQL >= 14 from
+    :warning: The CentOS 7 base repository provides PostgreSQL 9.2, which is too old for PROFESSIONAL PHOTOGRAPHERS. Install PostgreSQL >= 14 from
     the [PostgreSQL Yum repository](https://www.postgresql.org/download/linux/redhat/) instead of the `postgresql*` packages above.
 
 1. You need to use a more up to date version of G++ in order to run the `npm run install-node-dependencies` command, hence the installation of devtoolset-7.
@@ -126,7 +126,7 @@ sudo systemctl start redis postgresql
     sudo PGSETUP_INITDB_OPTIONS='--auth-host=md5' postgresql-setup --initdb --unit postgresql
     ```
 
-Now that dependencies are installed, before running Stream Live you should enable and start PostgreSQL and Redis:
+Now that dependencies are installed, before running PROFESSIONAL PHOTOGRAPHERS you should enable and start PostgreSQL and Redis:
 
 ```sh
 sudo systemctl enable --now redis
@@ -158,7 +158,7 @@ sudo systemctl enable --now postgresql
     sudo dnf update
     sudo dnf install epel-release
     sudo dnf update
-    sudo dnf module enable postgresql:16 # Default stream is PostgreSQL 10, too old for Stream Live
+    sudo dnf module enable postgresql:16 # Default stream is PostgreSQL 10, too old for PROFESSIONAL PHOTOGRAPHERS
     sudo dnf install nginx postgresql postgresql-server postgresql-contrib openssl gcc-c++ make wget redis git unzip
     psql --version # Should be >= 14
     ```
@@ -177,7 +177,7 @@ sudo systemctl enable --now postgresql
     sudo PGSETUP_INITDB_OPTIONS='--auth-host=md5' postgresql-setup --initdb --unit postgresql
     ```
 
-Now that dependencies are installed, before running Stream Live you should enable and start PostgreSQL and Redis:
+Now that dependencies are installed, before running PROFESSIONAL PHOTOGRAPHERS you should enable and start PostgreSQL and Redis:
 
 ```sh
 sudo systemctl enable --now redis
@@ -212,7 +212,7 @@ sudo systemctl enable --now postgresql
 
 1. Install PostgreSQL and Python3 and other stuff:
     ```sh
-    sudo dnf module enable -y postgresql:16 # Default stream is PostgreSQL 10, too old for Stream Live
+    sudo dnf module enable -y postgresql:16 # Default stream is PostgreSQL 10, too old for PROFESSIONAL PHOTOGRAPHERS
     sudo dnf install -y nginx postgresql postgresql-server postgresql-contrib openssl gcc-c++ make wget redis git python3 python3-pip
     psql --version # Should be >= 14
     sudo ln -s /usr/bin/python3 /usr/bin/python
@@ -355,7 +355,7 @@ sudo systemctl enable --now postgresql
 1. Run:
 
     ```sh
-    sudo dnf module enable postgresql:16 # Default stream is PostgreSQL 10, too old for Stream Live
+    sudo dnf module enable postgresql:16 # Default stream is PostgreSQL 10, too old for PROFESSIONAL PHOTOGRAPHERS
     sudo dnf install nginx postgresql postgresql-server postgresql-contrib openssl gcc-c++ make wget redis git
     psql --version # Should be >= 14
     ```
@@ -372,7 +372,7 @@ sudo systemctl enable --now postgresql
     sudo PGSETUP_INITDB_OPTIONS='--auth-host=md5' postgresql-setup --initdb --unit postgresql
     ```
 
-    Now that dependencies are installed, before running Stream Live you should enable and start PostgreSQL and Redis:
+    Now that dependencies are installed, before running PROFESSIONAL PHOTOGRAPHERS you should enable and start PostgreSQL and Redis:
 
     ```sh
     sudo systemctl enable --now redis
@@ -515,7 +515,7 @@ On a fresh install of [FreeBSD](https://www.freebsd.org), new system or new jail
     ```sh
     mkdir -p /etc/portage/package.keywords
     cat << EOF >> /etc/portage/package.keywords/peertube
-    # required by pnpm (argument) for Stream Live
+    # required by pnpm (argument) for PROFESSIONAL PHOTOGRAPHERS
     sys-apps/pnpm ~amd64
     EOF
     ```

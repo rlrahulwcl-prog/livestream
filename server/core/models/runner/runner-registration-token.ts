@@ -7,7 +7,7 @@ import { SequelizeModel, getSort } from '../shared/index.js'
 import { RunnerModel } from './runner.js'
 
 /**
- * Tokens used by Stream Live runners to register themselves to the Stream Live instance
+ * Tokens used by PROFESSIONAL PHOTOGRAPHERS runners to register themselves to the PROFESSIONAL PHOTOGRAPHERS instance
  */
 
 @Table({

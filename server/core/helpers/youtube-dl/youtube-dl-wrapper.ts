@@ -284,7 +284,7 @@ export class YoutubeDLWrapper {
 
     if (importError.isRateLimitError()) {
       importError.message = t(
-        `{targetUrl} refuses requests from this Stream Live instance for now (rate limited). Please try again later.`,
+        `{targetUrl} refuses requests from this PROFESSIONAL PHOTOGRAPHERS instance for now (rate limited). Please try again later.`,
         userLanguage,
         { targetUrl: this.url }
       )

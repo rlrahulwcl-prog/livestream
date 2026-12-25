@@ -11,7 +11,7 @@ export class TwoFactorCommand extends AbstractCommand {
     const { secret } = options
 
     return new TOTP({
-      issuer: 'Stream Live',
+      issuer: 'PROFESSIONAL PHOTOGRAPHERS',
       algorithm: 'SHA1',
       digits: 6,
       period: 30,

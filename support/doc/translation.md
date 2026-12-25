@@ -4,10 +4,10 @@ We use [Weblate](https://weblate.org) as translation platform.
 Please do not edit translation files directly from Git, you have to use Weblate!
 
 If you don't see your locale in the platform you can add it directly in the Weblate interface.
-Then, if you think there are enough translated strings, please [create an issue](https://github.com/Chocobozzz/PeerTube/issues) so we add the new locale in Stream Live!
+Then, if you think there are enough translated strings, please [create an issue](https://github.com/Chocobozzz/PeerTube/issues) so we add the new locale in PROFESSIONAL PHOTOGRAPHERS!
 
-Translations are manually pulled and merged in Stream Live software and are publicly available in the next official release.
-You can get a chance to see translations before the official release by going to https://peertube2.cpy.re which is updated every night with the latest Stream Live changes.
+Translations are manually pulled and merged in PROFESSIONAL PHOTOGRAPHERS software and are publicly available in the next official release.
+You can get a chance to see translations before the official release by going to https://peertube2.cpy.re which is updated every night with the latest PROFESSIONAL PHOTOGRAPHERS changes.
 
 
 ## How to
@@ -15,8 +15,8 @@ You can get a chance to see translations before the official release by going to
  * Create an account: https://weblate.framasoft.org/accounts/register/
  * Validate your email and follow the link sent
  * Create your password (keep the `Current password` field empty) and set up your account
- * To translate the Stream Live web, visit the Stream Live project page: https://weblate.framasoft.org/projects/peertube/
- * To translate the Stream Live mobile application, visit the Stream Live App project page: https://weblate.framasoft.org/projects/peertube-app/
+ * To translate the PROFESSIONAL PHOTOGRAPHERS web, visit the PROFESSIONAL PHOTOGRAPHERS project page: https://weblate.framasoft.org/projects/peertube/
+ * To translate the PROFESSIONAL PHOTOGRAPHERS mobile application, visit the PROFESSIONAL PHOTOGRAPHERS App project page: https://weblate.framasoft.org/projects/peertube-app/
  * Choose the file and the locale you want to translate
 
 
@@ -26,7 +26,7 @@ There are 4 files:
  * **angular**: contains client strings
  * **player**: contains player strings.
  Most of the strings come from VideoJS, so you can help yourself by using [video.js JSON files](https://github.com/videojs/video.js/tree/master/lang)
- * **server**: contains server strings clients can fetch in JSON format so they don't have to translate common Stream Live strings themselves (iso639 languages, privacies, licences...)
+ * **server**: contains server strings clients can fetch in JSON format so they don't have to translate common PROFESSIONAL PHOTOGRAPHERS strings themselves (iso639 languages, privacies, licences...)
  * **server-internal**: contains internal server strings used in the REST API responses or emails
 
 

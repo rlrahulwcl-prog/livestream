@@ -9,15 +9,15 @@ export class RunnerObserversBuilder {
 
   buildObservers () {
     const runnerCount = this.meter.createObservableGauge('peertube_runner_count', {
-      description: 'Number of registered Stream Live runners'
+      description: 'Number of registered PROFESSIONAL PHOTOGRAPHERS runners'
     })
 
     const runnerInfo = this.meter.createObservableGauge('peertube_runner_info', {
-      description: 'Stream Live runner metadata'
+      description: 'PROFESSIONAL PHOTOGRAPHERS runner metadata'
     })
 
     const secondsSinceLastContact = this.meter.createObservableGauge('peertube_runner_seconds_since_last_contact', {
-      description: 'Seconds since the Stream Live runner last checked in',
+      description: 'Seconds since the PROFESSIONAL PHOTOGRAPHERS runner last checked in',
       unit: 's'
     })
 

@@ -9,7 +9,7 @@ export class WorkerThreadsObserversBuilder {
 
   buildObservers () {
     this.meter.createObservableGauge('peertube_worker_thread_queue_total', {
-      description: 'Total tasks waiting for a Stream Live worker thread'
+      description: 'Total tasks waiting for a PROFESSIONAL PHOTOGRAPHERS worker thread'
     }).addCallback(observableResult => {
       const stats = getWorkersStats()
 
@@ -19,7 +19,7 @@ export class WorkerThreadsObserversBuilder {
     })
 
     this.meter.createObservableGauge('peertube_worker_thread_completed_total', {
-      description: 'Total tasks completed in Stream Live worker threads'
+      description: 'Total tasks completed in PROFESSIONAL PHOTOGRAPHERS worker threads'
     }).addCallback(observableResult => {
       const stats = getWorkersStats()
 

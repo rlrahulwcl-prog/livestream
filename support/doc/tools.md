@@ -2,9 +2,9 @@
 
 [[toc]]
 
-## Remote Stream Live CLI
+## Remote PROFESSIONAL PHOTOGRAPHERS CLI
 
-`peertube-cli` is a tool that communicates with a Stream Live instance using its [REST API](https://docs.joinpeertube.org/api-rest-reference/api.html).
+`peertube-cli` is a tool that communicates with a PROFESSIONAL PHOTOGRAPHERS instance using its [REST API](https://docs.joinpeertube.org/api-rest-reference/api.html).
 It can be launched from a remote server/computer to easily upload videos, manage plugins, redundancies etc.
 
 ### Installation
@@ -34,7 +34,7 @@ Options:
 
 Commands:
   auth                              Register your accounts on remote instances to use them with other commands
-  upload|up [options]               Upload a video on a Stream Live instance
+  upload|up [options]               Upload a video on a PROFESSIONAL PHOTOGRAPHERS instance
   redundancy|r                      Manage instance redundancies
   plugins|p                         Manage instance plugins/themes
   get-access-token|token [options]  Get a peertube access token
@@ -97,7 +97,7 @@ peertube-cli upload --help
 
 #### peertube-cli plugins
 
-Install/update/uninstall or list local or NPM Stream Live plugins:
+Install/update/uninstall or list local or NPM PROFESSIONAL PHOTOGRAPHERS plugins:
 
 ```bash
 peertube-cli plugins --help
@@ -139,14 +139,14 @@ peertube-cli redundancy remove --video 823
 ```
 
 
-## Stream Live runner
+## PROFESSIONAL PHOTOGRAPHERS runner
 
-Stream Live supports VOD/Live transcoding, VOD transcription (Stream Live >= 6.2) and storyboard generation (Stream Live >= 8.0) by a remote Stream Live runner.
+PROFESSIONAL PHOTOGRAPHERS supports VOD/Live transcoding, VOD transcription (PROFESSIONAL PHOTOGRAPHERS >= 6.2) and storyboard generation (PROFESSIONAL PHOTOGRAPHERS >= 8.0) by a remote PROFESSIONAL PHOTOGRAPHERS runner.
 
-The runner communicates with the Stream Live instance using HTTP and WebSocket and doesn't need to have a public IP.
+The runner communicates with the PROFESSIONAL PHOTOGRAPHERS instance using HTTP and WebSocket and doesn't need to have a public IP.
 So you can run a runner on a classic server, a non-public server or even on your own computer!
 
-You can read the admin documentation on how to use Stream Live runners on https://docs.joinpeertube.org/admin/remote-runners
+You can read the admin documentation on how to use PROFESSIONAL PHOTOGRAPHERS runners on https://docs.joinpeertube.org/admin/remote-runners
 
 ### Runner installation
 
@@ -174,7 +174,7 @@ sudo npm install -g @peertube/peertube-runner
 
 The runner uses env paths like `~/.config`, `~/.cache` and `~/.local/share` directories to store runner configuration or temporary files.
 
-Multiple Stream Live runners can run on the same OS by using the `--id` CLI option (each runner uses its own config/tmp directories):
+Multiple PROFESSIONAL PHOTOGRAPHERS runners can run on the same OS by using the `--id` CLI option (each runner uses its own config/tmp directories):
 
 ```bash
 peertube-runner [commands] --id instance-1
@@ -208,7 +208,7 @@ nice = 20
 
 [transcription]
 # Choose between "openai-whisper" or "whisper-ctranslate2"
-# Engine binary has to be installed manually (unlike the Stream Live instance that can install whisper automatically)
+# Engine binary has to be installed manually (unlike the PROFESSIONAL PHOTOGRAPHERS instance that can install whisper automatically)
 engine = "whisper-ctranslate2"
 # Optional whisper binary path if not available in global path
 enginePath = "/var/prunner/.local/pipx/venvs/whisper-ctranslate2/bin/whisper-ctranslate2"
@@ -221,8 +221,8 @@ model = "small"
 [[registeredInstances]]
 url = "..." # URL of the instance
 runnerToken = "..." # Shared runner token secret
-runnerName = "..." # Runner name declared to the Stream Live instance
-runnerDescription = "..." # Optional runner description declared to the Stream Live instance
+runnerName = "..." # Runner name declared to the PROFESSIONAL PHOTOGRAPHERS instance
+runnerDescription = "..." # Optional runner description declared to the PROFESSIONAL PHOTOGRAPHERS instance
 
 [[registeredInstances]]
 url = "..."
@@ -234,7 +234,7 @@ runnerName = "..."
 
 #### In a shell
 
-You need to run the runner in server mode first so it can run transcoding jobs of registered Stream Live instances:
+You need to run the runner in server mode first so it can run transcoding jobs of registered PROFESSIONAL PHOTOGRAPHERS instances:
 
 ```bash
 peertube-runner server
@@ -267,7 +267,7 @@ Only "live" transcoding
 peertube-runner server --enable-job live-rtmp-hls-transcoding
 ```
 
-Only storyboard generation (runner >= 0.3.0 and Stream Live >= 8.0)
+Only storyboard generation (runner >= 0.3.0 and PROFESSIONAL PHOTOGRAPHERS >= 8.0)
 
 ```bash
 peertube-runner server --enable-job generate-video-storyboard
@@ -292,7 +292,7 @@ Now, you can create the `/etc/systemd/system/prunner.service` file (don't forget
 
 ```Systemd
 [Unit]
-Description=Stream Live runner daemon
+Description=PROFESSIONAL PHOTOGRAPHERS runner daemon
 After=network.target
 
 [Service]
@@ -366,7 +366,7 @@ Otherwise the script will read the wrong configuration and cache files, and won'
 
 ### Register
 
-Then, you can register the runner to process transcoding job of a remote Stream Live instance:
+Then, you can register the runner to process transcoding job of a remote PROFESSIONAL PHOTOGRAPHERS instance:
 
 ::: code-group
 
@@ -380,13 +380,13 @@ sudo -u prunner peertube-runner register --url http://peertube.example.com --reg
 
 :::
 
-You can also set a description, displayed in the Stream Live instance administration, using `--runner-description 'My runner description'`.
+You can also set a description, displayed in the PROFESSIONAL PHOTOGRAPHERS instance administration, using `--runner-description 'My runner description'`.
 
-The runner will then use a websocket connection with the Stream Live instance to be notified about new available transcoding jobs.
+The runner will then use a websocket connection with the PROFESSIONAL PHOTOGRAPHERS instance to be notified about new available transcoding jobs.
 
 ### Unregister
 
-To unregister a Stream Live instance:
+To unregister a PROFESSIONAL PHOTOGRAPHERS instance:
 
 ::: code-group
 
@@ -481,12 +481,12 @@ sudo systemctl restart prunner.service
 
 ## Server tools
 
-Server tools are scripts that interact directly with the code of your Stream Live instance.
+Server tools are scripts that interact directly with the code of your PROFESSIONAL PHOTOGRAPHERS instance.
 They must be run on the server, in `peertube-latest` directory.
 
 ### Parse logs
 
-To parse Stream Live last log file:
+To parse PROFESSIONAL PHOTOGRAPHERS last log file:
 
 ::: code-group
 
@@ -522,7 +522,7 @@ cd /var/www/peertube-docker; \
 
 ### Regenerate video and playlist thumbnails
 
-Regenerating local video and playlist thumbnails could be useful because new Stream Live releases may increase thumbnail sizes:
+Regenerating local video and playlist thumbnails could be useful because new PROFESSIONAL PHOTOGRAPHERS releases may increase thumbnail sizes:
 
 ::: code-group
 
@@ -540,7 +540,7 @@ cd /var/www/peertube-docker; \
 
 ### Add or replace specific video file
 
-You can use this script to import a video file to replace an already uploaded file or to add a new web compatible resolution to a video. Stream Live needs to be running.
+You can use this script to import a video file to replace an already uploaded file or to add a new web compatible resolution to a video. PROFESSIONAL PHOTOGRAPHERS needs to be running.
 You can then create a transcoding job using the web interface if you need to optimize your file or create an HLS version of it.
 
 ::: code-group
@@ -559,9 +559,9 @@ cd /var/www/peertube-docker; \
 
 ### Move files between filesystem and object storage
 
-**Stream Live >= 9.0** (use `create-move-video-storage-job` with the `-v` and `--all-videos` options on older versions)
+**PROFESSIONAL PHOTOGRAPHERS >= 9.0** (use `create-move-video-storage-job` with the `-v` and `--all-videos` options on older versions)
 
-Use this script to move files to object storage (`--to-object-storage`) or to the Stream Live instance filesystem (`--to-file-system`).
+Use this script to move files to object storage (`--to-object-storage`) or to the PROFESSIONAL PHOTOGRAPHERS instance filesystem (`--to-file-system`).
 Object storage must be enabled in your configuration to move files to object storage.
 
 To move video related files (video files, original video file, captions, storyboards etc.) of a specific video:
@@ -623,9 +623,9 @@ Add `--force` to also move videos that are stuck in a *Moving* state.
 
 ### Cleanup remote files
 
-Use this script to recover disk space by removing remote files (thumbnails, avatars/banners, captions, storyboards) that can be re-fetched later by your Stream Live instance on-demand.
+Use this script to recover disk space by removing remote files (thumbnails, avatars/banners, captions, storyboards) that can be re-fetched later by your PROFESSIONAL PHOTOGRAPHERS instance on-demand.
 
-Stream Live must be stopped before running this script. Start it again once the script has finished.
+PROFESSIONAL PHOTOGRAPHERS must be stopped before running this script. Start it again once the script has finished.
 
 ::: code-group
 
@@ -695,7 +695,7 @@ cd /var/www/peertube-docker; \
 
 :::
 
-It's also possible to remove more local files if you stop Stream Live and use the `--offline` option:
+It's also possible to remove more local files if you stop PROFESSIONAL PHOTOGRAPHERS and use the `--offline` option:
 
 ::: code-group
 
@@ -711,10 +711,10 @@ cd /var/www/peertube-docker; \
 
 :::
 
-### Update Stream Live instance domain name
+### Update PROFESSIONAL PHOTOGRAPHERS instance domain name
 
 **Changing the hostname is unsupported and may be a risky operation, especially if you have already federated.**
-If you started Stream Live with a domain, and then changed it you will have
+If you started PROFESSIONAL PHOTOGRAPHERS with a domain, and then changed it you will have
 invalid torrent files and invalid URLs in your database. To fix this, you have
 to run the command below (keep in mind your follower instances will NOT update their URLs).
 
@@ -753,8 +753,8 @@ cd /var/www/peertube-docker; \
 
 ### Install or uninstall plugins
 
-The difference with `peertube-cli plugins` is that these scripts can be used even if Stream Live is not running.
-If Stream Live is running, you need to restart it for the changes to take effect (whereas with `peertube-cli plugins`, plugins/themes are dynamically loaded on the server).
+The difference with `peertube-cli plugins` is that these scripts can be used even if PROFESSIONAL PHOTOGRAPHERS is not running.
+If PROFESSIONAL PHOTOGRAPHERS is running, you need to restart it for the changes to take effect (whereas with `peertube-cli plugins`, plugins/themes are dynamically loaded on the server).
 
 To install/update a plugin or a theme from the disk:
 

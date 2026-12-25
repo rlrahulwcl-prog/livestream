@@ -153,7 +153,7 @@ export class ThumbnailManagerComponent implements OnInit, ControlValueAccessor {
         try {
           this.player = new PeerTubePlayer(this.embed().getIframe())
         } catch (err: unknown) {
-          this.notifier.error('Error creating Stream Live embed: ' + (err as Error).message)
+          this.notifier.error('Error creating PROFESSIONAL PHOTOGRAPHERS embed: ' + (err as Error).message)
           this.selectingFromVideo = false
           return
         }

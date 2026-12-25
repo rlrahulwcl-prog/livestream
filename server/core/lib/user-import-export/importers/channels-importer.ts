@@ -53,10 +53,10 @@ export class ChannelsImporter extends AbstractUserImporter<ChannelExportJSON, Ch
     const existingChannel = await VideoChannelModel.loadLocalByNameAndPopulateAccount(channelImportData.name)
 
     if (existingChannel) {
-      logger.info(`Do not import channel ${existingChannel.name} that already exists on this Stream Live instance`)
+      logger.info(`Do not import channel ${existingChannel.name} that already exists on this PROFESSIONAL PHOTOGRAPHERS instance`)
     } else {
       if (await loadReservedActorName(channelImportData.name)) {
-        throw new Error(`Cannot import channel ${channelImportData.name}: this name is reserved on this Stream Live instance`)
+        throw new Error(`Cannot import channel ${channelImportData.name}: this name is reserved on this PROFESSIONAL PHOTOGRAPHERS instance`)
       }
 
       const count = await VideoChannelModel.countByAccount(account.id)

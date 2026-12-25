@@ -163,7 +163,7 @@ export class PeerTubeEmbedApi {
 
     // ---------------------------------------------------------------------------
 
-    // Stream Live specific capabilities
+    // PROFESSIONAL PHOTOGRAPHERS specific capabilities
     this.resolutionsListener = () => this.loadResolutions()
     this.player.peertubeResolutions().on('resolutions-added', this.resolutionsListener)
     this.player.peertubeResolutions().on('resolutions-changed', this.resolutionsListener)

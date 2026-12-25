@@ -1,17 +1,17 @@
-# Stream Live Embed API
+# PROFESSIONAL PHOTOGRAPHERS Embed API
 
-Stream Live lets you embed videos and programmatically control their playback. This documentation covers how to interact with the Stream Live Embed API.
+PROFESSIONAL PHOTOGRAPHERS lets you embed videos and programmatically control their playback. This documentation covers how to interact with the PROFESSIONAL PHOTOGRAPHERS Embed API.
 
 ## Playground
 
-Any Stream Live embed URL (ie `https://my-instance.example.com/videos/embed/52a10666-3a18-4e73-93da-e8d3c12c305a`) can be viewed as an embedding playground which
-allows you to test various aspects of Stream Live embeds. Simply replace `/embed` with `/test-embed` and visit the URL in a browser.
+Any PROFESSIONAL PHOTOGRAPHERS embed URL (ie `https://my-instance.example.com/videos/embed/52a10666-3a18-4e73-93da-e8d3c12c305a`) can be viewed as an embedding playground which
+allows you to test various aspects of PROFESSIONAL PHOTOGRAPHERS embeds. Simply replace `/embed` with `/test-embed` and visit the URL in a browser.
 For instance, the playground URL for the above embed URL is `https://my-instance.example.com/videos/test-embed/52a10666-3a18-4e73-93da-e8d3c12c305a`.
 
 ## Quick Start
 
-Given an existing Stream Live embed `<iframe>` **with API enabled** (`https://my-instance.example.com/videos/embed/52a10666-3a18-4e73-93da-e8d3c12c305a?api=1`),
-one can use the Stream Live Embed API to control it by first including the library. You can include it via NPM with:
+Given an existing PROFESSIONAL PHOTOGRAPHERS embed `<iframe>` **with API enabled** (`https://my-instance.example.com/videos/embed/52a10666-3a18-4e73-93da-e8d3c12c305a?api=1`),
+one can use the PROFESSIONAL PHOTOGRAPHERS Embed API to control it by first including the library. You can include it via NPM with:
 
 ```
 npm install @peertube/embed-api
@@ -51,7 +51,7 @@ player.pause()
 
 ## Embed URL parameters
 
-You can customize Stream Live player by specifying URL query parameters.
+You can customize PROFESSIONAL PHOTOGRAPHERS player by specifying URL query parameters.
 For example `https://my-instance.example.com/videos/embed/52a10666-3a18-4e73-93da-e8d3c12c305a?start=1s&stop=18s&loop=1&autoplay=1&muted=1&warningTitle=0&controlBar=0&peertubeLink=0&p2p=0`
 
 ### start
@@ -69,7 +69,7 @@ Default: ends at content end
 ### controls
 
 Mimics video HTML element `controls` attribute, meaning that all controls (including big play button, control bar, etc.) will be removed.
-It can be useful if you want to have a full control of the Stream Live player.
+It can be useful if you want to have a full control of the PROFESSIONAL PHOTOGRAPHERS player.
 
 Value must be `0` or `1`.
 Default: `1`
@@ -83,7 +83,7 @@ Default: `1`
 
 ### peertubeLink
 
-Hide Stream Live instance link in control bar.
+Hide PROFESSIONAL PHOTOGRAPHERS instance link in control bar.
 
 Value must be `0` or `1`.
 Default: `1`
@@ -187,9 +187,9 @@ Default: `0`
 
 ### waitPasswordFromEmbedAPI
 
-**Stream Live >= 6.0**
+**PROFESSIONAL PHOTOGRAPHERS >= 6.0**
 
-If the video requires a password, Stream Live will wait a password provided by `setVideoPassword` method before loading the video.
+If the video requires a password, PROFESSIONAL PHOTOGRAPHERS will wait a password provided by `setVideoPassword` method before loading the video.
 
 Until you provide a password, `player.ready` is not resolved.
 
@@ -209,7 +209,7 @@ This promise is resolved when the video is loaded and the player is ready.
 
 ### `isPlaying(): Promise<boolean>`
 
-**Stream Live >= 7.0**
+**PROFESSIONAL PHOTOGRAPHERS >= 7.0**
 
 Check if the player is playing the media.
 
@@ -223,7 +223,7 @@ Pauses playback.
 
 ### `getCurrentTime(): Promise<number>`
 
-**Stream Live >= 7.0**
+**PROFESSIONAL PHOTOGRAPHERS >= 7.0**
 
 Get player current time in seconds.
 
@@ -302,7 +302,7 @@ Get current position in playlist (starts from 1).
 
 ### `setVideoPassword(): Promise<void>`
 
-**Stream Live >= 6.0**
+**PROFESSIONAL PHOTOGRAPHERS >= 6.0**
 
 Set the video password so the user doesn't have to manually fill it.
 `waitPasswordFromEmbedAPI=1` is required in embed URL.
@@ -310,7 +310,7 @@ Set the video password so the user doesn't have to manually fill it.
 
 ### `getImageDataUrl(): Promise<string>`
 
-**Stream Live >= 6.2**
+**PROFESSIONAL PHOTOGRAPHERS >= 6.2**
 
 Get the current frame as JPEG image data URL.
 
@@ -333,7 +333,7 @@ The parameter of the callback will resemble:
 }
 ```
 
-`duration` field and `ended` `playbackState` are available in Stream Live >= 2.2.
+`duration` field and `ended` `playbackState` are available in PROFESSIONAL PHOTOGRAPHERS >= 2.2.
 
 The `volume` field contains the volume from `0` (silent) to `1` (full volume).
 The `playbackState` can be `unstarted`, `playing`, `paused` or `ended`. More states may be added later.

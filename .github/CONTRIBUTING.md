@@ -1,11 +1,11 @@
-# Stream Live Contributing Guide
+# PROFESSIONAL PHOTOGRAPHERS Contributing Guide
 
-Welcome to the contributing guide for Stream Live! Interested in contributing? Awesome!
+Welcome to the contributing guide for PROFESSIONAL PHOTOGRAPHERS! Interested in contributing? Awesome!
 
-> Stream Live is a modified version of [PeerTube](https://github.com/Chocobozzz/PeerTube), maintained by Scellent Team.
-> Report Stream Live bugs and send pull requests to [this repository](https://github.com/rlrahulwcl-prog/livestream).
+> PROFESSIONAL PHOTOGRAPHERS is a modified version of [PeerTube](https://github.com/Chocobozzz/PeerTube), maintained by Scellent Team.
+> Report PROFESSIONAL PHOTOGRAPHERS bugs and send pull requests to [this repository](https://github.com/rlrahulwcl-prog/livestream).
 > Some sections below (translations on Weblate, the documentation and joinpeertube.org websites) describe the PeerTube
-> project's infrastructure: contributions there go to PeerTube, not to Stream Live.
+> project's infrastructure: contributions there go to PeerTube, not to PROFESSIONAL PHOTOGRAPHERS.
 
 **This guide will present you the following contribution topics:**
 
@@ -13,12 +13,12 @@ Welcome to the contributing guide for Stream Live! Interested in contributing? A
 
 ## Translate
 
-You can help us to translate the Stream Live interface to many languages! See [the documentation](/support/doc/translation.md) to know how.
+You can help us to translate the PROFESSIONAL PHOTOGRAPHERS interface to many languages! See [the documentation](/support/doc/translation.md) to know how.
 
 
 ## Give your feedback
 
-You don't need to know how to code to start contributing to Stream Live! Other
+You don't need to know how to code to start contributing to PROFESSIONAL PHOTOGRAPHERS! Other
 contributions are very valuable too, among which: you can test the software and
 report bugs, you can give feedback on potential bugs, features that you are
 interested in, user interface, design, decentralized architecture...
@@ -53,7 +53,7 @@ Some hints:
 
 ## Improve the website
 
-Stream Live's website is [joinpeertube.org](https://joinpeertube.org), where people can learn about the project and how it works – note that it is not a Stream Live instance, but rather the project's homepage.
+PROFESSIONAL PHOTOGRAPHERS's website is [joinpeertube.org](https://joinpeertube.org), where people can learn about the project and how it works – note that it is not a PROFESSIONAL PHOTOGRAPHERS instance, but rather the project's homepage.
 
 You can help us improve it too!
 
@@ -83,13 +83,13 @@ First, you should use a server or PC with at least 4GB of RAM. Less RAM may lead
 
 ```sh
 git clone https://github.com/Chocobozzz/PeerTube
-cd Stream Live
-git remote add me git@github.com:YOUR_GITHUB_USERNAME/Stream Live.git
+cd PeerTube
+git remote add me git@github.com:YOUR_GITHUB_USERNAME/PeerTube.git
 npm run install-node-dependencies
 ```
 
 Note that development is done on the `develop` branch. If you want to hack on
-Stream Live, you should switch to that branch. Also note that you have to repeat
+PROFESSIONAL PHOTOGRAPHERS, you should switch to that branch. Also note that you have to repeat
 the `npm run install-node-dependencies` command.
 
 When you create a new branch you should also tell to use your repo for upload
@@ -110,19 +110,19 @@ Enter password for new role: peertube
 # sudo -u postgres createdb -O peertube peertube_dev
 ```
 
-Then enable extensions Stream Live needs:
+Then enable extensions PROFESSIONAL PHOTOGRAPHERS needs:
 
 ```sh
 sudo -u postgres psql -c "CREATE EXTENSION pg_trgm;" peertube_dev
 sudo -u postgres psql -c "CREATE EXTENSION unaccent;" peertube_dev
 ```
 
-Stream Live also requires a running redis server, no special setup is needed for
+PROFESSIONAL PHOTOGRAPHERS also requires a running redis server, no special setup is needed for
 this.
 
 ### Online development
 
-You can get a complete Stream Live development setup with Gitpod, a free one-click online IDE for GitHub:
+You can get a complete PROFESSIONAL PHOTOGRAPHERS development setup with Gitpod, a free one-click online IDE for GitHub:
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/Chocobozzz/PeerTube)
 
@@ -147,7 +147,7 @@ More detailed documentation is available:
 
 The embed is a standalone application built using Vite.
 The generated files (HTML entrypoint and multiple JS and CSS files) are served by the Vite server (behind `localhost:5173/videos/embed/:videoUUID` or `localhost:5173/video-playlists/embed/:playlistUUID`).
-The following command will compile embed files and run the Stream Live server:
+The following command will compile embed files and run the PROFESSIONAL PHOTOGRAPHERS server:
 
 ```sh
 npm run dev:embed
@@ -197,7 +197,7 @@ as expected and respect the syntax conventions. They will run upon PR submission
 
 See the [dedicated documentation](/support/doc/development/tests.md) to run tests locally.
 
-#### Play with a federation of Stream Live servers
+#### Play with a federation of PROFESSIONAL PHOTOGRAPHERS servers
 
 Create a PostgreSQL user **with the same name as your username** in order to avoid using the *postgres* user.
 Then, we can create the databases (if they don't already exist):
@@ -229,10 +229,10 @@ Instance configurations are in `config/test-{1,2,3}.yaml`.
 
 ### Emails
 
-To test emails with Stream Live:
+To test emails with PROFESSIONAL PHOTOGRAPHERS:
 
  * Run [MailDev](https://github.com/maildev/maildev) using Docker
- * Run Stream Live using MailDev SMTP port: `NODE_CONFIG='{ "smtp": { "hostname": "localhost", "port": 2500, "tls": false } }' NODE_ENV=dev node dist/server`
+ * Run PROFESSIONAL PHOTOGRAPHERS using MailDev SMTP port: `NODE_CONFIG='{ "smtp": { "hostname": "localhost", "port": 2500, "tls": false } }' NODE_ENV=dev node dist/server`
 
 To test all emails without having to run actions manually on the web interface, you can run notification unit tests with environment variables to relay emails to your MailDev instance. For example:
 
@@ -247,32 +247,32 @@ The admin web interface also have a button to send some email templates to a spe
 
 ### Environment variables
 
-Stream Live can be configured using environment variables.
+PROFESSIONAL PHOTOGRAPHERS can be configured using environment variables.
 See the list on https://docs.joinpeertube.org/maintain/configuration#environment-variables
 
 Additionally to these ones, we provide some environment for dev/test purpose:
 
- * `PRODUCTION_CONSTANTS=true`: in `NODE_ENV=dev` or `NODE_ENV=test` Stream Live customizes some constants. To prevent this behaviour, you can set `PRODUCTION_CONSTANTS` env to
+ * `PRODUCTION_CONSTANTS=true`: in `NODE_ENV=dev` or `NODE_ENV=test` PROFESSIONAL PHOTOGRAPHERS customizes some constants. To prevent this behaviour, you can set `PRODUCTION_CONSTANTS` env to
  `true`
  * `PEERTUBE_LOCAL_CONFIG`: directory to find the local configuration file (used by web admin)
  * `NODE_DB_LOG=false`: disable SQL request logging
 
 ### Generate/pull translations
 
-See the [dedicated documentation](/support/doc/development/localization.md) to update Stream Live translations from Weblate or to support a new locale.
+See the [dedicated documentation](/support/doc/development/localization.md) to update PROFESSIONAL PHOTOGRAPHERS translations from Weblate or to support a new locale.
 
-### Release Stream Live
+### Release PROFESSIONAL PHOTOGRAPHERS
 
-See the [dedicated documentation](/support/doc/development/release.md) to release a new version of Stream Live.
+See the [dedicated documentation](/support/doc/development/release.md) to release a new version of PROFESSIONAL PHOTOGRAPHERS.
 
-### Stream Live packages
+### PROFESSIONAL PHOTOGRAPHERS packages
 
-This repository also contains other packages/libraries than Stream Live (embed API, Stream Live types...).
+This repository also contains other packages/libraries than PROFESSIONAL PHOTOGRAPHERS (embed API, PROFESSIONAL PHOTOGRAPHERS types...).
 You can see the list on the [dedicated documentation](/support/doc/development/lib.md).
 
 ### CI
 
-Stream Live uses GitHub actions to run tests every time a commit is pushed or a PR is opened.
+PROFESSIONAL PHOTOGRAPHERS uses GitHub actions to run tests every time a commit is pushed or a PR is opened.
 You can find more information about these tasks on the [dedicated documentation](/support/doc/development/ci.md).
 
 ### Monitoring
@@ -282,11 +282,11 @@ To do so, see the [dedicated documentation](/support/doc/development/monitoring.
 
 ### Test live stream
 
-To easily test a live stream on Stream Live:
+To easily test a live stream on PROFESSIONAL PHOTOGRAPHERS:
  * Enable live support in web admin configuration
- * Create a permanent live on the Stream Live instance
+ * Create a permanent live on the PROFESSIONAL PHOTOGRAPHERS instance
  * Get the **RTMP URL** and the **Live stream key**
- * Send the live stream to Stream Live using `ffmpeg` using a local video:
+ * Send the live stream to PROFESSIONAL PHOTOGRAPHERS using `ffmpeg` using a local video:
 
 ```
 ffmpeg -stream_loop -1 -re -i any-video.mp4 -c copy -f flv rtmp://{RTMP URL}/live/{STREAM KEY}

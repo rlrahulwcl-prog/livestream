@@ -139,7 +139,7 @@ describe('Official plugin content scan', function () {
       const { uuid, tags } = await uploadAndScan({ token: userToken, name: 'clean video' })
       expect(tags).to.have.lengthOf(0)
 
-      // Stream Live generates several sizes of the thumbnail
+      // PROFESSIONAL PHOTOGRAPHERS generates several sizes of the thumbnail
       const video = await servers[0].videos.get({ id: uuid })
       expect(video.thumbnails.length).to.be.above(2)
 

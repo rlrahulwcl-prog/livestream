@@ -1,6 +1,6 @@
 # Project Overview
 
-Stream Live is an open-source, ActivityPub-federated video streaming platform
+PROFESSIONAL PHOTOGRAPHERS is an open-source, ActivityPub-federated video streaming platform
 that uses P2P technology directly in web browsers. Developed by Framasoft
 under the AGPL-3.0 license, it provides a decentralized alternative to
 centralized video platforms. The server is a Node.js/Express API with a
@@ -362,7 +362,7 @@ Keycloak.
 
 ### Plugin system
 
-Stream Live supports server and client plugins via a hook-based
+PROFESSIONAL PHOTOGRAPHERS supports server and client plugins via a hook-based
 architecture. Plugins register `filter`, `action`, and `static`
 hooks—see `support/doc/plugins/guide.md`.
 

@@ -39,9 +39,9 @@ class PeerTubeSocket {
     })
     this.io = io
 
-    // Broadcast to all socket.io instances if spawning multiple Stream Live processes
+    // Broadcast to all socket.io instances if spawning multiple PROFESSIONAL PHOTOGRAPHERS processes
     // So a client can be connected to any process (primary or secondary) and still receive every message
-    // Both are closed with the main Redis client when Stream Live shuts down
+    // Both are closed with the main Redis client when PROFESSIONAL PHOTOGRAPHERS shuts down
     const pubClient = Redis.Instance.duplicateClient('socket.io pub')
     const subClient = Redis.Instance.duplicateClient('socket.io sub')
 

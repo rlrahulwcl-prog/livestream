@@ -55,7 +55,7 @@ async function deleteRemoteFiles () {
       `${captions.length.toLocaleString()} captions and ` +
       `${storyboards.length.toLocaleString()} storyboards ` +
       `can be locally deleted. ` +
-      `Stream Live will download them again on-demand. ` +
+      `PROFESSIONAL PHOTOGRAPHERS will download them again on-demand. ` +
       `Do you want to delete these remote files?`
   )
 
@@ -114,5 +114,5 @@ async function deleteRemoteFiles () {
 
   console.log('Remote storyboard files deleted!')
 
-  console.log('All remote files deleted! Please restart Stream Live.')
+  console.log('All remote files deleted! Please restart PROFESSIONAL PHOTOGRAPHERS.')
 }

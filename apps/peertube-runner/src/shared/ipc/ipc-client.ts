@@ -42,8 +42,8 @@ export class IPCClient {
 
     const { success, error } = await this.netIPC.request(req) as IPCResponse
 
-    if (success) console.log('Stream Live instance registered')
-    else console.error('Could not register Stream Live instance on runner server side', error)
+    if (success) console.log('PROFESSIONAL PHOTOGRAPHERS instance registered')
+    else console.error('Could not register PROFESSIONAL PHOTOGRAPHERS instance on runner server side', error)
   }
 
   async askUnregister (options: {
@@ -57,8 +57,8 @@ export class IPCClient {
 
     const { success, error } = await this.netIPC.request(req) as IPCResponse
 
-    if (success) console.log('Stream Live instance unregistered')
-    else console.error('Could not unregister Stream Live instance on runner server side', error)
+    if (success) console.log('PROFESSIONAL PHOTOGRAPHERS instance unregistered')
+    else console.error('Could not unregister PROFESSIONAL PHOTOGRAPHERS instance on runner server side', error)
   }
 
   async askListRegistered () {
@@ -68,7 +68,7 @@ export class IPCClient {
 
     const { success, error, data } = await this.netIPC.request(req) as IPCResponse<IPCResponseListRegistered>
     if (!success) {
-      console.error('Could not list registered Stream Live instances', error)
+      console.error('Could not list registered PROFESSIONAL PHOTOGRAPHERS instances', error)
       return
     }
 

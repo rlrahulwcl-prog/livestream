@@ -14,7 +14,7 @@ import {
 import { getClient } from './shared/client.js'
 import { objectStorageLogger as logger } from './shared/logger.js'
 
-// Staging files are temporary: Stream Live stores the big files it receives there, and removes them once processed
+// Staging files are temporary: PROFESSIONAL PHOTOGRAPHERS stores the big files it receives there, and removes them once processed
 // Keys are relative to the staging prefix, and always start with one of the OBJECT_STORAGE_STAGING.SUB_PREFIXES
 
 export type StagingSubPrefix = keyof typeof OBJECT_STORAGE_STAGING.SUB_PREFIXES

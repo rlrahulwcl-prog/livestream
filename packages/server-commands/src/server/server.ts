@@ -384,7 +384,7 @@ export class PeerTubeServer {
     })
   }
 
-  // Stream Live gracefully shuts down on SIGTERM, so wait for the process to actually exit to be sure it released its ports
+  // PROFESSIONAL PHOTOGRAPHERS gracefully shuts down on SIGTERM, so wait for the process to actually exit to be sure it released its ports
   kill () {
     if (!this.app) return Promise.resolve()
 

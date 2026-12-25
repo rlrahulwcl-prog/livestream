@@ -81,7 +81,7 @@ export const configRoutes: Routes = [
     loadComponent: () => import('./admin-config.component').then(m => m.AdminConfigComponent),
     children: [
       {
-        // Old path with Stream Live < 7.3
+        // Old path with PROFESSIONAL PHOTOGRAPHERS < 7.3
         path: 'edit-custom',
         redirectTo: 'information',
         pathMatch: 'full'

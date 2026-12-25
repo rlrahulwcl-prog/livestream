@@ -56,7 +56,7 @@ export async function runAutomaticMigrationScript (
     if (!locked) {
       if (options.waitForLock !== true) return 'locked'
 
-      logger.info(`Migration scripts are being run by another process (Stream Live?), waiting for it to finish...`)
+      logger.info(`Migration scripts are being run by another process (PROFESSIONAL PHOTOGRAPHERS?), waiting for it to finish...`)
 
       await connection.query(`SELECT pg_advisory_lock(${MIGRATION_SCRIPTS_LOCK_KEY})`)
       locked = true

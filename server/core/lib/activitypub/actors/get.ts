@@ -131,7 +131,7 @@ async function getOrCreateAPActorInternal (options: {
         if (actor) return
 
         // Create the attributed to actor
-        // In Stream Live a video channel is owned by an account
+        // In PROFESSIONAL PHOTOGRAPHERS a video channel is owned by an account
         let ownerActor: MActorFullActor
         if (recurseIfNeeded === true && actorObject.type === 'Group') {
           ownerActor = await getOrCreateAPOwner(actorObject, actorUrl)

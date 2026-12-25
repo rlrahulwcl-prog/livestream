@@ -100,7 +100,7 @@ export class ActorFollowModel extends SequelizeModel<ActorFollowModel> {
   @Column
   declare score: number
 
-  // Allow null because we added this column in Stream Live v3, and don't want to generate fake URLs of remote follows
+  // Allow null because we added this column in PROFESSIONAL PHOTOGRAPHERS v3, and don't want to generate fake URLs of remote follows
   @AllowNull(true)
   @Is('ActorFollowUrl', value => throwIfNotValid(value, isActivityPubUrlValid, 'url'))
   @Column(DataType.STRING(CONSTRAINTS_FIELDS.COMMONS.URL.max))

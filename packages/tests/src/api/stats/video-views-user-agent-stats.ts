@@ -80,7 +80,7 @@ describe('Test views user agent stats', function () {
     }
   })
 
-  it('Should use a null value if device is not known by Stream Live', async function () {
+  it('Should use a null value if device is not known by PROFESSIONAL PHOTOGRAPHERS', async function () {
     await server.views.simulateView({
       id: videoUUID,
       sessionId: buildUUID(),

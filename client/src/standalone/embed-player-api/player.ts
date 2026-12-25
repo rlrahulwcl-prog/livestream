@@ -12,7 +12,7 @@ const PASSTHROUGH_EVENTS = [
 ]
 
 /**
- * Allows for programmatic control of a Stream Live embed running in an <iframe>
+ * Allows for programmatic control of a PROFESSIONAL PHOTOGRAPHERS embed running in an <iframe>
  * within a web page.
  */
 export class PeerTubePlayer {
@@ -22,9 +22,9 @@ export class PeerTubePlayer {
   private readyPromise: Promise<void>
 
   /**
-   * Construct a new PeerTubePlayer for the given Stream Live embed iframe.
+   * Construct a new PeerTubePlayer for the given PROFESSIONAL PHOTOGRAPHERS embed iframe.
    * Optionally provide a `scope` to ensure that messages are not crossed
-   * between multiple Stream Live embeds. The string passed here must match the
+   * between multiple PROFESSIONAL PHOTOGRAPHERS embeds. The string passed here must match the
    * `scope=` query parameter on the embed URL.
    *
    * @param embedElement

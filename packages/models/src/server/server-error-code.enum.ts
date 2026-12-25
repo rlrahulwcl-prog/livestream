@@ -66,7 +66,7 @@ export const ServerErrorCode = {
 
   CURRENT_PASSWORD_IS_INVALID: 'current_password_is_invalid',
   CURRENT_PASSWORD_IS_MISSING: 'current_password_is_missing',
-  // The user authenticates with an external auth plugin (OpenID, SAML...) so Stream Live cannot check their password
+  // The user authenticates with an external auth plugin (OpenID, SAML...) so PROFESSIONAL PHOTOGRAPHERS cannot check their password
   PASSWORD_CONFIRMATION_UNAVAILABLE: 'password_confirmation_unavailable'
 } as const
 

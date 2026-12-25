@@ -28,7 +28,7 @@ local maxWatchSections = tonumber(ARGV[5])
 local current = redis.pcall('hmget', viewerKey, 'sectionStart', 'sectionEnd', 'watchTime', 'closedSections')
 
 -- A key left by a version that stored the viewer as JSON: drop it rather than fail on its type
--- TODO: remove in v11 of Stream Live
+-- TODO: remove in v11 of PROFESSIONAL PHOTOGRAPHERS
 if current.err then
   redis.call('del', viewerKey)
   current = {}

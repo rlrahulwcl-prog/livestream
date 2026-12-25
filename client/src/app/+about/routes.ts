@@ -30,7 +30,7 @@ export default [
         component: AboutPeertubeComponent,
         data: {
           meta: {
-            title: $localize`About Stream Live`
+            title: $localize`About PROFESSIONAL PHOTOGRAPHERS`
           }
         }
       },

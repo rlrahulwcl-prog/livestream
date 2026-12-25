@@ -654,7 +654,7 @@ export const commonVideosFiltersValidatorFactory = (options: {
       if (req.query.filter) {
         res.fail({
           status: HttpStatusCode.BAD_REQUEST_400,
-          message: req.t('"filter" query parameter is not supported anymore by Stream Live. Please use "isLocal" and "include" instead')
+          message: req.t('"filter" query parameter is not supported anymore by PROFESSIONAL PHOTOGRAPHERS. Please use "isLocal" and "include" instead')
         })
         return false
       }

@@ -203,8 +203,8 @@ const { commentMap, nullListPaths } = extractComments(yamlContent)
 
 const schema: JsonSchema = {
   $schema: 'https://json-schema.org/draft/2020-12/schema',
-  title: 'Stream Live Configuration',
-  description: 'Full configuration schema for a Stream Live server instance. ' +
+  title: 'PROFESSIONAL PHOTOGRAPHERS Configuration',
+  description: 'Full configuration schema for a PROFESSIONAL PHOTOGRAPHERS server instance. ' +
     'Corresponds to the YAML configuration files (default.yaml / production.yaml). ',
   type: 'object',
   properties: {},

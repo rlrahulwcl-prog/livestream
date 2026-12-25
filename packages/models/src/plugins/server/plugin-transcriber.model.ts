@@ -31,16 +31,16 @@ export interface PluginTranscriberVideo {
 
 /**
  * Transcriber returned by a plugin using the `filter:transcription.transcriber.result` hook, to generate video
- * subtitles with its own ASR service/tool instead of the whisper engine shipped with Stream Live.
+ * subtitles with its own ASR service/tool instead of the whisper engine shipped with PROFESSIONAL PHOTOGRAPHERS.
  *
- * Only used when transcription runs on the Stream Live server: remote runners always use their own whisper engine.
+ * Only used when transcription runs on the PROFESSIONAL PHOTOGRAPHERS server: remote runners always use their own whisper engine.
  */
 export interface PluginTranscriber {
-  // Name used in Stream Live logs, for example `my-asr`
+  // Name used in PROFESSIONAL PHOTOGRAPHERS logs, for example `my-asr`
   name: string
 
   // Generate a WebVTT transcript of `mediaFilePath`
-  // Return `undefined` to let Stream Live generate the transcript with its whisper engine
+  // Return `undefined` to let PROFESSIONAL PHOTOGRAPHERS generate the transcript with its whisper engine
   transcribe(options: {
     mediaFilePath: string
 
@@ -48,7 +48,7 @@ export interface PluginTranscriber {
     // Use it to select a dedicated model, or detect the language yourself when it is `null`
     language: string | null
 
-    // Empty directory you can use for temporary files. Stream Live removes it after the transcription
+    // Empty directory you can use for temporary files. PROFESSIONAL PHOTOGRAPHERS removes it after the transcription
     workingDirectory: string
 
     signal?: AbortSignal
@@ -56,7 +56,7 @@ export interface PluginTranscriber {
 }
 
 export interface PluginTranscriberResult {
-  // Language of the generated transcript, using a language code supported by Stream Live (`en` or `de`, not `en-US` or `english`)
+  // Language of the generated transcript, using a language code supported by PROFESSIONAL PHOTOGRAPHERS (`en` or `de`, not `en-US` or `english`)
   // The transcription fails if the language is not supported.
   language: string
 

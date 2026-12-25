@@ -31,7 +31,7 @@ export type RegisterClientHelpers = {
 
   getBaseRouterRoute: () => string
 
-  // Stream Live >= 5.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.0
   getBaseWebSocketRoute: () => string
 
   getBasePluginClientPath: () => string

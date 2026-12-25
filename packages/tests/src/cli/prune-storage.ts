@@ -422,7 +422,7 @@ describe('Test prune storage CLI', function () {
 
     async function checkVideosFiles (uuids: string[], expectedStatus: HttpStatusCodeType) {
       for (const uuid of uuids) {
-        // Direct object storage URLs: the mock refuses requests with a Stream Live token
+        // Direct object storage URLs: the mock refuses requests with a PROFESSIONAL PHOTOGRAPHERS token
         for (const url of videoFileUrls[uuid]) {
           await makeRawRequest({ url, expectedStatus })
         }

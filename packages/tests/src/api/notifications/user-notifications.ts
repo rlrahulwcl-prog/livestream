@@ -863,7 +863,7 @@ describe('Test user notifications', function () {
       await servers[1].subscriptions.remove({ uri: 'user_1_channel@' + servers[0].host })
     })
 
-    // Stream Live does not support account -> account follows
+    // PROFESSIONAL PHOTOGRAPHERS does not support account -> account follows
     // it('Should notify when a local account is following one of our channel', async function () {
     //   this.timeout(50000)
     //

@@ -1,7 +1,7 @@
 /**
- * A Stream Live instance can be served by several Node.js processes sharing the same PostgreSQL and Redis
+ * A PROFESSIONAL PHOTOGRAPHERS instance can be served by several Node.js processes sharing the same PostgreSQL and Redis
  *
- *  - `primary` behaves like a regular Stream Live:
+ *  - `primary` behaves like a regular PROFESSIONAL PHOTOGRAPHERS:
  *    - runs the migrations
  *    - runs all the schedulers
  *    - handle the live server
@@ -28,8 +28,8 @@ import { getServerCLIOptions, setServerCLIOptions } from './core/initializers/cl
 import { registerOpentelemetryTracing } from './core/lib/opentelemetry/tracing.js'
 
 const options = createCommand()
-  .option('--no-client', 'Start Stream Live without client interface')
-  .option('--no-plugins', 'Start Stream Live without plugins/themes enabled')
+  .option('--no-client', 'Start PROFESSIONAL PHOTOGRAPHERS without client interface')
+  .option('--no-plugins', 'Start PROFESSIONAL PHOTOGRAPHERS without plugins/themes enabled')
   .option('--benchmark-startup', 'Automatically stop server when initialized')
   // Declared so commander does not reject it, but we read it directly from `process.argv`
   // Because it's used to alter the config, that is built early in the initialization process (ESM hoisting)
@@ -153,7 +153,7 @@ app.use((_req, res, next) => {
   res.locals.requestStart = Date.now()
 
   if (CONFIG.SECURITY.POWERED_BY_HEADER.ENABLED === true) {
-    res.setHeader('x-powered-by', 'Stream Live')
+    res.setHeader('x-powered-by', 'PROFESSIONAL PHOTOGRAPHERS')
   }
 
   return next()
@@ -179,7 +179,7 @@ if (CONFIG.SECURITY.FRAMEGUARD.ENABLED) {
   }))
 }
 
-// ----------- Stream Live modules -----------
+// ----------- PROFESSIONAL PHOTOGRAPHERS modules -----------
 import { HttpStatusCode } from '@peertube/peertube-models'
 import { OpenTelemetryMetrics } from '@server/lib/opentelemetry/metrics.js'
 import { RemoveExpiredUserExportsScheduler } from '@server/lib/schedulers/remove-expired-user-exports-scheduler.js'

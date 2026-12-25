@@ -24,7 +24,7 @@ function resolveProcessRole (): ProcessRole {
   if (!value || value === 'primary') return 'primary'
   if (value === 'secondary') return 'secondary'
 
-  throw new Error(`Unknown Stream Live process role "${value}". Expected "primary" or "secondary".`)
+  throw new Error(`Unknown PROFESSIONAL PHOTOGRAPHERS process role "${value}". Expected "primary" or "secondary".`)
 }
 
 function getCLIRole () {

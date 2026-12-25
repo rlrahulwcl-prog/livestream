@@ -11,11 +11,11 @@ Themes are exactly the same as plugins, except that:
 
 ### Hooks
 
-A plugin registers functions in JavaScript to execute when Stream Live (server and client) fires events. There are 3 types of hooks:
+A plugin registers functions in JavaScript to execute when PROFESSIONAL PHOTOGRAPHERS (server and client) fires events. There are 3 types of hooks:
  * `filter`: used to filter functions parameters or return values.
  For example to replace words in video comments, or change the videos list behaviour
  * `action`: used to do something after a certain trigger. For example to send a hook every time a video is published
- * `static`: same than `action` but Stream Live waits their execution
+ * `static`: same than `action` but PROFESSIONAL PHOTOGRAPHERS waits their execution
 
 On server side, these hooks are registered by the `library` file defined in `package.json`.
 
@@ -77,7 +77,7 @@ async function register ({
 
 
 On client side, these hooks are registered by the `clientScripts` files defined in `package.json`.
-All client scripts have scopes so Stream Live client only loads scripts it needs:
+All client scripts have scopes so PROFESSIONAL PHOTOGRAPHERS client only loads scripts it needs:
 
 ```json
 {
@@ -111,13 +111,13 @@ See the [plugin API reference](https://docs.joinpeertube.org/api/plugins) to see
 
 ### Static files
 
-Plugins can declare static directories that Stream Live will serve (images for example)
+Plugins can declare static directories that PROFESSIONAL PHOTOGRAPHERS will serve (images for example)
 from `/plugins/{plugin-name}/{plugin-version}/static/`
 or `/themes/{theme-name}/{theme-version}/static/` routes.
 
 ### CSS
 
-Plugins can declare CSS files that Stream Live will automatically inject in the client.
+Plugins can declare CSS files that PROFESSIONAL PHOTOGRAPHERS will automatically inject in the client.
 If you need to override existing style, you can use the `#custom-css` selector:
 
 ```css
@@ -130,13 +130,13 @@ body#custom-css {
 }
 ```
 
-See the [CSS variables section](#css-variables) to also have details on how to easily theme Stream Live.
+See the [CSS variables section](#css-variables) to also have details on how to easily theme PROFESSIONAL PHOTOGRAPHERS.
 
 ### Server API (only for plugins)
 
 #### Settings
 
-Plugins can register settings, that Stream Live will inject in the administration interface.
+Plugins can register settings, that PROFESSIONAL PHOTOGRAPHERS will inject in the administration interface.
 The following fields will be automatically translated using the plugin translation files: `label`, `html`, `descriptionHTML`, `options.label`.
 **These fields are injected in the plugin settings page as HTML, so pay attention to your translation files.**
 
@@ -184,7 +184,7 @@ function register (...) {
 
 #### Storage
 
-Plugins can store/load JSON data, that Stream Live will store in its database (so don't put files in there).
+Plugins can store/load JSON data, that PROFESSIONAL PHOTOGRAPHERS will store in its database (so don't put files in there).
 
 Example:
 
@@ -284,7 +284,7 @@ The `ping` route can be accessed using:
  * `/plugins/:pluginName/:pluginVersion/router/ping`
  * Or `/plugins/:pluginName/router/ping`
 
-**Stream Live >= 9.0**
+**PROFESSIONAL PHOTOGRAPHERS >= 9.0**
 
 To add your public pages to the instance sitemap (`/sitemaps/pages.xml`), use the `filter:sitemap.pages.list.result` server hook.
 Each entry has a `url` (absolute, or relative to the instance URL) and optional `lastmod`, `changefreq` and `priority` fields:
@@ -303,7 +303,7 @@ The sitemap is cached, so changes may take up to one day to appear.
 
 #### Add custom WebSocket handlers
 
-**Stream Live >= 5.0**
+**PROFESSIONAL PHOTOGRAPHERS >= 5.0**
 
 You can create custom WebSocket servers (like [ws](https://github.com/websockets/ws) for example) using `registerWebSocketRoute`:
 
@@ -342,9 +342,9 @@ With horizontal scalability, WebSocket routes are only served by the primary pro
 
 #### Run code on the primary process
 
-**Stream Live >= 9.0**
+**PROFESSIONAL PHOTOGRAPHERS >= 9.0**
 
-With horizontal scalability, Stream Live runs a primary process and secondary processes. Your plugin is registered in every process, but some work must be done by the primary process.
+With horizontal scalability, PROFESSIONAL PHOTOGRAPHERS runs a primary process and secondary processes. Your plugin is registered in every process, but some work must be done by the primary process.
 Routes created using `getRouter` and WebSocket routes are only served by the primary process, but hooks run in the process that handles the request.
 
 Use `registerPrimaryHandler` to register a handler, and `peertubeHelpers.server.callPrimary` to run it on the primary process.
@@ -390,23 +390,23 @@ function register (...) {
   registerIdAndPassAuth({
     authName: 'my-auth-method',
 
-    // Stream Live will try all id and pass plugins in the weight DESC order
+    // PROFESSIONAL PHOTOGRAPHERS will try all id and pass plugins in the weight DESC order
     // Exposing this value in the plugin settings could be interesting
     getWeight: () => 60,
 
-    // Optional function called by Stream Live when the user clicked on the logout button
-    // The logout request is also provided, so you can read its headers or its cookies (Stream Live >= 8.3)
+    // Optional function called by PROFESSIONAL PHOTOGRAPHERS when the user clicked on the logout button
+    // The logout request is also provided, so you can read its headers or its cookies (PROFESSIONAL PHOTOGRAPHERS >= 8.3)
     onLogout: (user, req) => {
       console.log('User %s logged out.', user.username')
     },
 
-    // Optional function called by Stream Live when the access token or refresh token are generated/refreshed
+    // Optional function called by PROFESSIONAL PHOTOGRAPHERS when the access token or refresh token are generated/refreshed
     hookTokenValidity: ({ token, type, user }) => {
       if (type === 'access') return { valid: true }
       if (type === 'refresh') return { valid: false }
     },
 
-    // Used by Stream Live when the user tries to authenticate
+    // Used by PROFESSIONAL PHOTOGRAPHERS when the user tries to authenticate
     login: ({ id, password }) => {
       if (id === 'user' && password === 'super password') {
         return {
@@ -416,13 +416,13 @@ function register (...) {
           displayName: 'User display name',
 
           // Stable identifier of this user in your own system (e.g. LDAP `uid`/`entryUUID`)
-          // When provided, Stream Live links the local account using this id instead of relying only on the
+          // When provided, PROFESSIONAL PHOTOGRAPHERS links the local account using this id instead of relying only on the
           // email address, which is more robust if the email changes on your side later on
-          // Stream Live >= 8.3
+          // PROFESSIONAL PHOTOGRAPHERS >= 8.3
           externalId: 'user-1234',
 
-          // Interface/email language of the user, must be one of Stream Live's available locales
-          // Stream Live >= 8.3
+          // Interface/email language of the user, must be one of PROFESSIONAL PHOTOGRAPHERS's available locales
+          // PROFESSIONAL PHOTOGRAPHERS >= 8.3
           language: 'fr'
         }
       }
@@ -449,7 +449,7 @@ function register (...) {
     // Will be displayed in a button next to the login form
     authDisplayName: () => 'Auth method'
 
-    // If the user click on the auth button, Stream Live will forward the request to this function
+    // If the user click on the auth button, PROFESSIONAL PHOTOGRAPHERS will forward the request to this function
     onAuthRequest: (req, res) => {
       res.redirect('https://external-auth.example.com/auth')
     },
@@ -462,7 +462,7 @@ function register (...) {
   })
 
   router.use('/external-auth-callback', (req, res) => {
-    // Forward the request to Stream Live
+    // Forward the request to PROFESSIONAL PHOTOGRAPHERS
     result.userAuthenticated({
       req,
       res,
@@ -472,29 +472,29 @@ function register (...) {
       displayName: 'User display name',
 
       // Stable identifier of this user at the identity provider (OIDC `sub` claim, SAML `NameID`...)
-      // When provided, Stream Live links/looks up the local account using this id instead of relying only on the
+      // When provided, PROFESSIONAL PHOTOGRAPHERS links/looks up the local account using this id instead of relying only on the
       // email address, which is more robust across identity provider email changes and avoids account
       // confusion from email collisions
-      // Stream Live >= 8.3
+      // PROFESSIONAL PHOTOGRAPHERS >= 8.3
       externalId: 'a1b2c3d4-external-provider-subject-id',
 
       // Custom admin flags (bypass video auto moderation etc.)
       // https://github.com/Chocobozzz/PeerTube/blob/develop/packages/models/src/users/user-flag.model.ts
-      // Stream Live >= 5.1
+      // PROFESSIONAL PHOTOGRAPHERS >= 5.1
       adminFlags: 0,
       // Quota in bytes
-      // Stream Live >= 5.1
+      // PROFESSIONAL PHOTOGRAPHERS >= 5.1
       videoQuota: 1024 * 1024 * 1024, // 1GB
-      // Stream Live >= 5.1
+      // PROFESSIONAL PHOTOGRAPHERS >= 5.1
       videoQuotaDaily: -1, // Unlimited
 
-      // Interface/email language of the user, must be one of Stream Live's available locales
-      // Stream Live >= 8.3
+      // Interface/email language of the user, must be one of PROFESSIONAL PHOTOGRAPHERS's available locales
+      // PROFESSIONAL PHOTOGRAPHERS >= 8.3
       language: 'fr',
 
       // Update the user profile if it already exists
       // Default behaviour is no update
-      // Introduced in Stream Live >= 5.1
+      // Introduced in PROFESSIONAL PHOTOGRAPHERS >= 5.1
       userUpdater: ({ fieldName, currentValue, newValue }) => {
         // Always use new value except for videoQuotaDaily field
         if (fieldName === 'videoQuotaDaily') return currentValue
@@ -502,9 +502,9 @@ function register (...) {
         return newValue
       },
 
-      // Ask Stream Live to redirect on this URL instead of classic `/login` page
-      // The URL will contain an `externalAuthToken` param that can be reused to authenticate to the Stream Live REST API
-      // Introduced in Stream Live >= 7.3
+      // Ask PROFESSIONAL PHOTOGRAPHERS to redirect on this URL instead of classic `/login` page
+      // The URL will contain an `externalAuthToken` param that can be reused to authenticate to the PROFESSIONAL PHOTOGRAPHERS REST API
+      // Introduced in PROFESSIONAL PHOTOGRAPHERS >= 7.3
       externalRedirectUri: 'https://mywebsite.example.com/peertube-login-cb'
     })
   })
@@ -565,7 +565,7 @@ async function register ({
 
       const streamString = streamNum ? ':' + streamNum : ''
 
-      // Always copy stream when Stream Live use libfdk_aac or aac encoders
+      // Always copy stream when PROFESSIONAL PHOTOGRAPHERS use libfdk_aac or aac encoders
       return {
         copy: true
       }
@@ -579,7 +579,7 @@ async function register ({
   }
 ```
 
-Stream Live will try different encoders depending on their priority.
+PROFESSIONAL PHOTOGRAPHERS will try different encoders depending on their priority.
 If the encoder is not available in the current transcoding profile or in ffmpeg, it tries the next one.
 Plugins can change the order of these encoders and add their custom encoders:
 
@@ -617,9 +617,9 @@ Plugins are responsible for detecting such situation and applying input options 
 
 #### Add automatic tags to videos and comments
 
-**Stream Live >= 8.3**
+**PROFESSIONAL PHOTOGRAPHERS >= 8.3**
 
-Stream Live can automatically tags videos and comments (using watched words lists, or the core `external-link` tag).
+PROFESSIONAL PHOTOGRAPHERS can automatically tags videos and comments (using watched words lists, or the core `external-link` tag).
 Admins and video owners are able to use these tags to automatically block videos or to hold comments for review.
 
 Your plugin can add its own automatic tags using `registerVideoAutoTagger` and `registerCommentAutoTagger`:
@@ -635,7 +635,7 @@ async function register ({
     autoTagNames: [ 'spam' ],
 
     // Only comment.text is provided
-    // `trigger` and `currentTags`: Stream Live >= 9.0
+    // `trigger` and `currentTags`: PROFESSIONAL PHOTOGRAPHERS >= 9.0
     handler: async ({ comment, trigger, currentTags }) => {
       // The comment did not change (only the watched words): don't call the spam service again
       if (trigger === 'rebuild') return { tags: currentTags }
@@ -650,7 +650,7 @@ async function register ({
     autoTagNames: [ 'short-video' ],
 
     // Only video.id, video.name and video.description are provided
-    // `trigger` and `currentTags`: Stream Live >= 9.0
+    // `trigger` and `currentTags`: PROFESSIONAL PHOTOGRAPHERS >= 9.0
     handler: async ({ video, trigger, currentTags }) => {
       // The video files did not change (only its name/description, or the instance watched words): keep the current tags
       if (trigger === 'metadata' || trigger === 'rebuild') return { tags: currentTags }
@@ -676,18 +676,18 @@ async function register ({
 
 How auto taggers work:
  * Names declared in `autoTagNames` are shown in the automatic tag policy settings, so admins (videos and comments) and video owners (comments) can select them
- * The handler can only assign tags declared in `autoTagNames`. Stream Live ignores any other tag the handler returns
+ * The handler can only assign tags declared in `autoTagNames`. PROFESSIONAL PHOTOGRAPHERS ignores any other tag the handler returns
  * Video tags are assigned to the instance. Comment tags are assigned to both the instance and the video owner
  * Auto taggers run in a job, outside of any database transaction, so they can take time to return (for example to analyze video files or call an external service)
  * Video auto taggers run when a local or remote video is created, imported, when its name or description is updated, when its file is replaced (source file replacement or studio edition), when a live replay is saved, or when the instance watched words change. A live video has no file yet when its auto taggers run: they run again when its replay is saved
- * **Stream Live >= 9.0**: the video handler receives a `trigger` explaining why it runs:
+ * **PROFESSIONAL PHOTOGRAPHERS >= 9.0**: the video handler receives a `trigger` explaining why it runs:
    * `new-video`: the video has just been created (upload, import, duplication, new remote video, live, replay of a permanent live)
    * `new-file`: the file of the video has been replaced (source file replacement, studio edition, live replaced by its replay), locally or on the remote instance. Studio editions of remote videos are not detected
    * `metadata`: the name or the description of the video changed, but not its files
-   * `rebuild`: the instance watched words changed, so Stream Live rebuilds the tags of all its videos
- * **Stream Live >= 9.0**: `currentTags` contains the tags of your `autoTagNames` the video currently has. The tags returned by the handler replace them, so return `currentTags` if you skip the analysis of the video files. `currentTags` is empty both for a video your auto tagger has never analyzed (for example a video created before the installation of your plugin) and for a video it analyzed without assigning a tag: use the storage manager if you need to know which videos you already analyzed
+   * `rebuild`: the instance watched words changed, so PROFESSIONAL PHOTOGRAPHERS rebuilds the tags of all its videos
+ * **PROFESSIONAL PHOTOGRAPHERS >= 9.0**: `currentTags` contains the tags of your `autoTagNames` the video currently has. The tags returned by the handler replace them, so return `currentTags` if you skip the analysis of the video files. `currentTags` is empty both for a video your auto tagger has never analyzed (for example a video created before the installation of your plugin) and for a video it analyzed without assigning a tag: use the storage manager if you need to know which videos you already analyzed
  * Comment auto taggers run when a local or remote comment is created, or when the watched words of the instance or of the video owner change
- * **Stream Live >= 9.0**: the comment handler receives a `trigger` (`new-comment` or `rebuild` when the watched words changed) and `currentTags`, the tags of your `autoTagNames` the comment currently has
+ * **PROFESSIONAL PHOTOGRAPHERS >= 9.0**: the comment handler receives a `trigger` (`new-comment` or `rebuild` when the watched words changed) and `currentTags`, the tags of your `autoTagNames` the comment currently has
 
 To remove an auto tagger, pass the same options object (the `handler` reference is used for comparison) to `unregisterVideoAutoTagger` or `unregisterCommentAutoTagger`.
 
@@ -695,26 +695,26 @@ You can read the automatic tags of an object using `peertubeHelpers.automaticTag
 
 #### Provide a transcriber
 
-**Stream Live >= 9.0**
+**PROFESSIONAL PHOTOGRAPHERS >= 9.0**
 
-Your plugin can generate video subtitles with its own ASR service or tool instead of the whisper engine shipped with Stream Live, using the `filter:transcription.transcriber.result` hook:
+Your plugin can generate video subtitles with its own ASR service or tool instead of the whisper engine shipped with PROFESSIONAL PHOTOGRAPHERS, using the `filter:transcription.transcriber.result` hook:
 
 ```js
 async function register ({ registerHook }) {
   registerHook({
     target: 'filter:transcription.transcriber.result',
 
-    // Return `result` to let Stream Live (or another plugin) handle this video
+    // Return `result` to let PROFESSIONAL PHOTOGRAPHERS (or another plugin) handle this video
     // Only video.id, video.uuid, video.name, video.language, video.duration, video.privacy, video.channel and video.account are provided
     handler: (result, { video }) => {
       return {
         name: 'my-asr',
 
-        // workingDirectory is an empty directory removed by Stream Live after the transcription
+        // workingDirectory is an empty directory removed by PROFESSIONAL PHOTOGRAPHERS after the transcription
         transcribe: async ({ mediaFilePath, language, workingDirectory, signal }) => {
           const { vtt, detectedLanguage } = await callMyASRService(mediaFilePath, { language, signal })
 
-          // Return undefined to let Stream Live generate the subtitles with its whisper engine
+          // Return undefined to let PROFESSIONAL PHOTOGRAPHERS generate the subtitles with its whisper engine
           if (!vtt) return undefined
 
           return { language: detectedLanguage, content: vtt }
@@ -726,14 +726,14 @@ async function register ({ registerHook }) {
 ```
 
 How plugin transcribers work:
- * The returned `language` must be a language code supported by Stream Live (`en`, `de`...). The transcription job fails otherwise
+ * The returned `language` must be a language code supported by PROFESSIONAL PHOTOGRAPHERS (`en`, `de`...). The transcription job fails otherwise
  * The returned `content` must be WebVTT
- * Stream Live only installs its whisper engine when a video is not transcribed by a plugin
+ * PROFESSIONAL PHOTOGRAPHERS only installs its whisper engine when a video is not transcribed by a plugin
  * The hook is not used when transcription is processed by remote runners
 
 #### Server helpers
 
-Stream Live provides your plugin some helpers. For example:
+PROFESSIONAL PHOTOGRAPHERS provides your plugin some helpers. For example:
 
 ```js
 async function register ({
@@ -746,7 +746,7 @@ async function register ({
     await peertubeHelpers.moderation.blockServer({ byAccountId: serverActor.Account.id, hostToBlock: '...' })
   }
 
-  // Get the role of the current Stream Live process: 'primary' or 'secondary' (Stream Live >= 9.0)
+  // Get the role of the current PROFESSIONAL PHOTOGRAPHERS process: 'primary' or 'secondary' (PROFESSIONAL PHOTOGRAPHERS >= 9.0)
   // With horizontal scalability, the plugin is registered in every process
   // So use it to run singleton tasks (schedulers, migrations...) on the primary process only
   {
@@ -791,7 +791,7 @@ See the [plugin API reference](https://docs.joinpeertube.org/api/plugins) to see
 
 #### Federation
 
-You can use some server hooks to federate plugin data to other Stream Live instances that may have installed your plugin.
+You can use some server hooks to federate plugin data to other PROFESSIONAL PHOTOGRAPHERS instances that may have installed your plugin.
 
 For example to federate additional video metadata:
 
@@ -865,7 +865,7 @@ function register (...) {
 
 #### Notifier
 
-To notify the user with the Stream Live ToastModule:
+To notify the user with the PROFESSIONAL PHOTOGRAPHERS ToastModule:
 
 ```js
 function register (...) {
@@ -893,7 +893,7 @@ function register (...) {
 
 #### Auth header
 
-**Stream Live >= 3.2**
+**PROFESSIONAL PHOTOGRAPHERS >= 3.2**
 
 To make your own HTTP requests using the current authenticated user, use a helper to automatically set appropriate headers:
 
@@ -937,7 +937,7 @@ function register (...) {
 
 #### Translate
 
-You can translate some strings of your plugin (Stream Live will use your `translations` object of your `package.json` file):
+You can translate some strings of your plugin (PROFESSIONAL PHOTOGRAPHERS will use your `translations` object of your `package.json` file):
 
 ```js
 function register (...) {
@@ -1021,7 +1021,7 @@ async function register ({ registerVideoField, peertubeHelpers }) {
 }
 ```
 
-Stream Live will send this field value in `body.pluginData['my-field-name']` and fetch it from `video.pluginData['my-field-name']`.
+PROFESSIONAL PHOTOGRAPHERS will send this field value in `body.pluginData['my-field-name']` and fetch it from `video.pluginData['my-field-name']`.
 
 So for example, if you want to store an additional metadata for videos, register the following hooks in **server**:
 
@@ -1080,7 +1080,7 @@ async function register ({ registerSettingsScript }) {
 ```
 #### Plugin selector on HTML elements
 
-Stream Live provides some selectors (using `id` HTML attribute) on important blocks so plugins can easily change their style.
+PROFESSIONAL PHOTOGRAPHERS provides some selectors (using `id` HTML attribute) on important blocks so plugins can easily change their style.
 
 For example `#plugin-selector-login-form` could be used to hide the login form.
 
@@ -1088,7 +1088,7 @@ See the complete list on https://docs.joinpeertube.org/api/plugins
 
 #### HTML placeholder elements
 
-Stream Live provides some HTML id so plugins can easily insert their own element:
+PROFESSIONAL PHOTOGRAPHERS provides some HTML id so plugins can easily insert their own element:
 
 ```js
 async function register (...) {
@@ -1104,11 +1104,11 @@ See the complete list on https://docs.joinpeertube.org/api/plugins
 
 #### CSS variables
 
-Stream Live can be easily themed using built-in CSS variables. The full list is available in [client/src/sass/include/_variables.scss](https://github.com/Chocobozzz/PeerTube/blob/develop/client/src/sass/include/_variables.scss).
+PROFESSIONAL PHOTOGRAPHERS can be easily themed using built-in CSS variables. The full list is available in [client/src/sass/include/_variables.scss](https://github.com/Chocobozzz/PeerTube/blob/develop/client/src/sass/include/_variables.scss).
 
-Stream Live creates gradients of some CSS variables so you don't have to specify all variables yourself. For example, just specify `--bg-secondary` and Stream Live will generate `--bg-secondary-450`, `--bg-secondary-400` and so on.
+PROFESSIONAL PHOTOGRAPHERS creates gradients of some CSS variables so you don't have to specify all variables yourself. For example, just specify `--bg-secondary` and PROFESSIONAL PHOTOGRAPHERS will generate `--bg-secondary-450`, `--bg-secondary-400` and so on.
 
-You can take inspiration from core Stream Live themes in [client/src/sass/application.scss](https://github.com/Chocobozzz/PeerTube/blob/develop/client/src/sass/application.scss) file:
+You can take inspiration from core PROFESSIONAL PHOTOGRAPHERS themes in [client/src/sass/application.scss](https://github.com/Chocobozzz/PeerTube/blob/develop/client/src/sass/application.scss) file:
 
 ::: info
 `--is-dark` CSS variable must be provided when you define a new theme
@@ -1167,7 +1167,7 @@ You can then access the page on `/p/my-super/route` (please note the additional 
 
 #### Run actions
 
-**Stream Live >= 7.1**
+**PROFESSIONAL PHOTOGRAPHERS >= 7.1**
 
 Plugin can trigger actions in the client by calling `doAction` with a specific action.
 This can be used in combination with a hook to add custom admin actions, for instance:
@@ -1202,7 +1202,7 @@ See the [plugin API reference](https://docs.joinpeertube.org/api/plugins) to see
 
 ### Publishing
 
-Stream Live plugins and themes should be published on [NPM](https://www.npmjs.com/) so that Stream Live indexes take into account your plugin (after ~ 1 day). An official plugin index is available on [packages.joinpeertube.org](https://packages.joinpeertube.org/api/v1/plugins), with no interface to present packages.
+PROFESSIONAL PHOTOGRAPHERS plugins and themes should be published on [NPM](https://www.npmjs.com/) so that PROFESSIONAL PHOTOGRAPHERS indexes take into account your plugin (after ~ 1 day). An official plugin index is available on [packages.joinpeertube.org](https://packages.joinpeertube.org/api/v1/plugins), with no interface to present packages.
 
 > The official plugin index source code is available at https://framagit.org/framasoft/peertube/plugin-index
 
@@ -1218,7 +1218,7 @@ Steps:
  * Update `README.md`
  * Update `package.json`
  * Register hooks, add CSS and static files
- * Test your plugin/theme with a local Stream Live installation
+ * Test your plugin/theme with a local PROFESSIONAL PHOTOGRAPHERS installation
  * Publish your plugin/theme on NPM
 
 ### Clone the quickstart repository
@@ -1260,9 +1260,9 @@ Update the `package.json` fields:
    * `homepage`
    * `author`
    * `bugs`
-   * `engine.peertube` (the Stream Live version compatibility, must be `>=x.y.z` and nothing else)
+   * `engine.peertube` (the PROFESSIONAL PHOTOGRAPHERS version compatibility, must be `>=x.y.z` and nothing else)
 
-**Caution:** Don't update or remove other keys, or Stream Live will not be able to index/install your plugin.
+**Caution:** Don't update or remove other keys, or PROFESSIONAL PHOTOGRAPHERS will not be able to index/install your plugin.
 If you don't need static directories, use an empty `object`:
 
 ```json
@@ -1287,7 +1287,7 @@ And if you don't need CSS or client script files, use an empty `array`:
 ### Write code
 
 Now you can register hooks or settings, write CSS and add static directories to your plugin or your theme :)
-It's up to you to check the code you write will be compatible with the Stream Live NodeJS version, and will be supported by web browsers.
+It's up to you to check the code you write will be compatible with the PROFESSIONAL PHOTOGRAPHERS NodeJS version, and will be supported by web browsers.
 
 **JavaScript**
 
@@ -1399,24 +1399,24 @@ You built files are in the `dist/` directory. Check `package.json` to correctly 
 
 ### Test your plugin/theme
 
-You need to have a local Stream Live instance with an administrator account.
+You need to have a local PROFESSIONAL PHOTOGRAPHERS instance with an administrator account.
 If you're using dev server on your local computer, test your plugin on `localhost:9000` using `npm run dev` because plugin CSS is not injected in Angular webserver (`localhost:3000`).
 
-Install [Stream Live CLI](https://docs.joinpeertube.org/maintain/tools) (can be installed on another computer/server than the Stream Live instance):
+Install [PROFESSIONAL PHOTOGRAPHERS CLI](https://docs.joinpeertube.org/maintain/tools) (can be installed on another computer/server than the PROFESSIONAL PHOTOGRAPHERS instance):
 
 ```bash
 npm install -g @peertube/peertube-cli
 ```
 
-Register the Stream Live instance via the CLI:
+Register the PROFESSIONAL PHOTOGRAPHERS instance via the CLI:
 
 ```sh
 peertube-cli auth add -u 'https://peertube.example.com' -U 'root' --password 'test'
 ```
 
 Then, you can install your local plugin/theme.
-The `--path` option is the local path on the Stream Live instance.
-If the Stream Live instance is running on another server/computer, you must copy your plugin directory there.
+The `--path` option is the local path on the PROFESSIONAL PHOTOGRAPHERS instance.
+If the PROFESSIONAL PHOTOGRAPHERS instance is running on another server/computer, you must copy your plugin directory there.
 
 ```sh
 peertube-cli plugins install --path /your/absolute/plugin-or-theme/path
@@ -1442,7 +1442,7 @@ npm publish
 ```
 
 Every time you want to publish another version of your plugin/theme, just update the `version` key from the `package.json`
-and republish it on NPM. Remember that the Stream Live index will take into account your new plugin/theme version after ~24 hours.
+and republish it on NPM. Remember that the PROFESSIONAL PHOTOGRAPHERS index will take into account your new plugin/theme version after ~24 hours.
 
 > If you need to force your plugin update on a specific __PeerTube__ instance, you may update the latest available version manually:
 > ```sql
@@ -1453,7 +1453,7 @@ and republish it on NPM. Remember that the Stream Live index will take into acco
 ### Unpublish
 
 If for a particular reason you don't want to maintain your plugin/theme anymore
-you can deprecate it. The plugin index will automatically remove it preventing users to find/install it from the Stream Live admin interface:
+you can deprecate it. The plugin index will automatically remove it preventing users to find/install it from the PROFESSIONAL PHOTOGRAPHERS admin interface:
 
 ```bash
 npm deprecate peertube-plugin-xxx@"> 0.0.0" "explain here why you deprecate your plugin/theme"
@@ -1466,9 +1466,9 @@ See the dedicated documentation: https://docs.joinpeertube.org/api/plugins
 
 ## Tips
 
-### Compatibility with Stream Live
+### Compatibility with PROFESSIONAL PHOTOGRAPHERS
 
-Unfortunately, we don't have enough resources to provide hook compatibility between minor releases of Stream Live (for example between `1.2.x` and `1.3.x`).
+Unfortunately, we don't have enough resources to provide hook compatibility between minor releases of PROFESSIONAL PHOTOGRAPHERS (for example between `1.2.x` and `1.3.x`).
 So please:
   * Don't make assumptions and check every parameter you want to use. For example:
 
@@ -1483,11 +1483,11 @@ registerHook({
   }
 })
 ```
-  * Don't try to require parent Stream Live modules, only use `peertubeHelpers`. If you need another helper or a specific hook, please [create an issue](https://github.com/Chocobozzz/PeerTube/issues/new/choose)
-  * Don't use Stream Live dependencies. Use your own :)
+  * Don't try to require parent PROFESSIONAL PHOTOGRAPHERS modules, only use `peertubeHelpers`. If you need another helper or a specific hook, please [create an issue](https://github.com/Chocobozzz/PeerTube/issues/new/choose)
+  * Don't use PROFESSIONAL PHOTOGRAPHERS dependencies. Use your own :)
 
-If your plugin is broken with a new Stream Live release, update your code and the `peertubeEngine` field of your `package.json` field.
-This way, older Stream Live versions will still use your old plugin, and new Stream Live versions will use your updated plugin.
+If your plugin is broken with a new PROFESSIONAL PHOTOGRAPHERS release, update your code and the `peertubeEngine` field of your `package.json` field.
+This way, older PROFESSIONAL PHOTOGRAPHERS versions will still use your old plugin, and new PROFESSIONAL PHOTOGRAPHERS versions will use your updated plugin.
 
 ### Spam/moderation plugin
 
@@ -1496,10 +1496,10 @@ If you want to create an antispam/moderation plugin, you could use the following
  * `filter:api.video-thread.create.accept.result`: to accept or not local thread
  * `filter:api.video-comment-reply.create.accept.result`: to accept or not local replies
  * `filter:api.video-threads.list.result`: to change/hide the text of threads
- * `filter:api.video-thread-comments.list.result`: to change/hide the text of replies. Since Stream Live 8.3 this hook only receives a truncated view of the thread, and its `total` is the number of direct replies of the root comment
- * `filter:api.video-comment-replies.list.result`: to change/hide the text of the replies loaded after the thread (Stream Live >= 8.3)
+ * `filter:api.video-thread-comments.list.result`: to change/hide the text of replies. Since PROFESSIONAL PHOTOGRAPHERS 8.3 this hook only receives a truncated view of the thread, and its `total` is the number of direct replies of the root comment
+ * `filter:api.video-comment-replies.list.result`: to change/hide the text of the replies loaded after the thread (PROFESSIONAL PHOTOGRAPHERS >= 8.3)
  * `filter:video.auto-blacklist.result`: to automatically blacklist local or remote videos
- * `filter:video.ownership-change.release-auto-blacklist.result`: to keep or release a video blocked by the instance auto blacklist policy when its ownership (or the ownership of its channel) changes (Stream Live >= 9.0). The result is `true` by default if the next owner bypasses the auto blacklist, `false` otherwise. Params are `{ video, videoBlacklist, nextOwner }`, `nextOwner` being the next owner user (use `nextOwner.hasRight()` or `nextOwner.hasAdminFlag()` to check its permissions). Manual blocks and blocks of auto tag policies are never released
+ * `filter:video.ownership-change.release-auto-blacklist.result`: to keep or release a video blocked by the instance auto blacklist policy when its ownership (or the ownership of its channel) changes (PROFESSIONAL PHOTOGRAPHERS >= 9.0). The result is `true` by default if the next owner bypasses the auto blacklist, `false` otherwise. Params are `{ video, videoBlacklist, nextOwner }`, `nextOwner` being the next owner user (use `nextOwner.hasRight()` or `nextOwner.hasAdminFlag()` to check its permissions). Manual blocks and blocks of auto tag policies are never released
  * `filter:admin-users-list.bulk-actions.create.result`: to add bulk actions in the admin users list
  * `filter:admin-video-comments-list.actions.create.result`: to add actions in the admin video comments list
  * `filter:admin-video-comments-list.bulk-actions.create.result`: to add bulk actions in the admin video comments list
@@ -1510,9 +1510,9 @@ If you want to create an antispam/moderation plugin, you could use the following
 
 `filter:api.video.upload.accept.result` and `filter:api.video.update-file.accept.result` receive the uploaded file in the `videoFile` parameter.
 
-When object storage is enabled, resumable uploads are staged in object storage and the file is not on the local disk of the Stream Live process. Since Stream Live 9.0, `videoFile.url` is then set to a temporary URL (valid one hour) of the staged file: read it using HTTP (range requests are supported) or give it to `ffprobe`/`ffmpeg`.
+When object storage is enabled, resumable uploads are staged in object storage and the file is not on the local disk of the PROFESSIONAL PHOTOGRAPHERS process. Since PROFESSIONAL PHOTOGRAPHERS 9.0, `videoFile.url` is then set to a temporary URL (valid one hour) of the staged file: read it using HTTP (range requests are supported) or give it to `ffprobe`/`ffmpeg`.
 
-For compatibility, Stream Live still downloads the staged file to `videoFile.path` if a plugin uses one of these hooks. This download happens in the upload request and may time out for big files: it will be removed in Stream Live 10.0, so don't rely on `videoFile.path` when `videoFile.url` is set.
+For compatibility, PROFESSIONAL PHOTOGRAPHERS still downloads the staged file to `videoFile.path` if a plugin uses one of these hooks. This download happens in the upload request and may time out for big files: it will be removed in PROFESSIONAL PHOTOGRAPHERS 10.0, so don't rely on `videoFile.path` when `videoFile.url` is set.
 
 ```js
 registerHook({
@@ -1532,4 +1532,4 @@ registerHook({
 
 ### Other plugin examples
 
-You can take a look to "official" Stream Live plugins if you want to take inspiration from them: https://framagit.org/framasoft/peertube/official-plugins
+You can take a look to "official" PROFESSIONAL PHOTOGRAPHERS plugins if you want to take inspiration from them: https://framagit.org/framasoft/peertube/official-plugins

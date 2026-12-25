@@ -167,7 +167,7 @@ export class AdminConfigInformationComponent implements OnInit, OnDestroy, CanCo
     { id: 'administrator', label: $localize`Who is behind the instance?` },
     { id: 'creationReason', label: $localize`Why did you create this instance?` },
     { id: 'maintenanceLifetime', label: $localize`How long do you plan to maintain this instance?` },
-    { id: 'businessModel', label: $localize`How will you finance the Stream Live server?` },
+    { id: 'businessModel', label: $localize`How will you finance the PROFESSIONAL PHOTOGRAPHERS server?` },
     { id: 'hardwareInformation', label: $localize`What server/hardware does the instance run on?` },
     { id: 'supportText', label: $localize`Support text` }
   ]

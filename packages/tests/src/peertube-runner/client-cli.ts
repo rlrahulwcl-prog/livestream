@@ -28,13 +28,13 @@ describe('Test peertube-runner program client CLI', function () {
     await peertubeRunner.runServer()
   })
 
-  it('Should not have Stream Live instance listed', async function () {
+  it('Should not have PROFESSIONAL PHOTOGRAPHERS instance listed', async function () {
     const data = await peertubeRunner.listRegisteredPeerTubeInstances()
 
     expect(data).to.not.contain(server.url)
   })
 
-  it('Should register a new Stream Live instance', async function () {
+  it('Should register a new PROFESSIONAL PHOTOGRAPHERS instance', async function () {
     const registrationToken = await server.runnerRegistrationTokens.getFirstRegistrationToken()
 
     await peertubeRunner.registerPeerTubeInstance({
@@ -44,7 +44,7 @@ describe('Test peertube-runner program client CLI', function () {
     })
   })
 
-  it('Should list this new Stream Live instance', async function () {
+  it('Should list this new PROFESSIONAL PHOTOGRAPHERS instance', async function () {
     const data = await peertubeRunner.listRegisteredPeerTubeInstances()
 
     expect(data).to.contain(server.url)
@@ -58,11 +58,11 @@ describe('Test peertube-runner program client CLI', function () {
     await peertubeRunner.runServer()
   })
 
-  it('Should unregister the Stream Live instance', async function () {
+  it('Should unregister the PROFESSIONAL PHOTOGRAPHERS instance', async function () {
     await peertubeRunner.unregisterPeerTubeInstance({ runnerName: 'my super runner' })
   })
 
-  it('Should not have Stream Live instance listed', async function () {
+  it('Should not have PROFESSIONAL PHOTOGRAPHERS instance listed', async function () {
     const data = await peertubeRunner.listRegisteredPeerTubeInstances()
 
     expect(data).to.not.contain(server.url)

@@ -15,7 +15,7 @@ const MIN_RETRY_DELAY_MS = 50
 const MAX_RETRY_DELAY_MS = 250
 
 /**
- * Lock shared by all the Stream Live processes of the platform, using Redis
+ * Lock shared by all the PROFESSIONAL PHOTOGRAPHERS processes of the platform, using Redis
  *
  * Returns a releaser that can safely be called multiple times, resolved when the lock is released
  */

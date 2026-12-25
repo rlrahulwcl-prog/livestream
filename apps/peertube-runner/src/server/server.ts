@@ -41,7 +41,7 @@ export class RunnerServer {
   }
 
   async run () {
-    logger.info('Running Stream Live runner in server mode')
+    logger.info('Running PROFESSIONAL PHOTOGRAPHERS runner in server mode')
 
     logger.info('Supported and enabled job types: ' + this.enabledJobsArray.join(', '))
 
