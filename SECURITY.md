@@ -28,16 +28,16 @@ To encourage vulnerability research and to avoid any confusion between good-fait
 - Avoid violating the privacy of others, disrupting our systems, destroying data, and/or harming user experience.
 - Use only the Official Channels to discuss vulnerability information with us.
 - Keep the details of any discovered vulnerabilities confidential until they are fixed, according to the Disclosure Terms in this policy.
-- Perform testing only on in-scope systems, and respect systems and activities which are out-of-scope. Systems currently considered in-scope are the Stream Live instances operated by Scellent Team.
+- Perform testing only on in-scope systems, and respect systems and activities which are out-of-scope. Systems currently considered in-scope are the PROFESSIONAL PHOTOGRAPHERS instances operated by Scellent Team.
 - If a vulnerability provides unintended access to data: Limit the amount of data you access to the minimum required for effectively demonstrating a Proof of Concept; and cease testing and submit a report immediately if you encounter any user data during testing, such as Personally Identifiable Information (PII), Personal Healthcare Information (PHI), credit card data, or proprietary information.
 - You should only interact with test accounts you own or with explicit permission from the account holder.
 - Do not engage in extortion.
 
 ## Disclosure Terms
 
-The vulnerability is kept private until a fix is deployed on the Stream Live instances operated by Scellent Team and published in this repository.
+The vulnerability is kept private until a fix is deployed on the PROFESSIONAL PHOTOGRAPHERS instances operated by Scellent Team and published in this repository.
 
-If the vulnerability also affects PeerTube, on which Stream Live is based, we forward it to the PeerTube security team, or you can report it to them directly
+If the vulnerability also affects PeerTube, on which PROFESSIONAL PHOTOGRAPHERS is based, we forward it to the PeerTube security team, or you can report it to them directly
 following the [PeerTube security policy](https://github.com/Chocobozzz/PeerTube/blob/develop/SECURITY.md).
 
 ## Official Channels
@@ -55,5 +55,5 @@ We may modify the terms of this program or terminate this program at any time. W
 
 ## Releases
 
-Stream Live does not publish signed release archives: deploy it from this repository (see [support/docker/production/README.md](support/docker/production/README.md)).
+PROFESSIONAL PHOTOGRAPHERS does not publish signed release archives: deploy it from this repository (see [support/docker/production/README.md](support/docker/production/README.md)).
 The release key in [support/security/peertube-release-key.asc](support/security/peertube-release-key.asc) belongs to the PeerTube project and only signs PeerTube releases.

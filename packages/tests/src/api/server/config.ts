@@ -28,11 +28,11 @@ import { expect } from 'chai'
 import { basename } from 'path'
 
 function checkInitialConfig (server: PeerTubeServer, data: CustomConfig) {
-  expect(data.instance.name).to.equal('Stream Live')
+  expect(data.instance.name).to.equal('PROFESSIONAL PHOTOGRAPHERS')
   expect(data.instance.shortDescription).to.equal(
-    'Stream Live, an ActivityPub-federated video streaming platform using P2P directly in your web browser.'
+    'PROFESSIONAL PHOTOGRAPHERS, an ActivityPub-federated video streaming platform using P2P directly in your web browser.'
   )
-  expect(data.instance.description).to.equal('Welcome to this Stream Live instance!')
+  expect(data.instance.description).to.equal('Welcome to this PROFESSIONAL PHOTOGRAPHERS instance!')
 
   expect(data.instance.terms).to.equal('No terms for now.')
   expect(data.instance.creationReason).to.be.empty
@@ -185,7 +185,7 @@ function checkInitialConfig (server: PeerTubeServer, data: CustomConfig) {
 function buildNewCustomConfig (server: PeerTubeServer): CustomConfig {
   return {
     instance: {
-      name: 'Stream Live updated',
+      name: 'PROFESSIONAL PHOTOGRAPHERS updated',
       shortDescription: 'my short description',
       description: 'my super description',
       terms: 'my super terms',
@@ -701,7 +701,7 @@ describe('Test config', function () {
       await server.run()
 
       const res = await makeGetRequest({ url: server.url, path: '/api/v1/config', expectedStatus: HttpStatusCode.OK_200 })
-      expect(res.headers['x-powered-by']).to.equal('Stream Live')
+      expect(res.headers['x-powered-by']).to.equal('PROFESSIONAL PHOTOGRAPHERS')
 
       const data = await server.config.getCustomConfig()
       expect(data).to.deep.equal(buildNewCustomConfig(server))
@@ -710,7 +710,7 @@ describe('Test config', function () {
     it('Should fetch the about information', async function () {
       const { instance } = await server.config.getAbout()
 
-      expect(instance.name).to.equal('Stream Live updated')
+      expect(instance.name).to.equal('PROFESSIONAL PHOTOGRAPHERS updated')
       expect(instance.shortDescription).to.equal('my short description')
       expect(instance.description).to.equal('my super description')
       expect(instance.terms).to.equal('my super terms')
@@ -733,7 +733,7 @@ describe('Test config', function () {
 
     it('Should fetch the about information in another language', async function () {
       const checkSpanish = (instance: About['instance']) => {
-        expect(instance.name).to.equal('Stream Live updated')
+        expect(instance.name).to.equal('PROFESSIONAL PHOTOGRAPHERS updated')
         expect(instance.shortDescription).to.equal('mi descripción corta')
         expect(instance.description).to.equal('mi súper descripción')
         expect(instance.terms).to.equal('mis súper condiciones')
@@ -832,7 +832,7 @@ describe('Test config', function () {
         })
 
         expect(res.headers['x-frame-options']).to.exist
-        expect(res.headers['x-powered-by']).to.equal('Stream Live')
+        expect(res.headers['x-powered-by']).to.equal('PROFESSIONAL PHOTOGRAPHERS')
       }
 
       await killallServers([ server ])
@@ -1244,7 +1244,7 @@ describe('Test config', function () {
       await server.config.updateExistingConfig({
         newConfig: {
           instance: {
-            name: 'Stream Live manifest',
+            name: 'PROFESSIONAL PHOTOGRAPHERS manifest',
             shortDescription: 'description manifest'
           }
         }
@@ -1258,7 +1258,7 @@ describe('Test config', function () {
         expectedStatus: HttpStatusCode.OK_200
       })
 
-      expect(body.name).to.equal('Stream Live manifest')
+      expect(body.name).to.equal('PROFESSIONAL PHOTOGRAPHERS manifest')
       expect(body.short_name).to.equal(body.name)
       expect(body.description).to.equal('description manifest')
 

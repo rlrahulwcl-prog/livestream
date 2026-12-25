@@ -1,4 +1,4 @@
-<h1 align="center">Stream Live</h1>
+<h1 align="center">PROFESSIONAL PHOTOGRAPHERS</h1>
 
 <p align="center">
 A self-hosted, federated video and live streaming platform, using P2P directly in the web browser.
@@ -10,21 +10,21 @@ A self-hosted, federated video and live streaming platform, using P2P directly i
   | <strong><a href="SECURITY.md">Report a vulnerability</a></strong>
 </p>
 
-> **Stream Live is a modified version of [PeerTube](https://github.com/Chocobozzz/PeerTube),**
+> **PROFESSIONAL PHOTOGRAPHERS is a modified version of [PeerTube](https://github.com/Chocobozzz/PeerTube),**
 > created by [Framasoft](https://framasoft.org) and the PeerTube contributors.
 > It has been modified by Scellent Team since December 2026.
-> Stream Live is not developed, endorsed or supported by Framasoft or the PeerTube project:
-> please report Stream Live issues to us, not to them.
+> PROFESSIONAL PHOTOGRAPHERS is not developed, endorsed or supported by Framasoft or the PeerTube project:
+> please report PROFESSIONAL PHOTOGRAPHERS issues to us, not to them.
 
 Introduction
 ----------------------------------------------------------------
 
-Stream Live is a free, decentralized and federated video platform, an alternative to platforms that centralize our data and attention.
-Upload videos, stream lives, and let viewers follow channels from Stream Live or from the Fediverse (Mastodon and others).
+PROFESSIONAL PHOTOGRAPHERS is a free, decentralized and federated video platform, an alternative to platforms that centralize our data and attention.
+Upload videos, stream lives, and let viewers follow channels from PROFESSIONAL PHOTOGRAPHERS or from the Fediverse (Mastodon and others).
 
-Stream Live is based on PeerTube `develop` as of December 2026 (version 9.0.1 and later fixes). Its changes are:
+PROFESSIONAL PHOTOGRAPHERS is based on PeerTube `develop` as of December 2026 (version 9.0.1 and later fixes). Its changes are:
 
-* Stream Live branding: name, logo and icons
+* PROFESSIONAL PHOTOGRAPHERS branding: name, logo and icons
 * Deployment from this repository with Docker (see [support/docker/production/README.md](support/docker/production/README.md))
 * Fixes ported from upstream PeerTube: see the commits marked `cherry picked from commit` in the history
 
@@ -39,7 +39,7 @@ Start livestreaming from your favorite client (RTMP), and even host permanent st
 
 ### Keep in touch with video creators
 
-Follow channels from Stream Live or really any other place: from the Fediverse (Mastodon, Pleroma, and plenty others), or with good ol' RSS.
+Follow channels from PROFESSIONAL PHOTOGRAPHERS or really any other place: from the Fediverse (Mastodon, Pleroma, and plenty others), or with good ol' RSS.
 
 ### An interface to call home
 
@@ -74,7 +74,7 @@ A manual (non Docker) installation is described in [support/doc/production.md](s
 :book: Documentation
 ----------------------------------------------------------------
 
-Stream Live works like PeerTube, so most of the [PeerTube documentation](https://docs.joinpeertube.org) applies:
+PROFESSIONAL PHOTOGRAPHERS works like PeerTube, so most of the [PeerTube documentation](https://docs.joinpeertube.org) applies:
 
 * [User documentation](https://docs.joinpeertube.org/use/setup-account)
 * [Admin documentation](https://docs.joinpeertube.org/admin/following-instances)

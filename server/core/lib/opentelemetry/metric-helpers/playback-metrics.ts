@@ -23,30 +23,30 @@ export class PlaybackMetrics {
 
   buildCounters () {
     this.errorsCounter = this.meter.createCounter('peertube_playback_errors_count', {
-      description: 'Errors collected from Stream Live player.'
+      description: 'Errors collected from PROFESSIONAL PHOTOGRAPHERS player.'
     })
 
     this.resolutionChangesCounter = this.meter.createCounter('peertube_playback_resolution_changes_count', {
-      description: 'Resolution changes collected from Stream Live player.'
+      description: 'Resolution changes collected from PROFESSIONAL PHOTOGRAPHERS player.'
     })
 
     this.bufferStalledCounter = this.meter.createCounter('peertube_playback_buffer_stalled_count', {
-      description: 'Number of times playback is stuck because buffer is running out of data, collected from Stream Live player.'
+      description: 'Number of times playback is stuck because buffer is running out of data, collected from PROFESSIONAL PHOTOGRAPHERS player.'
     })
 
     this.downloadedBytesHTTPCounter = this.meter.createCounter('peertube_playback_http_downloaded_bytes', {
-      description: 'Downloaded bytes with HTTP by Stream Live player.'
+      description: 'Downloaded bytes with HTTP by PROFESSIONAL PHOTOGRAPHERS player.'
     })
     this.downloadedBytesP2PCounter = this.meter.createCounter('peertube_playback_p2p_downloaded_bytes', {
-      description: 'Downloaded bytes with P2P by Stream Live player.'
+      description: 'Downloaded bytes with P2P by PROFESSIONAL PHOTOGRAPHERS player.'
     })
 
     this.uploadedBytesP2PCounter = this.meter.createCounter('peertube_playback_p2p_uploaded_bytes', {
-      description: 'Uploaded bytes with P2P by Stream Live player.'
+      description: 'Uploaded bytes with P2P by PROFESSIONAL PHOTOGRAPHERS player.'
     })
 
     this.meter.createObservableGauge('peertube_playback_p2p_peers', {
-      description: 'Total P2P peers connected to the Stream Live player.'
+      description: 'Total P2P peers connected to the PROFESSIONAL PHOTOGRAPHERS player.'
     }).addCallback(observableResult => {
       for (const gauge of this.peersP2PPeersGaugeBuffer) {
         observableResult.observe(gauge.value, gauge.attributes)

@@ -69,7 +69,7 @@ export const serverFilterHookObject = {
   'filter:api.video.post-import-url.accept.result': true,
   'filter:api.video.post-import-torrent.accept.result': true,
   'filter:api.video.update-file.accept.result': true,
-  // Stream Live >= 6.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 6.1
   'filter:api.video.user-import.accept.result': true,
   // Filter the result of the accept comment (thread or reply) functions
   // If the functions return false then the user cannot post its comment
@@ -81,9 +81,9 @@ export const serverFilterHookObject = {
   'filter:api.video.import-url.video-attribute.result': true,
   'filter:api.video.import-torrent.video-attribute.result': true,
   'filter:api.video.live.video-attribute.result': true,
-  // Stream Live >= 6.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 6.1
   'filter:api.video.user-import.video-attribute.result': true,
-  // Stream Live >= 9.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.0
   'filter:api.video.duplicate.video-attribute.result': true,
 
   // Filter params/result used to list threads of a specific video
@@ -97,7 +97,7 @@ export const serverFilterHookObject = {
   'filter:api.video-thread-comments.list.result': true,
 
   // Filter params/result used to list replies of a specific comment
-  // Stream Live >= 8.3
+  // PROFESSIONAL PHOTOGRAPHERS >= 8.3
   'filter:api.video-comment-replies.list.params': true,
   'filter:api.video-comment-replies.list.result': true,
 
@@ -105,7 +105,7 @@ export const serverFilterHookObject = {
   'filter:api.server.stats.get.result': true,
 
   // Filter the instance about information (with values translated in the requested language)
-  // Stream Live >= 9.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.0
   'filter:api.config.about.get.result': true,
 
   // Filter result used to check if we need to auto blacklist a video
@@ -114,18 +114,18 @@ export const serverFilterHookObject = {
 
   // Filter result used to check if we need to release a video blocked by the instance auto blacklist policy
   // when its ownership (or the ownership of its channel) changes
-  // Stream Live >= 9.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.0
   'filter:video.ownership-change.release-auto-blacklist.result': true,
 
   // Filter result used to check if a user can register on the instance
   'filter:api.user.signup.allowed.result': true,
 
   // Filter result used to check if signup requires approval on the instance
-  // Stream Live >= 8.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 8.2
   'filter:api.user.signup.requires-approval.result': true,
 
   // Filter result used to check if a user can send a registration request on the instance
-  // Stream Live >= 5.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.1
   'filter:api.user.request-signup.allowed.result': true,
 
   // Filter result used to check if video/torrent download is allowed
@@ -137,7 +137,7 @@ export const serverFilterHookObject = {
   'filter:html.embed.video.allowed.result': true,
   'filter:html.embed.video-playlist.allowed.result': true,
 
-  // Stream Live >= 5.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.2
   'filter:html.client.json-ld.result': true,
 
   'filter:job-queue.process.params': true,
@@ -149,7 +149,7 @@ export const serverFilterHookObject = {
   // Filter the transcriber used to generate the video subtitles (automatic or on demand transcription)
   // A plugin can return its own transcriber (to use an external or self-hosted ASR service)
   // Not used when transcription is processed by remote runners
-  // Stream Live >= 9.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.0
   'filter:transcription.transcriber.result': true,
 
   'filter:activity-pub.remote-video-comment.create.accept.result': true,
@@ -161,42 +161,42 @@ export const serverFilterHookObject = {
   'filter:activity-pub.video.json-ld.build.result': true,
 
   // Filter result to allow custom XMLNS definitions in podcast RSS feeds
-  // Stream Live >= 5.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.2
   'filter:feed.podcast.rss.create-custom-xmlns.result': true,
 
   // Filter result to allow custom tags in podcast RSS feeds
-  // Stream Live >= 5.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.2
   'filter:feed.podcast.channel.create-custom-tags.result': true,
-  // Stream Live >= 8.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 8.2
   'filter:feed.podcast.video-playlist.create-custom-tags.result': true,
-  // Stream Live >= 5.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.2
   'filter:feed.podcast.video.create-custom-tags.result': true,
-  // Stream Live >= 6.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 6.1
   'filter:api.user.me.get.result': true,
 
-  // Stream Live >= 7.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 7.1
   'filter:oauth.password-grant.get-user.params': true,
   'filter:api.email-verification.ask-send-verify-email.body': true,
   'filter:api.users.ask-reset-password.body': true,
 
-  // Stream Live >= 7.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 7.2
   'filter:email.subject.result': true,
   'filter:email.template-path.result': true,
 
   // Filter notifications enabled state
-  // Stream Live >= 8.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 8.2
   'filter:notifier.notification.enabled.result': true,
 
-  // Stream Live >= 8.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 8.1
   'filter:feed.videos.list.result': true,
 
-  // Stream Live >= 9.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.0
   'filter:api.account.get.result': true,
 
-  // Stream Live >= 9.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.0
   'filter:sitemap.pages.list.result': true,
 
-  // Stream Live >= 9.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.1
   'filter:email.message.result': true
 }
 
@@ -217,7 +217,7 @@ export const serverActionHookObject = {
   'action:api.video.deleted': true,
   // Fired when a local video is uploaded
   'action:api.video.uploaded': true,
-  // Fired when a local video is duplicated (Stream Live >= 9.0)
+  // Fired when a local video is duplicated (PROFESSIONAL PHOTOGRAPHERS >= 9.0)
   // The duplicate is created without files: they are copied by a job
   'action:api.video.duplicated': true,
   // Fired when a local video is viewed
@@ -229,7 +229,7 @@ export const serverActionHookObject = {
   // Fired when a video channel is created
   'action:api.video-channel.created': true,
   // Fired when a video channel is updated
-  // Also fired when its avatar or banner is updated or deleted (Stream Live >= 9.1)
+  // Also fired when its avatar or banner is updated or deleted (PROFESSIONAL PHOTOGRAPHERS >= 9.1)
   'action:api.video-channel.updated': true,
   // Fired when a video channel is deleted
   'action:api.video-channel.deleted': true,
@@ -237,11 +237,11 @@ export const serverActionHookObject = {
   // Fired when a live video is created
   'action:api.live-video.created': true,
   // Fired when a live video starts or ends
-  // Stream Live >= 5.2
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.2
   'action:live.video.state.updated': true,
   // Fired when a local live segment (`.ts` file) is complete and stored on the local filesystem, for each live playlist
-  // The segment file is removed by Stream Live when it leaves the live playlist window, so process it (or copy it) quickly
-  // Stream Live >= 9.0
+  // The segment file is removed by PROFESSIONAL PHOTOGRAPHERS when it leaves the live playlist window, so process it (or copy it) quickly
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.0
   'action:live.video.segment.created': true,
 
   // Fired when a thread is created
@@ -263,7 +263,7 @@ export const serverActionHookObject = {
   // Fired when a user registered on the instance
   'action:api.user.registered': true,
   // Fired when a user requested registration on the instance
-  // Stream Live >= 5.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.1
   'action:api.user.requested-registration': true,
   // Fired when an admin/moderator created a user
   'action:api.user.created': true,
@@ -272,7 +272,7 @@ export const serverActionHookObject = {
   // Fired when a user is updated by an admin/moderator
   'action:api.user.updated': true,
 
-  // Stream Live >= 9.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.1
   'action:api.account.updated': true,
 
   // Fired when a user got a new oauth2 token
@@ -285,7 +285,7 @@ export const serverActionHookObject = {
   'action:activity-pub.remote-video.created': true,
   'action:activity-pub.remote-video.updated': true,
 
-  // Stream Live >= 9.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.1
   'action:activity-pub.remote-account.created': true,
   'action:activity-pub.remote-account.updated': true,
   'action:activity-pub.remote-video-channel.created': true,

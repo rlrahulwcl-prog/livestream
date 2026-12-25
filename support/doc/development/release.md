@@ -1,6 +1,6 @@
 # Release
 
-## Stream Live
+## PROFESSIONAL PHOTOGRAPHERS
 
  * Fix remaining important bugs
  * Ensure French translation is 100% (for the screens in the JoinPeerTube blog post)
@@ -28,7 +28,7 @@ NODE_APP_INSTANCE=6 NODE_ENV=test node dist/server --benchmark-startup
 
 ## @peertube/embed-api
 
-At the root of Stream Live:
+At the root of PROFESSIONAL PHOTOGRAPHERS:
 
 ```
 cd client/src/standalone/embed-player-api

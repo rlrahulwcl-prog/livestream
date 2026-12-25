@@ -453,7 +453,7 @@ export class AbuseModel extends SequelizeModel<AbuseModel> {
       `AVG(EXTRACT(EPOCH FROM ("processedAt" - "createdAt") * 1000)) ` +
       `FILTER (WHERE "processedAt" IS NOT NULL AND "createdAt" > CURRENT_DATE - INTERVAL '3 months')` +
       `AS "avgResponseTime", ` +
-      // "processedAt" has been introduced in Stream Live 6.1 so also check the abuse state to check processed abuses
+      // "processedAt" has been introduced in PROFESSIONAL PHOTOGRAPHERS 6.1 so also check the abuse state to check processed abuses
       `COUNT(*) FILTER (WHERE "processedAt" IS NOT NULL OR "state" != ${AbuseState.PENDING}) AS "processedAbuses", ` +
       `COUNT(*) AS "totalAbuses" ` +
       `FROM "abuse"`

@@ -490,17 +490,19 @@ export class VideoService {
       action: $localize`Force transcoding`,
 
       singleVideoMessage: name =>
-        $localize`Stream Live considers video "${name}" is already being transcoded.` +
-        $localize` If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcoding on this video.` +
+        $localize`PROFESSIONAL PHOTOGRAPHERS considers video "${name}" is already being transcoded.` +
+        // eslint-disable-next-line max-len
+        $localize` If you think PROFESSIONAL PHOTOGRAPHERS is wrong (video in broken state after a crash etc.), you can force transcoding on this video.` +
         $localize` Do you still want to run transcoding?`,
 
       multipleVideosMessage: count =>
         formatICU(
-          $localize`Stream Live considers {count, plural, =1 {1 video is} other {{count} videos are}} already being transcoded.`,
+          // eslint-disable-next-line max-len
+          $localize`PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {{count} videos are}} already being transcoded.`,
           { count }
         ) +
         // eslint-disable-next-line max-len
-        $localize` If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.` +
+        $localize` If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.` +
         $localize` Otherwise they will be skipped. Do you want to force transcoding?`
     })
   }

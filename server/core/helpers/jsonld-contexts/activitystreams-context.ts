@@ -1,5 +1,5 @@
 // Vendored copy of https://www.w3.org/ns/activitystreams, fetched 2026-09-22.
-// Kept offline/pinned so Stream Live's JSON-LD document loader never has to perform
+// Kept offline/pinned so PROFESSIONAL PHOTOGRAPHERS's JSON-LD document loader never has to perform
 // a live fetch for this context (see ../custom-jsonld-signature.ts).
 export const ACTIVITY_STREAMS_CONTEXT = {
   '@context': {

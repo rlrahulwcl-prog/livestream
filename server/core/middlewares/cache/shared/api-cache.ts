@@ -84,7 +84,7 @@ export class ApiCache {
   }
 
   // Every process of the platform must build the same key so they share their cached responses
-  // The version changes the entries of the previous Stream Live release, which may have serialized them differently
+  // The version changes the entries of the previous PROFESSIONAL PHOTOGRAPHERS release, which may have serialized them differently
   private getCacheKey (req: express.Request) {
     return this.getKeyPrefix() + 'response-' + req.originalUrl
   }

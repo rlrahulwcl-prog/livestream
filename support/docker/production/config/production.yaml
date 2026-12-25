@@ -1,4 +1,4 @@
-# Check config/production.yaml.example in Stream Live repository for more details/available configuration
+# Check config/production.yaml.example in PROFESSIONAL PHOTOGRAPHERS repository for more details/available configuration
 
 listen:
   hostname: '0.0.0.0'

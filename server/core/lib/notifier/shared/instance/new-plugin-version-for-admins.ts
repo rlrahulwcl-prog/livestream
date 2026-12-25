@@ -18,7 +18,7 @@ export class NewPluginVersionForAdmins extends AbstractNotification<MPlugin> {
   }
 
   log () {
-    logger.info('Notifying %s admins of new Stream Live version %s.', this.admins.length, this.payload.latestVersion)
+    logger.info('Notifying %s admins of new PROFESSIONAL PHOTOGRAPHERS version %s.', this.admins.length, this.payload.latestVersion)
   }
 
   getSetting (user: MUserWithNotificationSetting) {

@@ -26,7 +26,7 @@ RUN if [ "${ALREADY_BUILT}" = 0 ]; then \
 FROM node:22-trixie-slim
 
 # Install dependencies
-# pnpm, build-essential and git are kept at runtime: Stream Live installs plugins
+# pnpm, build-essential and git are kept at runtime: PROFESSIONAL PHOTOGRAPHERS installs plugins
 # with pnpm, and some plugins need to compile native modules or fetch git dependencies
 # python3-pip is used to install the local transcription engine
 RUN apt update \
@@ -49,7 +49,7 @@ ENV DEFAULT_PEERTUBE_GID=999
 RUN groupadd -r -g ${PEERTUBE_GID:-${DEFAULT_PEERTUBE_GID}} peertube \
     && useradd -r -u ${PEERTUBE_UID:-${DEFAULT_PEERTUBE_UID}} -g peertube -m peertube
 
-# Install Stream Live
+# Install PROFESSIONAL PHOTOGRAPHERS
 COPY --from=build --chown=peertube:peertube /app /app
 WORKDIR /app
 

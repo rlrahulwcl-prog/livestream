@@ -4,7 +4,7 @@ import { CONFIG } from './config.js'
 import { getPrimaryProcessStorage } from './config/shared-config.js'
 
 /**
- * Two Stream Live processes must never share a storage directory because of potential conflicts (tmp is cleaned at every boot...)
+ * Two PROFESSIONAL PHOTOGRAPHERS processes must never share a storage directory because of potential conflicts (tmp is cleaned at every boot...)
  * Secondary processes never use the files of the primary process on the file system: they must be in object storage
  */
 

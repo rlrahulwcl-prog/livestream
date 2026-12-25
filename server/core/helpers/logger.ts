@@ -118,7 +118,7 @@ function buildWinstonLogger () {
 
   return createWinstonLogger({
     level: process.env.LOGGER_LEVEL ?? CONFIG.LOG.LEVEL,
-    // Only used by direct winston consumers; the Stream Live logger injects trace context itself
+    // Only used by direct winston consumers; the PROFESSIONAL PHOTOGRAPHERS logger injects trace context itself
     defaultMeta: tracingEnabled
       ? {
         get traceId () {
@@ -202,7 +202,7 @@ function appendTags (existing: LoggerTag[], tags: LoggerTag[]): LoggerTag[] {
 }
 
 // ---------------------------------------------------------------------------
-// Stream Live logger: a winston wrapper that automatically injects tags
+// PROFESSIONAL PHOTOGRAPHERS logger: a winston wrapper that automatically injects tags
 // ---------------------------------------------------------------------------
 
 export type LoggerLevel = 'error' | 'warn' | 'info' | 'debug' | 'verbose'

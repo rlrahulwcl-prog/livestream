@@ -269,7 +269,7 @@ function downloadGeneratedVideoFile (req: express.Request, res: express.Response
       return res.fail({
         status: HttpStatusCode.BAD_REQUEST_400,
         // In theory we could, but ffmpeg-fluent doesn't support multiple input streams so prefer to reject this specific use case
-        message: `Cannot generate a container with multiple video/audio files. Stream Live supports a maximum of 1 audio and 1 video file`
+        message: `Cannot generate a container with multiple video/audio files. PROFESSIONAL PHOTOGRAPHERS supports a maximum of 1 audio and 1 video file`
       })
     }
 

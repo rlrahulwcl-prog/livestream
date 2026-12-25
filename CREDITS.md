@@ -965,8 +965,8 @@
 
 # Logo
 
- * Stream Live logo and icons: Scellent Team
- * PeerTube logo (used by the PeerTube project, not shipped in Stream Live): originally created by Bennett Purdy and adapted by La Coopérative des Internets under CC BY-SA 4.0
+ * PROFESSIONAL PHOTOGRAPHERS logo and icons: Scellent Team
+ * PeerTube logo (used by the PeerTube project, not shipped in PROFESSIONAL PHOTOGRAPHERS): originally created by Bennett Purdy and adapted by La Coopérative des Internets under CC BY-SA 4.0
 
 
 # Data

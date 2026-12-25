@@ -11,7 +11,7 @@ import { inspect } from 'util'
 import * as winston from 'winston'
 
 const program = createCommand()
-  .description('Parse Stream Live log files and display them in a human readable format')
+  .description('Parse PROFESSIONAL PHOTOGRAPHERS log files and display them in a human readable format')
   .option('-l, --level <level>', 'Level log (debug/info/warn/error)')
   .option('-f, --files <file...>', 'Files to parse. If not provided, the script will parse the latest log file from config)')
   .option('-t, --tags <tags...>', 'Display only lines with these tags')
@@ -137,7 +137,7 @@ async function getNewestFile (files: string[], basePath: string) {
 async function getFiles () {
   if (options.files) return options.files
 
-  // Hidden files are not logs: Stream Live marks the directories it owns with one
+  // Hidden files are not logs: PROFESSIONAL PHOTOGRAPHERS marks the directories it owns with one
   const logFiles = await readdirNonHidden(CONFIG.STORAGE.LOG_DIR)
 
   const filename = await getNewestFile(logFiles, CONFIG.STORAGE.LOG_DIR)

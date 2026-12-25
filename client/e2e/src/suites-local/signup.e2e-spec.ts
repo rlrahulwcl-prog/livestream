@@ -19,7 +19,7 @@ const ANDROID_USER_AGENT = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit
 const IPHONE_USER_AGENT = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) ' +
   'Version/18.0 Mobile/15E148 Safari/604.1'
 
-// Simulate a signup from the Stream Live mobile app
+// Simulate a signup from the PROFESSIONAL PHOTOGRAPHERS mobile app
 async function registerFromApp (options: {
   username: string
   password: string

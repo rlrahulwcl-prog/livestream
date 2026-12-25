@@ -33,7 +33,7 @@ export async function listAvailablePluginsFromIndex (options: PeertubePluginInde
   try {
     const { body } = await doJSONRequest<any>(uri, { searchParams, preventSSRF: false })
 
-    logger.debug('Got result from Stream Live index.', { body })
+    logger.debug('Got result from PROFESSIONAL PHOTOGRAPHERS index.', { body })
 
     addInstanceInformation(body)
 

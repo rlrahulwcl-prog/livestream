@@ -639,9 +639,9 @@
           <context context-type="linenumber">180</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8308117862908728563" datatype="html" xml:space="preserve">
-        <source>A <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>new version<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> of Stream Live is available: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target state="translated"><x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>新版本<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>的 Stream Live 已可使用：<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
+      <trans-unit id="6464598916829238579" datatype="html" xml:space="preserve">
+        <source>A <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>new version<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> of PROFESSIONAL PHOTOGRAPHERS is available: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <target state="translated"><x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>新版本<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>的 PROFESSIONAL PHOTOGRAPHERS 已可使用：<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-notifications/user-notification-content.component.html</context>
           <context context-type="linenumber">188</context>
@@ -883,14 +883,14 @@
           <context context-type="linenumber">149</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8467218786473750867" datatype="html" xml:space="preserve">
-        <source>Stream Live considers video "<x id="PH" equiv-text="video.name"/>" is already being transcoded.</source>
-        <target state="translated">Stream Live 認為影片「<x id="PH" equiv-text="video.name"/>」已轉換編碼。</target>
+      <trans-unit id="5010120421620446214" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="video.name"/>" is already being transcoded.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 認為影片「<x id="PH" equiv-text="video.name"/>」已轉換編碼。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context><context context-type="linenumber">493</context></context-group></trans-unit>
-      <trans-unit id="1063815715727239522" datatype="html">
-        <source>If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcoding on this video.</source>
-        <target state="translated">若您認為 Stream Live 是錯的（當機後影片處於損毀狀態等），您可以強制對該影片進行轉換編碼。</target>
+      <trans-unit id="3766048014657846285" datatype="html">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (video in broken state after a crash etc.), you can force transcoding on this video.</source>
+        <target state="translated">若您認為 PROFESSIONAL PHOTOGRAPHERS 是錯的（當機後影片處於損毀狀態等），您可以強制對該影片進行轉換編碼。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">494</context>
@@ -904,17 +904,17 @@
           <context context-type="linenumber">495</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1369082046947133270" datatype="html">
-        <source>Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</source>
-        <target state="translated">Stream Live 認為 {count, plural, =1 {1 部影片} other {<x id="count"/> 部影片}}正在轉換編碼。</target>
+      <trans-unit id="175865653073932517" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 認為 {count, plural, =1 {1 部影片} other {<x id="count"/> 部影片}}正在轉換編碼。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">499</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2020353797079933462" datatype="html">
-        <source>If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</source>
-        <target state="translated">若您認為 Stream Live 出現了問題（例如系統當機後影片無法正常播放等），您可以對這些影片強制進行轉換編碼。</target>
+      <trans-unit id="4908898443458124199" datatype="html">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</source>
+        <target state="translated">若您認為 PROFESSIONAL PHOTOGRAPHERS 出現了問題（例如系統當機後影片無法正常播放等），您可以對這些影片強制進行轉換編碼。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">502</context>
@@ -2470,9 +2470,9 @@
           <context context-type="linenumber">5</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4903480226952037563" datatype="html">
-        <source>Stream Live version</source>
-        <target state="translated">Stream Live 版本</target>
+      <trans-unit id="7197670829107959305" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS version</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 版本</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-instance/instance-features-table.component.html</context>
           <context context-type="linenumber">8</context>
@@ -2882,9 +2882,9 @@
         <target state="translated">若您想要發佈影片，<x id="START_LINK" ctype="x-a" equiv-text="&lt;a routerLink=&quot;/about/contact&quot;&gt;"/>請聯絡我們<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+about/about-instance/instance-stat-rules.component.html</context><context context-type="linenumber">202</context></context-group></trans-unit>
-      <trans-unit id="1985674775172177775" datatype="html" xml:space="preserve">
-        <source>This platform is powered by Stream Live</source>
-        <target state="translated">此平台基於 Stream Live</target>
+      <trans-unit id="6437894232663928124" datatype="html" xml:space="preserve">
+        <source>This platform is powered by PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">此平台基於 PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">3,4</context>
@@ -3165,16 +3165,16 @@
         </context-group>
       </trans-unit>
       <trans-unit id="1858884436955424856" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> allows registration. However, be careful to check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> before creating an account. You may also search for another Stream Live platform to match your exact needs at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> 允許註冊。不過，在您建立帳號前，請小心檢查<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>條款<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>條款<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。您也可以搜尋其他確切符合您需求的 Stream Live 平台：<x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。 </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> allows registration. However, be careful to check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> before creating an account. You may also search for another PROFESSIONAL PHOTOGRAPHERS platform to match your exact needs at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> 允許註冊。不過，在您建立帳號前，請小心檢查<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>條款<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>條款<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。您也可以搜尋其他確切符合您需求的 PROFESSIONAL PHOTOGRAPHERS 平台：<x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">22</context>
         </context-group>
       </trans-unit>
       <trans-unit id="2504042963227687566" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> doesn't allow for user registration. You may check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> for more details or find a Stream Live platform that gives you the possibility to sign up for an account and upload your videos there. Find yours among multiple platforms at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> 不允許使用者註冊。您可以看看<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>條款<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>條款<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>以取得更多資訊，或是尋找其他 Stream Live 平台，讓您可以註冊帳號並上傳您的影片。可在多個平台中尋找適合您的：<x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。 </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> doesn't allow for user registration. You may check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> for more details or find a PROFESSIONAL PHOTOGRAPHERS platform that gives you the possibility to sign up for an account and upload your videos there. Find yours among multiple platforms at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> 不允許使用者註冊。您可以看看<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>條款<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>條款<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>以取得更多資訊，或是尋找其他 PROFESSIONAL PHOTOGRAPHERS 平台，讓您可以註冊帳號並上傳您的影片。可在多個平台中尋找適合您的：<x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">27</context>
@@ -3280,9 +3280,9 @@
           <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1750347421815241535">
-        <source>We are sorry, you cannot recover your password because your instance administrator did not configure the Stream Live email system.</source>
-        <target>我們很抱歉，您無法復原您的密碼，因為您的站臺管理員並未設定 Stream Live 電子郵件系統。</target>
+      <trans-unit id="2488243342574486333">
+        <source>We are sorry, you cannot recover your password because your instance administrator did not configure the PROFESSIONAL PHOTOGRAPHERS email system.</source>
+        <target>我們很抱歉，您無法復原您的密碼，因為您的站臺管理員並未設定 PROFESSIONAL PHOTOGRAPHERS 電子郵件系統。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">149</context>
@@ -3536,8 +3536,8 @@ The link will expire within 1 hour.</source>
         </context-group>
       </trans-unit>
       <trans-unit id="6856641070250733569" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> has been created using <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, a video creation platform developed by Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> is a French non-profit organization that offers alternatives to Big Tech's digital tools </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> 是使用 <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> 建立，這是 Framasoft 開發的影片創作平台。<x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> 是法國的非營利組織，致力於提供替代大型科技公司數位工具的解決方案 </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> has been created using <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, a video creation platform developed by Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> is a French non-profit organization that offers alternatives to Big Tech's digital tools </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> 是使用 <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> 建立，這是 Framasoft 開發的影片創作平台。<x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> 是法國的非營利組織，致力於提供替代大型科技公司數位工具的解決方案 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/+register/steps/register-step-about.component.html</context>
           <context context-type="linenumber">50,53</context>
@@ -3747,9 +3747,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">87</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="673569956787280628" datatype="html" xml:space="preserve">
-        <source>If you confirm, Stream Live will:</source>
-        <target state="translated">若您確認，Stream Live 將會：</target>
+      <trans-unit id="8043142894202102782" datatype="html" xml:space="preserve">
+        <source>If you confirm, PROFESSIONAL PHOTOGRAPHERS will:</source>
+        <target state="translated">若您確認，PROFESSIONAL PHOTOGRAPHERS 將會：</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-preview.component.html</context>
           <context context-type="linenumber">15,17</context>
@@ -3787,9 +3787,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">91</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="592716194447645697" datatype="html" xml:space="preserve">
-        <source>Welcome to Stream Live</source>
-        <target state="translated">歡迎使用 Stream Live</target>
+      <trans-unit id="7791526785312893384" datatype="html" xml:space="preserve">
+        <source>Welcome to PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">歡迎使用 PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-welcome.component.html</context>
           <context context-type="linenumber">7,9</context>
@@ -3843,33 +3843,33 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">24</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3423329085638006436" datatype="html" xml:space="preserve">
-        <source>Official Stream Live website:</source>
-        <target state="translated">官方 Stream Live 網站：</target>
+      <trans-unit id="5479605631030769504" datatype="html" xml:space="preserve">
+        <source>Official PROFESSIONAL PHOTOGRAPHERS website:</source>
+        <target state="translated">官方 PROFESSIONAL PHOTOGRAPHERS 網站：</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">28,30</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6400421085710367037" datatype="html" xml:space="preserve">
-        <source>Blog post, get help or discover Stream Live</source>
-        <target state="translated">部落格文章，取得協助或探索 Stream Live</target>
+      <trans-unit id="6751025181564500962" datatype="html" xml:space="preserve">
+        <source>Blog post, get help or discover PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">部落格文章，取得協助或探索 PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">30,31</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="457329833123739051" datatype="html" xml:space="preserve">
-        <source>Public Stream Live index:</source>
-        <target state="translated">公開 Stream Live 索引：</target>
+      <trans-unit id="6792994219857629098" datatype="html" xml:space="preserve">
+        <source>Public PROFESSIONAL PHOTOGRAPHERS index:</source>
+        <target state="translated">公開 PROFESSIONAL PHOTOGRAPHERS 索引：</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">34,36</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5355857533356904741" datatype="html" xml:space="preserve">
-        <source>Put your platform on the official Stream Live public index</source>
-        <target state="translated">將您的平台放在官方 Stream Live 公共索引上</target>
+      <trans-unit id="6115680322928364118" datatype="html" xml:space="preserve">
+        <source>Put your platform on the official PROFESSIONAL PHOTOGRAPHERS public index</source>
+        <target state="translated">將您的平台放在官方 PROFESSIONAL PHOTOGRAPHERS 公共索引上</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">36,37</context>
@@ -4391,9 +4391,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">34</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2851647998859415478" datatype="html" xml:space="preserve">
-        <source>Platform powered by <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
-        <target state="translated">此平台基於 <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
+      <trans-unit id="5019680046493376572" datatype="html" xml:space="preserve">
+        <source>Platform powered by <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
+        <target state="translated">此平台基於 <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/menu/menu.component.html</context>
           <context context-type="linenumber">108</context>
@@ -4551,9 +4551,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">355</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5387954650417833779" datatype="html">
-        <source>⚠️ If enabled, we recommend to use <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to prevent private URL access from your Stream Live server</source>
-        <target state="translated">⚠️ 若啟用，我們建議使用 <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>HTTP 代理伺服器<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>以避免來自您 Stream Live 伺服器的私人 URL 存取</target>
+      <trans-unit id="5949845813414996588" datatype="html">
+        <source>⚠️ If enabled, we recommend to use <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to prevent private URL access from your PROFESSIONAL PHOTOGRAPHERS server</source>
+        <target state="translated">⚠️ 若啟用，我們建議使用 <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>HTTP 代理伺服器<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>以避免來自您 PROFESSIONAL PHOTOGRAPHERS 伺服器的私人 URL 存取</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context>
           <context context-type="linenumber">359</context>
@@ -5280,9 +5280,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">181</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1234260332915254411" datatype="html">
-        <source>Stream Live instance host</source>
-        <target state="translated">Stream Live 站台主機</target>
+      <trans-unit id="102230108471280252" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS instance host</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 站台主機</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+search/search-filters.component.html</context>
           <context context-type="linenumber">191</context>
@@ -5606,9 +5606,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">62</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2096267508110459899" datatype="html" xml:space="preserve">
-        <source><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatible<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> that also supports <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>custom Stream Live HTML tags<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>相容於 Markdown<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>，也支援<x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>自訂 Stream Live HTML 標籤<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。 </target>
+      <trans-unit id="5327985614257019464" datatype="html" xml:space="preserve">
+        <source><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatible<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> that also supports <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>custom PROFESSIONAL PHOTOGRAPHERS HTML tags<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>相容於 Markdown<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>，也支援<x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>自訂 PROFESSIONAL PHOTOGRAPHERS HTML 標籤<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-custom-markup/custom-markup-help.component.html</context>
           <context context-type="linenumber">2,3</context>
@@ -6208,9 +6208,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">8</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="674735790904265013" datatype="html" xml:space="preserve">
-        <source>Chapters can also be set in the video description. Check the format <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>in the Stream Live documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
-        <target state="translated">影片說明中也可以設定章節。請<x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>在 Stream Live 的文件中<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>檢視其格式</target>
+      <trans-unit id="8203979184819754927" datatype="html" xml:space="preserve">
+        <source>Chapters can also be set in the video description. Check the format <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>in the PROFESSIONAL PHOTOGRAPHERS documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
+        <target state="translated">影片說明中也可以設定章節。請<x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>在 PROFESSIONAL PHOTOGRAPHERS 的文件中<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>檢視其格式</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+videos-publish-manage/shared-manage/chapters/video-chapters.component.html</context>
           <context context-type="linenumber">14</context>
@@ -8128,7 +8128,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="8597081746599886768" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; any user &lt;strong&gt;to register&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;允許&lt;/strong&gt;任何使用者&lt;strong&gt;註冊&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">168</context>
@@ -8137,7 +8137,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="801162573289021003" datatype="html" xml:space="preserve">
         <source>Allow users to &lt;strong&gt;apply for registration&lt;/strong&gt; on your platform</source>
         <target state="translated">允許使用者在您的平台上&lt;strong&gt;申請註冊&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">178</context>
@@ -8146,7 +8146,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="7806027071187877900" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Disable&lt;/strong&gt; user &lt;strong&gt;registration&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;停用&lt;/strong&gt;使用者&lt;strong&gt;註冊&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">188</context>
@@ -8155,7 +8155,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="3048784583227512257" datatype="html" xml:space="preserve">
         <source>Require &lt;strong&gt;moderator approval&lt;/strong&gt; for videos published by your community</source>
         <target state="translated">您的社群所發佈的影片必須經過&lt;strong&gt;管理員核准&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">199</context>
@@ -8164,7 +8164,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="5342918468732313132" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; new users &lt;strong&gt;from uploading videos&lt;/strong&gt; (can be changed by moderators)</source>
         <target state="translated">&lt;strong&gt;防止&lt;/strong&gt;新使用者&lt;strong&gt;上傳影片&lt;/strong&gt;（可被管理員變更）</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">226</context>
@@ -8173,7 +8173,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="8937536900458817451" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Not limit the amount of videos&lt;/strong&gt; new users can upload</source>
         <target state="translated">&lt;strong&gt;不限制&lt;/strong&gt;新使用者可以上傳的影片數量</target>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">230</context>
@@ -8182,7 +8182,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="6750683208657917557" datatype="html" xml:space="preserve">
         <source>Set &lt;strong&gt;video quota to <x id="PH" equiv-text="getBytes(this.videoQuota, 0)"/>&lt;/strong&gt; for new users (can be changed by moderators)</source>
         <target state="translated">設定新使用者的&lt;strong&gt;影片配額<x id="PH" equiv-text="getBytes(this.videoQuota, 0)"/>&lt;/strong&gt;（可被管理員變更）</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">234</context>
@@ -8191,7 +8191,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="5663976721315204489" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to import and synchronize&lt;/strong&gt; videos from remote platforms (YouTube, Vimeo...)</source>
         <target state="translated">&lt;strong&gt;允許&lt;/strong&gt;您的使用者從遠端平台（YouTube、Vimeo 等）&lt;strong&gt;匯入與同步&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">260</context>
@@ -8200,7 +8200,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="4936759942517379026" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; your users &lt;strong&gt;from importing videos&lt;/strong&gt; from remote platforms</source>
         <target state="translated">&lt;strong&gt;防止&lt;/strong&gt;您的使用者從遠端平台&lt;strong&gt;匯入影片&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">265</context>
@@ -8209,7 +8209,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="7110073515390971316" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to stream lives&lt;/strong&gt; and chat with their viewers using the &lt;strong&gt;Livechat&lt;/strong&gt; plugin</source>
         <target state="translated">&lt;strong&gt;允許&lt;/strong&gt;您的使用者使用 &lt;strong&gt;Livechat&lt;/strong&gt; 外掛程式&lt;strong&gt;串流直播&lt;/strong&gt;並與觀眾聊天</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">284</context>
@@ -8218,7 +8218,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="3769529336397241157" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; your users from running &lt;strong&gt;live streams&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;防止&lt;/strong&gt;您的使用者執行&lt;strong&gt;直播串流&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">288</context>
@@ -8227,7 +8227,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="3112814596265051794" datatype="html" xml:space="preserve">
         <source>Set the &lt;strong&gt;default video privacy&lt;/strong&gt; to &lt;strong&gt;Internal&lt;/strong&gt;</source>
         <target state="translated">設定&lt;strong&gt;預設影片隱私&lt;/strong&gt;為&lt;strong&gt;內部&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">306</context>
@@ -8236,7 +8236,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="4274451041982561878" datatype="html" xml:space="preserve">
         <source>Set the &lt;strong&gt;default video privacy&lt;/strong&gt; to &lt;strong&gt;Public&lt;/strong&gt;</source>
         <target state="translated">設定&lt;strong&gt;預設影片隱私&lt;/strong&gt;為&lt;strong&gt;公開&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">310</context>
@@ -8245,7 +8245,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="8003967585929454038" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Require approval&lt;/strong&gt; by default of new video comment</source>
         <target state="translated">預設要求新影片留言&lt;strong&gt;必須獲得核准&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">326</context>
@@ -8258,12 +8258,12 @@ The link will expire within 1 hour.</source>
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">341</context>
         </context-group>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       </trans-unit>
       <trans-unit id="4418462159149044975" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Enable P2P streaming&lt;/strong&gt; by default for anonymous and new users</source>
         <target state="translated">預設為匿名與新使用者&lt;strong&gt;啟用 P2P 串流&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">363</context>
@@ -8272,7 +8272,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="168249800849144901" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Disable P2P streaming&lt;/strong&gt; by default for anonymous and new users</source>
         <target state="translated">預設為匿名與新使用者&lt;strong&gt;停用 P2P 串流&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">367</context>
@@ -8281,7 +8281,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="3562838477245844067" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; external platforms/users to &lt;strong&gt;subscribe&lt;/strong&gt; to your content</source>
         <target state="translated">&lt;strong&gt;允許&lt;/strong&gt;外部平台/使用者&lt;strong&gt;訂閱&lt;/strong&gt;您的內容</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">389</context>
@@ -8290,7 +8290,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="3834301287198491897" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; external platforms/users to &lt;strong&gt;subscribe to your content&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;防止&lt;/strong&gt;外部平台/使用者&lt;strong&gt;訂閱您的內容&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">394</context>
@@ -8299,7 +8299,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="2421351872465897229" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Save a copy&lt;/strong&gt; of the uploaded video file</source>
         <target state="translated">&lt;strong&gt;儲存&lt;/strong&gt;已上傳影片檔的副本</target>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">411</context>
@@ -8308,7 +8308,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="3196732949948954586" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to replace a video&lt;/strong&gt; that has already been published</source>
         <target state="translated">&lt;strong&gt;允許&lt;/strong&gt;您的使用者&lt;strong&gt;取代&lt;/strong&gt;已發佈的影片</target>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">429</context>
@@ -8317,7 +8317,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="1216660260185422329" datatype="html" xml:space="preserve">
         <source>Set &lt;a href="https://sepiasearch.org" target="_blank"&gt;SepiaSearch&lt;/a&gt; as &lt;strong&gt;default search engine&lt;/strong&gt;</source>
         <target state="translated">將 &lt;a href="https://sepiasearch.org" target="_blank"&gt;SepiaSearch&lt;/a&gt; 設定為&lt;strong&gt;預設的搜尋引擎&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">464</context>
@@ -8326,7 +8326,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="7258464719094694611" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Enable automatic transcription&lt;/strong&gt; of videos to create subtitles and improve accessibility</source>
         <target state="translated">&lt;strong&gt;啟用自動轉錄&lt;/strong&gt;以製作影片的字幕並改善無障礙程度</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">481</context>
@@ -8335,7 +8335,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="8115142822298621193" datatype="html" xml:space="preserve">
         <source>The plugin &lt;strong&gt;must be configured&lt;/strong&gt; after the pre-configuration wizard confirmation.</source>
         <target state="translated">外掛程式&lt;strong&gt;必須&lt;/strong&gt;在預先設定精靈確認後進行設定。</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">491</context>
@@ -8344,7 +8344,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="7555586666437103751" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;LDAP&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">安裝 &lt;strong&gt;LDAP&lt;/strong&gt; 驗證外掛程式。</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">495</context>
@@ -8353,7 +8353,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="6740504336459164358" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;SAML 2.0&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">安裝 &lt;strong&gt;SAML 2.0&lt;/strong&gt; 驗證外掛程式。</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">501</context>
@@ -8362,7 +8362,7 @@ The link will expire within 1 hour.</source>
       <trans-unit id="5853661417734866559" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;OpenID Connect&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">安裝 &lt;strong&gt;OpenID Connect&lt;/strong&gt; 驗證外掛程式。</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">507</context>
@@ -8384,9 +8384,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">216</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="461872715205758843" datatype="html">
-        <source>Display Stream Live button link</source>
-        <target state="translated">顯示 Stream Live 按鈕連結</target>
+      <trans-unit id="7785843419254168595" datatype="html">
+        <source>Display PROFESSIONAL PHOTOGRAPHERS button link</source>
+        <target state="translated">顯示 PROFESSIONAL PHOTOGRAPHERS 按鈕連結</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-share-modal/share-video.component.html</context>
           <context context-type="linenumber">225</context>
@@ -9057,9 +9057,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">63</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="751011518444973295" datatype="html" xml:space="preserve">
-        <source>You can comment using an account on any ActivityPub-compatible instance (Stream Live/Mastodon account for example).</source>
-        <target state="translated">您可使用任何支援 ActivityPub 的站台帳號（例如 Stream Live/Mastodon 帳號）發表評論。</target>
+      <trans-unit id="8283980690659894146" datatype="html" xml:space="preserve">
+        <source>You can comment using an account on any ActivityPub-compatible instance (PROFESSIONAL PHOTOGRAPHERS/Mastodon account for example).</source>
+        <target state="translated">您可使用任何支援 ActivityPub 的站台帳號（例如 PROFESSIONAL PHOTOGRAPHERS/Mastodon 帳號）發表評論。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+video-watch/shared/comment/video-comment-add.component.html</context>
           <context context-type="linenumber">72,73</context>
@@ -9322,9 +9322,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1387047133006383832" datatype="html" xml:space="preserve">
-        <source>A directory containing an export in custom Stream Live JSON format that can be used to re-import your account on another Stream Live instance</source>
-        <target state="translated">包含自訂 Stream Live JSON 格式的匯出的目錄，可用於在另一個 Stream Live 站台上重新匯入您的帳號</target>
+      <trans-unit id="7505941580064208732" datatype="html" xml:space="preserve">
+        <source>A directory containing an export in custom PROFESSIONAL PHOTOGRAPHERS JSON format that can be used to re-import your account on another PROFESSIONAL PHOTOGRAPHERS instance</source>
+        <target state="translated">包含自訂 PROFESSIONAL PHOTOGRAPHERS JSON 格式的匯出的目錄，可用於在另一個 PROFESSIONAL PHOTOGRAPHERS 站台上重新匯入您的帳號</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-export.component.html</context>
           <context context-type="linenumber">29</context>
@@ -11672,9 +11672,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6894325161302143779" datatype="html">
-        <source>This plugin is developed by Framasoft, the not-for-profit that develops Stream Live</source>
-        <target state="translated">此外掛程式由 Framasoft 開發，其為開發 Stream Live 的非營利組織</target>
+      <trans-unit id="3602185809822091096" datatype="html">
+        <source>This plugin is developed by Framasoft, the not-for-profit that develops PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">此外掛程式由 Framasoft 開發，其為開發 PROFESSIONAL PHOTOGRAPHERS 的非營利組織</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/plugins/plugin-search/plugin-search.component.html</context>
           <context context-type="linenumber">48</context>
@@ -11688,9 +11688,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">49</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3124362875622956505" datatype="html">
-        <source>This plugin is recommended by Framasoft, the not-for-profit that develops Stream Live</source>
-        <target state="translated">此外掛程式由 Framasoft 推薦，其為開發 Stream Live 的非營利組織</target>
+      <trans-unit id="7287797655285767417" datatype="html">
+        <source>This plugin is recommended by Framasoft, the not-for-profit that develops PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">此外掛程式由 Framasoft 推薦，其為開發 PROFESSIONAL PHOTOGRAPHERS 的非營利組織</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/plugins/plugin-search/plugin-search.component.html</context>
           <context context-type="linenumber">53</context>
@@ -12088,9 +12088,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">194</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2004228313824724753" datatype="html">
-        <source>These logs only come from the primary Stream Live process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </source>
-        <target state="translated">這些紀錄檔僅來自主要的 Stream Live 處理程序：<x id="ICU" xid="4109582258601121399" equiv-text="{secondariesUp, plural, =1 {有 1 個次要處理程序} other {有 {{ secondariesUp }} 個次要處理程序}}"/>正在運作，其紀錄檔不會在此顯示。請檢查各次要處理程序的紀錄檔以取得其紀錄。 </target>
+      <trans-unit id="6177879207796097445" datatype="html">
+        <source>These logs only come from the primary PROFESSIONAL PHOTOGRAPHERS process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </source>
+        <target state="translated">這些紀錄檔僅來自主要的 PROFESSIONAL PHOTOGRAPHERS 處理程序：<x id="ICU" xid="4109582258601121399" equiv-text="{secondariesUp, plural, =1 {有 1 個次要處理程序} other {有 {{ secondariesUp }} 個次要處理程序}}"/>正在運作，其紀錄檔不會在此顯示。請檢查各次要處理程序的紀錄檔以取得其紀錄。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/logs/logs.component.html</context>
           <context context-type="linenumber">3,8</context>
@@ -12384,9 +12384,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">141</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4155287612780217181" datatype="html" xml:space="preserve">
-        <source>Process uploaded videos so that they are streamable on any device. Although this is costly in terms of resources, it is a critical part of Stream Live, so proceed with caution.</source>
-        <target state="translated">處理上傳的影片，讓它們可以在任何裝置上串流。雖然這需要耗費大量資源，但這是 Stream Live 的關鍵部分，因此請謹慎處理。</target>
+      <trans-unit id="7349716691475507781" datatype="html" xml:space="preserve">
+        <source>Process uploaded videos so that they are streamable on any device. Although this is costly in terms of resources, it is a critical part of PROFESSIONAL PHOTOGRAPHERS, so proceed with caution.</source>
+        <target state="translated">處理上傳的影片，讓它們可以在任何裝置上串流。雖然這需要耗費大量資源，但這是 PROFESSIONAL PHOTOGRAPHERS 的關鍵部分，因此請謹慎處理。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">13</context>
@@ -12800,9 +12800,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">317</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5692455162949764935">
-        <source>How will you finance the Stream Live server?</source>
-        <target>您對 Stream Live 伺服器有何財務規劃？</target>
+      <trans-unit id="1268089503726292530">
+        <source>How will you finance the PROFESSIONAL PHOTOGRAPHERS server?</source>
+        <target>您對 PROFESSIONAL PHOTOGRAPHERS 伺服器有何財務規劃？</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
           <context context-type="linenumber">326</context>
@@ -13744,9 +13744,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">891</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8871881748414318763" datatype="html" xml:space="preserve">
-        <source>Video quota (daily quota is not taken into account) is also checked for each video when Stream Live is processing the import</source>
-        <target state="translated">Stream Live 處理匯入時也會檢查每個影片的影片配額（不考慮每日配額）</target>
+      <trans-unit id="5845460960699567185" datatype="html" xml:space="preserve">
+        <source>Video quota (daily quota is not taken into account) is also checked for each video when PROFESSIONAL PHOTOGRAPHERS is processing the import</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 處理匯入時也會檢查每個影片的影片配額（不考慮每日配額）</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context>
           <context context-type="linenumber">892</context>
@@ -13760,9 +13760,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">902</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7382592688845785776" datatype="html" xml:space="preserve">
-        <source>Users can export their Stream Live data in a .zip for backup or re-import. Only one export at a time is allowed per user</source>
-        <target state="translated">使用者可以以 .zip 格式匯出 Stream Live 資料以進行備份或重新匯入。每個使用者一次僅允許一個匯出</target>
+      <trans-unit id="4968226785393701784" datatype="html" xml:space="preserve">
+        <source>Users can export their PROFESSIONAL PHOTOGRAPHERS data in a .zip for backup or re-import. Only one export at a time is allowed per user</source>
+        <target state="translated">使用者可以以 .zip 格式匯出 PROFESSIONAL PHOTOGRAPHERS 資料以進行備份或重新匯入。每個使用者一次僅允許一個匯出</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context>
           <context context-type="linenumber">904</context>
@@ -14073,9 +14073,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">23</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1130193148795579728" datatype="html" xml:space="preserve">
-        <source>This is just an extra information injected in Stream Live HTML that is required by Twitter/X. If you don't have a Twitter/X account, just leave the default value.</source>
-        <target state="translated">這只是 Twitter/X 所需的 Stream Live HTML 中注入的額外資訊。如果您沒有 Twitter/X 帳號，請保留預設值。</target>
+      <trans-unit id="5056410684001546620" datatype="html" xml:space="preserve">
+        <source>This is just an extra information injected in PROFESSIONAL PHOTOGRAPHERS HTML that is required by Twitter/X. If you don't have a Twitter/X account, just leave the default value.</source>
+        <target state="translated">這只是 Twitter/X 所需的 PROFESSIONAL PHOTOGRAPHERS HTML 中注入的額外資訊。如果您沒有 Twitter/X 帳號，請保留預設值。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-advanced.component.html</context>
           <context context-type="linenumber">25</context>
@@ -14294,9 +14294,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">256</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5064665323348656014" datatype="html">
-        <source>new live transcoding profiles can be added by Stream Live plugins</source>
-        <target state="translated">可以透過 Stream Live 外掛程式新增新的即時轉換編碼設定檔</target>
+      <trans-unit id="4352016822024909929" datatype="html">
+        <source>new live transcoding profiles can be added by PROFESSIONAL PHOTOGRAPHERS plugins</source>
+        <target state="translated">可以透過 PROFESSIONAL PHOTOGRAPHERS 外掛程式新增新的即時轉換編碼設定檔</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-live.component.html</context>
           <context context-type="linenumber">257</context>
@@ -14638,9 +14638,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">125</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6616192208671721052" datatype="html" xml:space="preserve">
-        <source>If enabled, remote Stream Live instances &lt; 6.3.0 won't be able to play these videos</source>
-        <target state="translated">如果啟用，遠端版本低於 6.3.0 的 Stream Live 站台將無法播放這些影片</target>
+      <trans-unit id="3636851222195198844" datatype="html" xml:space="preserve">
+        <source>If enabled, remote PROFESSIONAL PHOTOGRAPHERS instances &lt; 6.3.0 won't be able to play these videos</source>
+        <target state="translated">如果啟用，遠端版本低於 6.3.0 的 PROFESSIONAL PHOTOGRAPHERS 站台將無法播放這些影片</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">127</context>
@@ -14798,9 +14798,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">264</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8477680148465787011" datatype="html">
-        <source>new transcoding profiles can be added by Stream Live plugins</source>
-        <target state="translated">透過 Stream Live 外掛程式新增新的轉換編碼設定檔</target>
+      <trans-unit id="4895942604142389258" datatype="html">
+        <source>new transcoding profiles can be added by PROFESSIONAL PHOTOGRAPHERS plugins</source>
+        <target state="translated">透過 PROFESSIONAL PHOTOGRAPHERS 外掛程式新增新的轉換編碼設定檔</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">265</context>
@@ -15293,9 +15293,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">166</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3620521232459666424" datatype="html" xml:space="preserve">
-        <source>Advanced modifications to your Stream Live platform if creating a plugin or a theme is overkill.</source>
-        <target state="translated">如果製作外掛程式或佈景主題太過頭的話，這裡也可以修改您 Stream Live 平台的進階設定。</target>
+      <trans-unit id="4992937393027594485" datatype="html" xml:space="preserve">
+        <source>Advanced modifications to your PROFESSIONAL PHOTOGRAPHERS platform if creating a plugin or a theme is overkill.</source>
+        <target state="translated">如果製作外掛程式或佈景主題太過頭的話，這裡也可以修改您 PROFESSIONAL PHOTOGRAPHERS 平台的進階設定。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-customization.component.html</context>
           <context context-type="linenumber">168</context>
@@ -15729,9 +15729,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">126</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7306704247111311198" datatype="html" xml:space="preserve">
-        <source>Stream Live uses this setting to explain to your users which law they must follow in the "About" pages</source>
-        <target state="translated">Stream Live 使用此設定在 「關於」頁面中向您的使用者解釋他們必須遵守的法律</target>
+      <trans-unit id="6636546232475747912" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS uses this setting to explain to your users which law they must follow in the "About" pages</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 使用此設定在 「關於」頁面中向您的使用者解釋他們必須遵守的法律</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
           <context context-type="linenumber">127</context>
@@ -15765,9 +15765,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">169</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7579761955862278325" datatype="html" xml:space="preserve">
-        <source>Explain to your users how to support your platform. If set, Stream Live will display a "Support" button in "About" instance pages</source>
-        <target state="translated">向您的使用者解釋如何支援您的平台。若設定，Stream Live 將會在站台的「關於」頁面顯示「支援」按鈕</target>
+      <trans-unit id="4258407251597587206" datatype="html" xml:space="preserve">
+        <source>Explain to your users how to support your platform. If set, PROFESSIONAL PHOTOGRAPHERS will display a "Support" button in "About" instance pages</source>
+        <target state="translated">向您的使用者解釋如何支援您的平台。若設定，PROFESSIONAL PHOTOGRAPHERS 將會在站台的「關於」頁面顯示「支援」按鈕</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
           <context context-type="linenumber">154</context>
@@ -16894,9 +16894,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">27</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5772468673098628741" datatype="html" xml:space="preserve">
-        <source>Browse videos on Stream Live to add them in your playlist.</source>
-        <target state="translated">在 Stream Live 上瀏覽影片並將其新增至您的播放清單中。</target>
+      <trans-unit id="6907748618475955688" datatype="html" xml:space="preserve">
+        <source>Browse videos on PROFESSIONAL PHOTOGRAPHERS to add them in your playlist.</source>
+        <target state="translated">在 PROFESSIONAL PHOTOGRAPHERS 上瀏覽影片並將其新增至您的播放清單中。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-library/my-video-playlists/my-video-playlist-elements.component.html</context>
           <context context-type="linenumber">28,29</context>
@@ -17282,9 +17282,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2844903268927864354" datatype="html">
-        <source>If you need help using Stream Live, you can have a look at the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated">若您需要使用 Stream Live 的協助，您可能會想要看看<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>文件<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。 </target>
+      <trans-unit id="4207697824493512372" datatype="html">
+        <source>If you need help using PROFESSIONAL PHOTOGRAPHERS, you can have a look at the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated">若您需要使用 PROFESSIONAL PHOTOGRAPHERS 的協助，您可能會想要看看<x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>文件<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/shared/signup-success-after-email.component.html</context>
           <context context-type="linenumber">16</context>
@@ -17622,9 +17622,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">14,15</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5593276939675704392">
-        <source>Stream Live</source>
-        <target>Stream Live</target>
+      <trans-unit id="9191981644645707150">
+        <source>PROFESSIONAL PHOTOGRAPHERS</source>
+        <target>PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about.component.ts</context>
           <context context-type="linenumber">47</context>
@@ -17798,9 +17798,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">5</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="293698378621318290" datatype="html">
-        <source>Stream Live is a self-hosted ActivityPub-federated video streaming platform using P2P directly in your web browser.</source>
-        <target state="translated">Stream Live 是可自行架設、直接在您的網路瀏覽器中使用 P2P 的 ActivityPub 聯盟式影片串流平台。</target>
+      <trans-unit id="1149483614808368625" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS is a self-hosted ActivityPub-federated video streaming platform using P2P directly in your web browser.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 是可自行架設、直接在您的網路瀏覽器中使用 P2P 的 ActivityPub 聯盟式影片串流平台。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">10</context>
@@ -17822,9 +17822,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="796130714045828689" datatype="html">
-        <source>Use Stream Live documentation</source>
-        <target state="translated">使用 Stream Live 文件</target>
+      <trans-unit id="4978596065893933228" datatype="html">
+        <source>Use PROFESSIONAL PHOTOGRAPHERS documentation</source>
+        <target state="translated">使用 PROFESSIONAL PHOTOGRAPHERS 文件</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">28</context>
@@ -17838,9 +17838,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8340233596605614545" datatype="html">
-        <source>Stream Live Applications</source>
-        <target state="translated">Stream Live 應用程式</target>
+      <trans-unit id="4536391755405530776" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS Applications</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 應用程式</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">40</context>
@@ -17854,17 +17854,17 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6029200684069811099" datatype="html">
-        <source>Contribute on Stream Live</source>
-        <target state="translated">在 Stream Live 上貢獻</target>
+      <trans-unit id="5068408457085012952" datatype="html">
+        <source>Contribute on PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">在 PROFESSIONAL PHOTOGRAPHERS 上貢獻</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">52</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="576775656496579395" datatype="html">
-        <source>Want to help to improve Stream Live? You can translate the web interface, give your feedback or directly contribute to the code!</source>
-        <target state="translated">想要幫忙改善 Stream Live？您可以翻譯網頁介面，給我們您的回饋或直接貢獻程式碼！</target>
+      <trans-unit id="8015457261398609689" datatype="html">
+        <source>Want to help to improve PROFESSIONAL PHOTOGRAPHERS? You can translate the web interface, give your feedback or directly contribute to the code!</source>
+        <target state="translated">想要幫忙改善 PROFESSIONAL PHOTOGRAPHERS？您可以翻譯網頁介面，給我們您的回饋或直接貢獻程式碼！</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">56</context>
@@ -17954,9 +17954,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6327033736411694236" datatype="html">
-        <source>About Stream Live</source>
-        <target state="translated">關於 Stream Live</target>
+      <trans-unit id="8962875605064705041" datatype="html">
+        <source>About PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">關於 PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/routes.ts</context>
           <context context-type="linenumber">33</context>
@@ -18126,9 +18126,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">100</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="346452715576669399">
-        <source>Stream Live is creating your account...</source>
-        <target>Stream Live 正在建立您的帳號……</target>
+      <trans-unit id="6699371171127417985">
+        <source>PROFESSIONAL PHOTOGRAPHERS is creating your account...</source>
+        <target>PROFESSIONAL PHOTOGRAPHERS 正在建立您的帳號……</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/+register/register.component.html</context>
           <context context-type="linenumber">105</context>
@@ -18912,9 +18912,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">59</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8008020299641094391" datatype="html" xml:space="preserve">
-        <source>"Split audio and video" must be enabled for the Stream Live player to propose an "Audio only" resolution to users</source>
-        <target state="translated">必須啟用「分割音訊與視訊」，Stream Live 播放程式才能向使用者提出「僅音訊」解析度</target>
+      <trans-unit id="9146219550725698023" datatype="html" xml:space="preserve">
+        <source>"Split audio and video" must be enabled for the PROFESSIONAL PHOTOGRAPHERS player to propose an "Audio only" resolution to users</source>
+        <target state="translated">必須啟用「分割音訊與視訊」，PROFESSIONAL PHOTOGRAPHERS 播放程式才能向使用者提出「僅音訊」解析度</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-admin/admin-config.service.ts</context>
           <context context-type="linenumber">61</context>
@@ -19080,9 +19080,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">182</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7397499636251018731" datatype="html">
-        <source>Estimating a server's capacity to transcode and stream videos isn't easy and we can't tune Stream Live automatically.</source>
-        <target state="translated">預計伺服器轉碼與串流影片的能力並不容易，況且我們無法自動調整 Stream Live。</target>
+      <trans-unit id="5338009113468520197" datatype="html">
+        <source>Estimating a server's capacity to transcode and stream videos isn't easy and we can't tune PROFESSIONAL PHOTOGRAPHERS automatically.</source>
+        <target state="translated">預計伺服器轉碼與串流影片的能力並不容易，況且我們無法自動調整 PROFESSIONAL PHOTOGRAPHERS。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">20</context>
@@ -20620,9 +20620,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">3</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="471515310587777466" datatype="html">
-        <source>Stream Live thinks your web browser public IP is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</source>
-        <target state="translated">Stream Live 認為您的網路瀏覽器的公開 IP 為 <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>。</target>
+      <trans-unit id="666470295839046888" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS thinks your web browser public IP is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 認為您的網路瀏覽器的公開 IP 為 <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/debug/debug.component.html</context>
           <context context-type="linenumber">5</context>
@@ -20692,9 +20692,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">25,26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4299591040713992719" datatype="html" xml:space="preserve">
-        <source>Stream Live can send all available email templates to the following email address</source>
-        <target state="translated">Stream Live 可以發送所有可用的電子郵件範本到以下電子郵件地址</target>
+      <trans-unit id="3798012454162639214" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS can send all available email templates to the following email address</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 可以發送所有可用的電子郵件範本到以下電子郵件地址</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/debug/debug.component.html</context>
           <context context-type="linenumber">26,27</context>
@@ -21054,9 +21054,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">52</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5919605085915842837" datatype="html" xml:space="preserve">
-        <source>Stream Live selects the appropriate theme depending on web browser preferences</source>
-        <target state="translated">Stream Live 會根據網路瀏覽器的偏好設定選取適當的佈景主題</target>
+      <trans-unit id="8984690974437879776" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS selects the appropriate theme depending on web browser preferences</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 會根據網路瀏覽器的偏好設定選取適當的佈景主題</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/theme/theme.service.ts</context>
           <context context-type="linenumber">54</context>
@@ -21420,9 +21420,9 @@ The link will expire within 1 hour.</source>
         <target state="translated"><x id="START_BLOCK_IF" equiv-text="@if (hasMultipleRegistrations()) {"/> 系統將向每位使用者發送一封電子郵件，說明其帳號已建立，並附上您將在下方撰寫的審核回覆。 <x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> 系統將寄送一封電子郵件至 <x id="START_EMPHASISED_TEXT" ctype="x-em" equiv-text="&lt;em&gt;"/><x id="INTERPOLATION" equiv-text="{{ registration.email }}"/><x id="CLOSE_EMPHASISED_TEXT" ctype="x-em" equiv-text="&lt;/em&gt;"/> 說明其帳號已建立，並附上您將在下方撰寫的審核回覆。 <x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">55</context></context-group></trans-unit>
-      <trans-unit id="4546735499982572925" datatype="html" xml:space="preserve">
-        <source>Emails are not enabled on this instance so Stream Live won't be able to send an email explaining accounts have been created.</source>
-        <target state="translated">此站台未啟用電子郵件功能，因此 Stream Live 將無法寄送電子郵件通知您帳號已建立。</target>
+      <trans-unit id="2445018009721391748" datatype="html" xml:space="preserve">
+        <source>Emails are not enabled on this instance so PROFESSIONAL PHOTOGRAPHERS won't be able to send an email explaining accounts have been created.</source>
+        <target state="translated">此站台未啟用電子郵件功能，因此 PROFESSIONAL PHOTOGRAPHERS 將無法寄送電子郵件通知您帳號已建立。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">65</context></context-group></trans-unit>
       <trans-unit id="616706496397696409" datatype="html" xml:space="preserve">
@@ -21430,9 +21430,9 @@ The link will expire within 1 hour.</source>
         <target state="translated"><x id="START_BLOCK_IF" equiv-text="@if (hasMultipleRegistrations()) {"/> 系統將向每位使用者發送一封電子郵件，說明其註冊請求已被<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>拒絕<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>，並附上您將在下方撰寫的審核回覆。<x id="CLOSE_BLOCK_IF" equiv-text="}"/><x id="START_BLOCK_ELSE" equiv-text="@else {"/> 系統將向 <x id="START_EMPHASISED_TEXT" ctype="x-em" equiv-text="&lt;em&gt;"/><x id="INTERPOLATION" equiv-text="{{ registration.email }}"/><x id="CLOSE_EMPHASISED_TEXT" ctype="x-em" equiv-text="&lt;/em&gt;"/> 說明其註冊請求已被<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>拒絕<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>，並附上您將在下方撰寫的審核回覆。<x id="CLOSE_BLOCK_ELSE" equiv-text="}"/></target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">78</context></context-group></trans-unit>
-      <trans-unit id="6343918802503991652" datatype="html" xml:space="preserve">
-        <source>Emails are not enabled on this instance so Stream Live won't be able to send an email explaining registration requests have been rejected.</source>
-        <target state="translated">此站台未啟用電子郵件功能，因此 Stream Live 將無法寄送電子郵件說明註冊請求已被拒絕。</target>
+      <trans-unit id="9168756967246466626" datatype="html" xml:space="preserve">
+        <source>Emails are not enabled on this instance so PROFESSIONAL PHOTOGRAPHERS won't be able to send an email explaining registration requests have been rejected.</source>
+        <target state="translated">此站台未啟用電子郵件功能，因此 PROFESSIONAL PHOTOGRAPHERS 將無法寄送電子郵件說明註冊請求已被拒絕。</target>
         
       <context-group purpose="location"><context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context><context context-type="linenumber">89</context></context-group></trans-unit>
       <trans-unit id="8494092276635837685" datatype="html">
@@ -22446,9 +22446,9 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">109</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5742560084368072056" datatype="html">
-        <source>A new Stream Live version is available</source>
-        <target state="translated">新版的 Stream Live 已可使用</target>
+      <trans-unit id="4257494910122960507" datatype="html">
+        <source>A new PROFESSIONAL PHOTOGRAPHERS version is available</source>
+        <target state="translated">新版的 PROFESSIONAL PHOTOGRAPHERS 已可使用</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-settings/my-account-notification-preferences/my-account-notification-preferences.component.ts</context>
           <context context-type="linenumber">110</context>
@@ -22658,17 +22658,17 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6924274145651501854" datatype="html" xml:space="preserve">
-        <source>You can subscribe to the channel via any ActivityPub-capable fediverse instance (Stream Live or Mastodon for example).</source>
-        <target state="translated">您可以透過任何支援 ActivityPub 的聯邦宇宙站台（例如 Stream Live 或 Mastodon）訂閱此頻道。</target>
+      <trans-unit id="4101313319013676567" datatype="html" xml:space="preserve">
+        <source>You can subscribe to the channel via any ActivityPub-capable fediverse instance (PROFESSIONAL PHOTOGRAPHERS or Mastodon for example).</source>
+        <target state="translated">您可以透過任何支援 ActivityPub 的聯邦宇宙站台（例如 PROFESSIONAL PHOTOGRAPHERS 或 Mastodon）訂閱此頻道。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-user-subscription/remote-subscribe.component.html</context>
           <context context-type="linenumber">25,26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7681488690501069900" datatype="html" xml:space="preserve">
-        <source>You can interact with this via any ActivityPub-capable fediverse instance (Stream Live or Mastodon for example).</source>
-        <target state="translated">您可以透過任何支援 ActivityPub 的聯邦宇宙站台（例如 Stream Live 或 Mastodon）與此互動。</target>
+      <trans-unit id="2761901127491651884" datatype="html" xml:space="preserve">
+        <source>You can interact with this via any ActivityPub-capable fediverse instance (PROFESSIONAL PHOTOGRAPHERS or Mastodon for example).</source>
+        <target state="translated">您可以透過任何支援 ActivityPub 的聯邦宇宙站台（例如 PROFESSIONAL PHOTOGRAPHERS 或 Mastodon）與此互動。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-user-subscription/remote-subscribe.component.html</context>
           <context context-type="linenumber">31,32</context>
@@ -24460,10 +24460,10 @@ The link will expire within 1 hour.</source>
           <context context-type="linenumber">77</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6311125240007785484" datatype="html">
+      <trans-unit id="4281716947120307262" datatype="html">
         <source>Cannot retrieve OAuth Client credentials: <x id="PH" equiv-text="err.message"/>.
-Ensure you have correctly configured Stream Live (config/ directory), in particular the "webserver" section.</source>
-        <target state="translated">無法擷取 OAuth 客戶端憑證：<x id="PH" equiv-text="error.text"/>。請確保您已正確設定 Stream Live（config/ 目錄），特別是 "webserver" 部份。</target>
+Ensure you have correctly configured PROFESSIONAL PHOTOGRAPHERS (config/ directory), in particular the "webserver" section.</source>
+        <target state="translated">無法擷取 OAuth 客戶端憑證：<x id="PH" equiv-text="error.text"/>。請確保您已正確設定 PROFESSIONAL PHOTOGRAPHERS（config/ 目錄），特別是 "webserver" 部份。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/auth/auth.service.ts</context>
           <context context-type="linenumber">106</context>
@@ -26248,9 +26248,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="571101449563644352" datatype="html">
-        <source>See <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>the documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/> to learn how to use the Stream Live live streaming feature. </source>
-        <target state="translated">檢視<x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>文件<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/>以取得如何使用 Stream Live 直播串流功能的資訊。 </target>
+      <trans-unit id="2436777895599533833" datatype="html">
+        <source>See <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>the documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/> to learn how to use the PROFESSIONAL PHOTOGRAPHERS live streaming feature. </source>
+        <target state="translated">檢視<x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>文件<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/>以取得如何使用 PROFESSIONAL PHOTOGRAPHERS 直播串流功能的資訊。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+videos-publish-manage/shared-manage/live-settings/live-documentation-link.component.html</context>
           <context context-type="linenumber">2</context>
@@ -27349,9 +27349,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">89</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="275067324375925460" datatype="html" xml:space="preserve">
-        <source>Use https://sepiasearch.org as default search engine to search for content across all known Stream Live platforms</source>
-        <target state="translated">將 https://sepiasearch.org 設為預設搜尋引擎，即可在所有已知的 Stream Live 平台上搜尋內容</target>
+      <trans-unit id="7097482212609356172" datatype="html" xml:space="preserve">
+        <source>Use https://sepiasearch.org as default search engine to search for content across all known PROFESSIONAL PHOTOGRAPHERS platforms</source>
+        <target state="translated">將 https://sepiasearch.org 設為預設搜尋引擎，即可在所有已知的 PROFESSIONAL PHOTOGRAPHERS 平台上搜尋內容</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/community-based-config.component.ts</context>
           <context context-type="linenumber">97</context>
@@ -27659,9 +27659,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">5,6</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="703268579714649688" datatype="html" xml:space="preserve">
-        <source>If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcription on this video.</source>
-        <target state="translated">若您認為 Stream Live 錯誤（當機後，影片處於損毀狀態等），您可以強制轉錄該影片。</target>
+      <trans-unit id="4268808150290000061" datatype="html" xml:space="preserve">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (video in broken state after a crash etc.), you can force transcription on this video.</source>
+        <target state="translated">若您認為 PROFESSIONAL PHOTOGRAPHERS 錯誤（當機後，影片處於損毀狀態等），您可以強制轉錄該影片。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">133</context>
@@ -27675,17 +27675,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">134</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2418988196657410920" datatype="html">
-        <source>Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</source>
-        <target state="translated">Stream Live 認為有 {count, plural, =1 {1 部影片} other {<x id="count"/> 部影片}}正在轉錄。</target>
+      <trans-unit id="8914175566487298165" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 認為有 {count, plural, =1 {1 部影片} other {<x id="count"/> 部影片}}正在轉錄。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2480459306388114754" datatype="html">
-        <source>If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</source>
-        <target state="translated">如果您認為 Stream Live 出現了問題（例如系統當機後影片無法正常播放等），您可以對這些影片強制啟用字幕功能。</target>
+      <trans-unit id="7298427089623765755" datatype="html">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</source>
+        <target state="translated">如果您認為 PROFESSIONAL PHOTOGRAPHERS 出現了問題（例如系統當機後影片無法正常播放等），您可以對這些影片強制啟用字幕功能。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">142</context>
@@ -27771,9 +27771,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">129</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5316495877470645998" datatype="html">
-        <source>Stream Live considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</source>
-        <target state="translated">Stream Live 認為影片「<x id="PH" equiv-text="name"/>」正在轉錄。</target>
+      <trans-unit id="420935475127644639" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS 認為影片「<x id="PH" equiv-text="name"/>」正在轉錄。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">132</context>
@@ -28913,9 +28913,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">115</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8525835710401707786" datatype="html" xml:space="preserve">
-        <source>Including video files is required if you want to re-import your videos on another Stream Live website</source>
-        <target state="translated">若您想在另一個 Stream Live 網站上重新匯入影片，則必須包含影片檔</target>
+      <trans-unit id="5607947265126721838" datatype="html" xml:space="preserve">
+        <source>Including video files is required if you want to re-import your videos on another PROFESSIONAL PHOTOGRAPHERS website</source>
+        <target state="translated">若您想在另一個 PROFESSIONAL PHOTOGRAPHERS 網站上重新匯入影片，則必須包含影片檔</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-export.component.html</context>
           <context context-type="linenumber">118</context>
@@ -28965,17 +28965,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">4</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2381253728302609609" datatype="html" xml:space="preserve">
-        <source>You can import an archive created by another Stream Live website.</source>
-        <target state="translated">您可以匯入其他 Stream Live 網站建立的封存檔。</target>
+      <trans-unit id="7493304092683995294" datatype="html" xml:space="preserve">
+        <source>You can import an archive created by another PROFESSIONAL PHOTOGRAPHERS website.</source>
+        <target state="translated">您可以匯入其他 PROFESSIONAL PHOTOGRAPHERS 網站建立的封存檔。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">10</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1617168831132090807" datatype="html" xml:space="preserve">
-        <source>This is an <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> tool and not a migration tool. It's the reason why data (like channels or videos) is duplicated and not moved from your previous Stream Live website. </source>
-        <target state="translated">這是<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>匯入<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>工具而非遷移工具。這就是為什麼資料（例如頻道或影片）會重複並且不會從您之前的 Stream Live 網站中移出的原因。 </target>
+      <trans-unit id="7622507348385340542" datatype="html" xml:space="preserve">
+        <source>This is an <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> tool and not a migration tool. It's the reason why data (like channels or videos) is duplicated and not moved from your previous PROFESSIONAL PHOTOGRAPHERS website. </source>
+        <target state="translated">這是<x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>匯入<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>工具而非遷移工具。這就是為什麼資料（例如頻道或影片）會重複並且不會從您之前的 PROFESSIONAL PHOTOGRAPHERS 網站中移出的原因。 </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">13</context>
@@ -29085,9 +29085,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5466645286636730704" datatype="html" xml:space="preserve">
-        <source>You can't re-import an archive because you already have an import that is currently being processed by Stream Live.</source>
-        <target state="translated">您無法重新匯入封存檔，因為您已有一個目前正在由 Stream Live 處理的匯入。</target>
+      <trans-unit id="5640945115922899590" datatype="html" xml:space="preserve">
+        <source>You can't re-import an archive because you already have an import that is currently being processed by PROFESSIONAL PHOTOGRAPHERS.</source>
+        <target state="translated">您無法重新匯入封存檔，因為您已有一個目前正在由 PROFESSIONAL PHOTOGRAPHERS 處理的匯入。</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">55</context>

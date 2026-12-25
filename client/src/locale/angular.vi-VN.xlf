@@ -635,9 +635,9 @@
           <context context-type="linenumber">180</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8308117862908728563" datatype="html" xml:space="preserve">
-        <source>A <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>new version<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> of Stream Live is available: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
-        <target state="translated">Một <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>phiên bản mới<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> của Stream Live đã ra mắt: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
+      <trans-unit id="6464598916829238579" datatype="html" xml:space="preserve">
+        <source>A <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>new version<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> of PROFESSIONAL PHOTOGRAPHERS is available: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></source>
+        <target state="translated">Một <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>phiên bản mới<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> của PROFESSIONAL PHOTOGRAPHERS đã ra mắt: <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ n.payload.peertube.latestVersion }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-notifications/user-notification-content.component.html</context>
           <context context-type="linenumber">188</context>
@@ -879,17 +879,17 @@
           <context context-type="linenumber">149</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8467218786473750867" datatype="html" xml:space="preserve">
-        <source>Stream Live considers video "<x id="PH" equiv-text="video.name"/>" is already being transcoded.</source>
-        <target state="translated">Stream Live cho biết video "<x id="PH" equiv-text="video.name"/>" đang được chuyển mã.</target>
+      <trans-unit id="5010120421620446214" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="video.name"/>" is already being transcoded.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS cho biết video "<x id="PH" equiv-text="video.name"/>" đang được chuyển mã.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">493</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1063815715727239522" datatype="html">
-        <source>If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcoding on this video.</source>
-        <target state="translated">Nếu bạn nghĩ Stream Live là sai (video ở trạng thái bị hỏng sau sự cố, v.v.), bạn có thể ép chuyển mã trên video này.</target>
+      <trans-unit id="3766048014657846285" datatype="html">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (video in broken state after a crash etc.), you can force transcoding on this video.</source>
+        <target state="translated">Nếu bạn nghĩ PROFESSIONAL PHOTOGRAPHERS là sai (video ở trạng thái bị hỏng sau sự cố, v.v.), bạn có thể ép chuyển mã trên video này.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">494</context>
@@ -903,17 +903,17 @@
           <context context-type="linenumber">495</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1369082046947133270" datatype="html">
-        <source>Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</source>
-        <target state="translated">Stream Live cho rằng {count, plural, =1 {1 video đã được} other {<x id="count"/> video đã được}} chuyển mã.</target>
+      <trans-unit id="175865653073932517" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcoded.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS cho rằng {count, plural, =1 {1 video đã được} other {<x id="count"/> video đã được}} chuyển mã.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">499</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2020353797079933462" datatype="html">
-        <source>If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</source>
-        <target state="translated">Nếu bạn tin rằng Stream Live hiển thị sai (video bị lỗi sau khi ứng dụng gặp sự cố, v.v.), bạn có thể buộc chuyển mã các video này.</target>
+      <trans-unit id="4908898443458124199" datatype="html">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcoding on these videos.</source>
+        <target state="translated">Nếu bạn tin rằng PROFESSIONAL PHOTOGRAPHERS hiển thị sai (video bị lỗi sau khi ứng dụng gặp sự cố, v.v.), bạn có thể buộc chuyển mã các video này.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video/video.service.ts</context>
           <context context-type="linenumber">502</context>
@@ -2479,9 +2479,9 @@
           <context context-type="linenumber">5</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4903480226952037563" datatype="html">
-        <source>Stream Live version</source>
-        <target state="translated">Phiên bản Stream Live</target>
+      <trans-unit id="7197670829107959305" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS version</source>
+        <target state="translated">Phiên bản PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-instance/instance-features-table.component.html</context>
           <context context-type="linenumber">8</context>
@@ -2951,9 +2951,9 @@
           <context context-type="linenumber">202</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1985674775172177775" datatype="html" xml:space="preserve">
-        <source>This platform is powered by Stream Live</source>
-        <target state="translated">Vận hành nhờ Stream Live</target>
+      <trans-unit id="6437894232663928124" datatype="html" xml:space="preserve">
+        <source>This platform is powered by PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Vận hành nhờ PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">3,4</context>
@@ -3234,16 +3234,16 @@
         </context-group>
       </trans-unit>
       <trans-unit id="1858884436955424856" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> allows registration. However, be careful to check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> before creating an account. You may also search for another Stream Live platform to match your exact needs at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> cho phép đăng ký. Tuy nhiên, hãy cẩn thận kiểm tra <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Điều khoản<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Điều khoản<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> trước khi tạo tài khoản. Bạn cũng có thể tìm một máy chủ Stream Live khác phù hợp với nhu cầu chính xác của bạn tại: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> allows registration. However, be careful to check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> before creating an account. You may also search for another PROFESSIONAL PHOTOGRAPHERS platform to match your exact needs at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> cho phép đăng ký. Tuy nhiên, hãy cẩn thận kiểm tra <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Điều khoản<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Điều khoản<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> trước khi tạo tài khoản. Bạn cũng có thể tìm một máy chủ PROFESSIONAL PHOTOGRAPHERS khác phù hợp với nhu cầu chính xác của bạn tại: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">22</context>
         </context-group>
       </trans-unit>
       <trans-unit id="2504042963227687566" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> doesn't allow for user registration. You may check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> for more details or find a Stream Live platform that gives you the possibility to sign up for an account and upload your videos there. Find yours among multiple platforms at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> không cho phép đăng ký. Bạn có thể xem <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Điều khoản<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Điều khoản<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> để biết thêm chi tiết hoặc tìm máy chủ Stream Live cung cấp cho bạn khả năng đăng ký tài khoản và tải lên video của bạn ở đó. Tìm thêm máy chủ tại: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> doesn't allow for user registration. You may check the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Terms<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> for more details or find a PROFESSIONAL PHOTOGRAPHERS platform that gives you the possibility to sign up for an account and upload your videos there. Find yours among multiple platforms at: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> không cho phép đăng ký. Bạn có thể xem <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary terms-anchor d-inline&quot; (click)=&quot;onTermsClick($event, instanceInformation)&quot; href=&quot;/about/instance#terms&quot;&gt;"/>Điều khoản<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="START_LINK_1" equiv-text="&lt;a class=&quot;terms-link&quot; target=&quot;_blank&quot; routerLink=&quot;/about/instance&quot;&gt;"/>Điều khoản<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> để biết thêm chi tiết hoặc tìm máy chủ PROFESSIONAL PHOTOGRAPHERS cung cấp cho bạn khả năng đăng ký tài khoản và tải lên video của bạn ở đó. Tìm thêm máy chủ tại: <x id="START_LINK_2" equiv-text="&lt;a class=&quot;link-primary&quot; href=&quot;https://joinpeertube.org/instances&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>https://joinpeertube.org/instances<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">27</context>
@@ -3349,9 +3349,9 @@
           <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1750347421815241535" datatype="html" xml:space="preserve">
-        <source>We are sorry, you cannot recover your password because your instance administrator did not configure the Stream Live email system.</source>
-        <target state="translated">Rất tiếc, bạn không thể đặt lại mật khẩu bởi vì quản trị viên máy chủ không thiết lập hệ thống email Stream Live.</target>
+      <trans-unit id="2488243342574486333" datatype="html" xml:space="preserve">
+        <source>We are sorry, you cannot recover your password because your instance administrator did not configure the PROFESSIONAL PHOTOGRAPHERS email system.</source>
+        <target state="translated">Rất tiếc, bạn không thể đặt lại mật khẩu bởi vì quản trị viên máy chủ không thiết lập hệ thống email PROFESSIONAL PHOTOGRAPHERS.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+login/login.component.html</context>
           <context context-type="linenumber">149</context>
@@ -3498,7 +3498,7 @@ Link hết hạn sau 1 giờ.</target>
       </trans-unit>
       <trans-unit id="761579517995454927" datatype="html">
         <source>on the vidiverse</source>
-        <target state="translated">trên mạng lưới Stream Live</target>
+        <target state="translated">trên mạng lưới PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+search/search.component.html</context>
           <context context-type="linenumber">15</context>
@@ -3606,8 +3606,8 @@ Link hết hạn sau 1 giờ.</target>
         </context-group>
       </trans-unit>
       <trans-unit id="6856641070250733569" datatype="html" xml:space="preserve">
-        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> has been created using <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, a video creation platform developed by Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> is a French non-profit organization that offers alternatives to Big Tech's digital tools </source>
-        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> đã được tạo bằng <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, một nền tảng tạo video được phát triển bởi Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> là một tổ chức phi lợi nhuận của Pháp cung cấp các giải pháp thay thế cho các công cụ kỹ thuật số của các tập đoàn công nghệ lớn. </target>
+        <source><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> has been created using <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, a video creation platform developed by Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> is a French non-profit organization that offers alternatives to Big Tech's digital tools </source>
+        <target state="translated"><x id="INTERPOLATION" equiv-text="{{ instanceName }}"/> đã được tạo bằng <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://joinpeertube.org&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>, một nền tảng tạo video được phát triển bởi Framasoft. <x id="START_LINK_1" equiv-text="&lt;a class=&quot;link-primary&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot; href=&quot;https://framasoft.org&quot;&gt;"/>Framasoft<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> là một tổ chức phi lợi nhuận của Pháp cung cấp các giải pháp thay thế cho các công cụ kỹ thuật số của các tập đoàn công nghệ lớn. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/+register/steps/register-step-about.component.html</context>
           <context context-type="linenumber">50,53</context>
@@ -3817,9 +3817,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">87</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="673569956787280628" datatype="html" xml:space="preserve">
-        <source>If you confirm, Stream Live will:</source>
-        <target state="translated">Nếu bạn xác nhận, Stream Live sẽ:</target>
+      <trans-unit id="8043142894202102782" datatype="html" xml:space="preserve">
+        <source>If you confirm, PROFESSIONAL PHOTOGRAPHERS will:</source>
+        <target state="translated">Nếu bạn xác nhận, PROFESSIONAL PHOTOGRAPHERS sẽ:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-preview.component.html</context>
           <context context-type="linenumber">15,17</context>
@@ -3857,9 +3857,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">91</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="592716194447645697" datatype="html" xml:space="preserve">
-        <source>Welcome to Stream Live</source>
-        <target state="translated">Chào mừng đến Stream Live</target>
+      <trans-unit id="7791526785312893384" datatype="html" xml:space="preserve">
+        <source>Welcome to PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Chào mừng đến PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-welcome.component.html</context>
           <context context-type="linenumber">7,9</context>
@@ -3913,33 +3913,33 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">24</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3423329085638006436" datatype="html" xml:space="preserve">
-        <source>Official Stream Live website:</source>
-        <target state="translated">Trang web Stream Live chính thức:</target>
+      <trans-unit id="5479605631030769504" datatype="html" xml:space="preserve">
+        <source>Official PROFESSIONAL PHOTOGRAPHERS website:</source>
+        <target state="translated">Trang web PROFESSIONAL PHOTOGRAPHERS chính thức:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">28,30</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6400421085710367037" datatype="html" xml:space="preserve">
-        <source>Blog post, get help or discover Stream Live</source>
-        <target state="translated">Bài blog, trợ giúp hoặc khám phá Stream Live</target>
+      <trans-unit id="6751025181564500962" datatype="html" xml:space="preserve">
+        <source>Blog post, get help or discover PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Bài blog, trợ giúp hoặc khám phá PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">30,31</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="457329833123739051" datatype="html" xml:space="preserve">
-        <source>Public Stream Live index:</source>
-        <target state="translated">Chỉ mục Stream Live công khai:</target>
+      <trans-unit id="6792994219857629098" datatype="html" xml:space="preserve">
+        <source>Public PROFESSIONAL PHOTOGRAPHERS index:</source>
+        <target state="translated">Chỉ mục PROFESSIONAL PHOTOGRAPHERS công khai:</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">34,36</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5355857533356904741" datatype="html" xml:space="preserve">
-        <source>Put your platform on the official Stream Live public index</source>
-        <target state="translated">Đưa máy chủ của bạn lên chỉ mục công khai chính thức của Stream Live</target>
+      <trans-unit id="6115680322928364118" datatype="html" xml:space="preserve">
+        <source>Put your platform on the official PROFESSIONAL PHOTOGRAPHERS public index</source>
+        <target state="translated">Đưa máy chủ của bạn lên chỉ mục công khai chính thức của PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/admin-config-wizard-documentation.component.html</context>
           <context context-type="linenumber">36,37</context>
@@ -4461,9 +4461,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">34</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2851647998859415478" datatype="html" xml:space="preserve">
-        <source>Platform powered by <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
-        <target state="translated">Vận hành nhờ <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
+      <trans-unit id="5019680046493376572" datatype="html" xml:space="preserve">
+        <source>Platform powered by <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
+        <target state="translated">Vận hành nhờ <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;&quot; href=&quot;https://joinpeertube.org&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/menu/menu.component.html</context>
           <context context-type="linenumber">108</context>
@@ -4621,9 +4621,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">355</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5387954650417833779" datatype="html">
-        <source>⚠️ If enabled, we recommend to use <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to prevent private URL access from your Stream Live server</source>
-        <target state="translated">⚠️ Nếu kích hoạt, chúng tôi đề xuất bạn sử dụng <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> để ngăn chặn truy cập những URL riêng tư trên máy chủ Stream Live của bạn</target>
+      <trans-unit id="5949845813414996588" datatype="html">
+        <source>⚠️ If enabled, we recommend to use <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> to prevent private URL access from your PROFESSIONAL PHOTOGRAPHERS server</source>
+        <target state="translated">⚠️ Nếu kích hoạt, chúng tôi đề xuất bạn sử dụng <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/maintain-configuration?id=security&quot;&gt;"/>a HTTP proxy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> để ngăn chặn truy cập những URL riêng tư trên máy chủ PROFESSIONAL PHOTOGRAPHERS của bạn</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context>
           <context context-type="linenumber">359</context>
@@ -5130,7 +5130,7 @@ Link hết hạn sau 1 giờ.</target>
       </trans-unit>
       <trans-unit id="4494942989613184609" datatype="html">
         <source>In the vidiverse</source>
-        <target state="translated">Trong mạng lưới Stream Live</target>
+        <target state="translated">Trong mạng lưới PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/header/suggestion.component.html</context>
           <context context-type="linenumber">19</context>
@@ -5146,7 +5146,7 @@ Link hết hạn sau 1 giờ.</target>
       </trans-unit>
       <trans-unit id="2820857203884114586" datatype="html" xml:space="preserve">
         <source>Search "<x id="PH" equiv-text="this.result.text"/>" in the vidiverse</source>
-        <target state="translated">Tìm "<x id="PH" equiv-text="this.result.text"/>" trong mạng lưới Stream Live</target>
+        <target state="translated">Tìm "<x id="PH" equiv-text="this.result.text"/>" trong mạng lưới PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/header/suggestion.component.ts</context>
           <context context-type="linenumber">33</context>
@@ -5356,9 +5356,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">181</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1234260332915254411" datatype="html">
-        <source>Stream Live instance host</source>
-        <target state="translated">Máy chủ Stream Live</target>
+      <trans-unit id="102230108471280252" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS instance host</source>
+        <target state="translated">Máy chủ PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+search/search-filters.component.html</context>
           <context context-type="linenumber">191</context>
@@ -5382,7 +5382,7 @@ Link hết hạn sau 1 giờ.</target>
       </trans-unit>
       <trans-unit id="2489767671380266270" datatype="html">
         <source>Vidiverse</source>
-        <target state="translated">Mạng lưới Stream Live</target>
+        <target state="translated">Mạng lưới PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+search/search-filters.component.html</context>
           <context context-type="linenumber">243</context>
@@ -5680,9 +5680,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">62</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2096267508110459899" datatype="html" xml:space="preserve">
-        <source><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatible<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> that also supports <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>custom Stream Live HTML tags<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> cũng được hỗ trợ <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>tùy chỉnh thẻ HTML Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
+      <trans-unit id="5327985614257019464" datatype="html" xml:space="preserve">
+        <source><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown compatible<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> that also supports <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>custom PROFESSIONAL PHOTOGRAPHERS HTML tags<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated"><x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://en.wikipedia.org/wiki/Markdown#Example&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>Markdown<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> cũng được hỗ trợ <x id="START_LINK_1" equiv-text="&lt;a class=&quot;text-decoration-underline&quot; href=&quot;https://docs.joinpeertube.org/api/custom-client-markup&quot; target=&quot;_blank&quot; rel=&quot;noreferrer noopener&quot;&gt;"/>tùy chỉnh thẻ HTML PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-custom-markup/custom-markup-help.component.html</context>
           <context context-type="linenumber">2,3</context>
@@ -6280,9 +6280,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">8</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="674735790904265013" datatype="html" xml:space="preserve">
-        <source>Chapters can also be set in the video description. Check the format <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>in the Stream Live documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
-        <target state="translated">Các phân cảnh cũng có thể được thiết lập trong phần mô tả video. Kiểm tra định dạng <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>trong tài liệu Stream Live<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
+      <trans-unit id="8203979184819754927" datatype="html" xml:space="preserve">
+        <source>Chapters can also be set in the video description. Check the format <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>in the PROFESSIONAL PHOTOGRAPHERS documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
+        <target state="translated">Các phân cảnh cũng có thể được thiết lập trong phần mô tả video. Kiểm tra định dạng <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/use/create-upload-video#chapters&quot; target=&quot;_blank&quot;&gt;"/>trong tài liệu PROFESSIONAL PHOTOGRAPHERS<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+videos-publish-manage/shared-manage/chapters/video-chapters.component.html</context>
           <context context-type="linenumber">14</context>
@@ -8216,7 +8216,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="8597081746599886768" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; any user &lt;strong&gt;to register&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;Cho phép&lt;/strong&gt; mọi người dùng &lt;strong&gt;được đăng ký&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">168</context>
@@ -8225,7 +8225,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="801162573289021003" datatype="html" xml:space="preserve">
         <source>Allow users to &lt;strong&gt;apply for registration&lt;/strong&gt; on your platform</source>
         <target state="translated">Cho phép người dùng &lt;strong&gt;đăng ký&lt;/strong&gt; máy chủ của bạn</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">178</context>
@@ -8234,7 +8234,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="7806027071187877900" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Disable&lt;/strong&gt; user &lt;strong&gt;registration&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;Không cho phép&lt;/strong&gt; người dùng &lt;strong&gt;đăng ký&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">188</context>
@@ -8243,7 +8243,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="3048784583227512257" datatype="html" xml:space="preserve">
         <source>Require &lt;strong&gt;moderator approval&lt;/strong&gt; for videos published by your community</source>
         <target state="translated">Bắt buộc &lt;strong&gt;kiểm duyệt thủ công&lt;/strong&gt; đối với video đăng từ cộng đồng của bạn</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">199</context>
@@ -8252,7 +8252,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="5342918468732313132" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; new users &lt;strong&gt;from uploading videos&lt;/strong&gt; (can be changed by moderators)</source>
         <target state="translated">&lt;strong&gt;Ngăn chặn&lt;/strong&gt; những người dùng mới &lt;strong&gt;đăng video&lt;/strong&gt; (kiểm duyệt viên có thể thay đổi)</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">226</context>
@@ -8261,7 +8261,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="8937536900458817451" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Not limit the amount of videos&lt;/strong&gt; new users can upload</source>
         <target state="translated">&lt;strong&gt;không giới hạn số lượng video&lt;/strong&gt; mà người dùng mới có thể tải lên</target>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">230</context>
@@ -8270,7 +8270,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="6750683208657917557" datatype="html" xml:space="preserve">
         <source>Set &lt;strong&gt;video quota to <x id="PH" equiv-text="getBytes(this.videoQuota, 0)"/>&lt;/strong&gt; for new users (can be changed by moderators)</source>
         <target state="translated">Đặt &lt;strong&gt;hạn mức video thành <x id="PH" equiv-text="getBytes(this.videoQuota, 0)"/>&lt;/strong&gt; cho những người dùng mới (kiểm duyệt viên có thể thay đổi)</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">234</context>
@@ -8279,7 +8279,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="5663976721315204489" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to import and synchronize&lt;/strong&gt; videos from remote platforms (YouTube, Vimeo...)</source>
         <target state="translated">&lt;strong&gt;Cho phép&lt;/strong&gt; người dùng &lt;strong&gt;nhập và đồng bộ hóa&lt;/strong&gt; video từ nền tảng khác (YouTube, Vimeo...)</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">260</context>
@@ -8288,7 +8288,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="4936759942517379026" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; your users &lt;strong&gt;from importing videos&lt;/strong&gt; from remote platforms</source>
         <target state="translated">&lt;strong&gt;Ngăn chặn&lt;/strong&gt; người dùng &lt;strong&gt;nhập video&lt;/strong&gt; từ nền tảng khác</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">265</context>
@@ -8297,7 +8297,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="7110073515390971316" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to stream lives&lt;/strong&gt; and chat with their viewers using the &lt;strong&gt;Livechat&lt;/strong&gt; plugin</source>
         <target state="translated">&lt;strong&gt;Cho phép&lt;/strong&gt; người dùng &lt;strong&gt;phát trực tiếp&lt;/strong&gt; và chat với người xem bằng &lt;strong&gt;Livechat&lt;/strong&gt; tiện ích</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">284</context>
@@ -8306,7 +8306,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="3769529336397241157" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; your users from running &lt;strong&gt;live streams&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;Ngăn chặn&lt;/strong&gt; người dùng &lt;strong&gt;phát trực tiếp&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">288</context>
@@ -8315,7 +8315,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="3112814596265051794" datatype="html" xml:space="preserve">
         <source>Set the &lt;strong&gt;default video privacy&lt;/strong&gt; to &lt;strong&gt;Internal&lt;/strong&gt;</source>
         <target state="translated">Đặt &lt;strong&gt;chính sách mặc định video&lt;/strong&gt; thành &lt;strong&gt;Nội bộ&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">306</context>
@@ -8324,7 +8324,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="4274451041982561878" datatype="html" xml:space="preserve">
         <source>Set the &lt;strong&gt;default video privacy&lt;/strong&gt; to &lt;strong&gt;Public&lt;/strong&gt;</source>
         <target state="translated">Đặt &lt;strong&gt;chính sách mặc định video&lt;/strong&gt; thành &lt;strong&gt;Công khai&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">310</context>
@@ -8333,7 +8333,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="8003967585929454038" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Require approval&lt;/strong&gt; by default of new video comment</source>
         <target state="translated">&lt;strong&gt;Bắt buộc duyệt&lt;/strong&gt; bình luận video mới theo mặc định</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">326</context>
@@ -8346,12 +8346,12 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">341</context>
         </context-group>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
       </trans-unit>
       <trans-unit id="4418462159149044975" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Enable P2P streaming&lt;/strong&gt; by default for anonymous and new users</source>
         <target state="translated">&lt;strong&gt;Bật phát P2P&lt;/strong&gt; cho người dùng mới và ẩn danh theo mặc định</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">363</context>
@@ -8360,7 +8360,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="168249800849144901" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Disable P2P streaming&lt;/strong&gt; by default for anonymous and new users</source>
         <target state="translated">&lt;strong&gt;Tắt phát P2P&lt;/strong&gt; cho người dùng mới và ẩn danh theo mặc định</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">367</context>
@@ -8369,7 +8369,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="3562838477245844067" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; external platforms/users to &lt;strong&gt;subscribe&lt;/strong&gt; to your content</source>
         <target state="translated">&lt;strong&gt;Cho phép&lt;/strong&gt; máy chủ/người dùng khác &lt;strong&gt;đăng ký&lt;/strong&gt; nội dung của bạn</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">389</context>
@@ -8378,7 +8378,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="3834301287198491897" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Prevent&lt;/strong&gt; external platforms/users to &lt;strong&gt;subscribe to your content&lt;/strong&gt;</source>
         <target state="translated">&lt;strong&gt;Ngăn chặn&lt;/strong&gt; máy chủ/người dùng khác &lt;strong&gt;đăng ký nội dung của bạn&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">394</context>
@@ -8387,7 +8387,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="2421351872465897229" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Save a copy&lt;/strong&gt; of the uploaded video file</source>
         <target state="translated">&lt;strong&gt;Lưu một bản sao&lt;/strong&gt; của tệp video đã tải lên</target>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">411</context>
@@ -8396,7 +8396,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="3196732949948954586" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Allow&lt;/strong&gt; your users &lt;strong&gt;to replace a video&lt;/strong&gt; that has already been published</source>
         <target state="translated">&lt;strong&gt;Cho phép&lt;/strong&gt; người dùng &lt;strong&gt;thay thế video&lt;/strong&gt; đã được đăng từ trước</target>
-        <note priority="1" from="description">bullet point of "Stream Live will:"</note>
+        <note priority="1" from="description">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">429</context>
@@ -8405,7 +8405,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="1216660260185422329" datatype="html" xml:space="preserve">
         <source>Set &lt;a href="https://sepiasearch.org" target="_blank"&gt;SepiaSearch&lt;/a&gt; as &lt;strong&gt;default search engine&lt;/strong&gt;</source>
         <target state="translated">Đặt &lt;a href="https://sepiasearch.org" target="_blank"&gt;SepiaSearch&lt;/a&gt; thành &lt;strong&gt;công cụ tìm kiếm mặc định&lt;/strong&gt;</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">464</context>
@@ -8414,7 +8414,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="7258464719094694611" datatype="html" xml:space="preserve">
         <source>&lt;strong&gt;Enable automatic transcription&lt;/strong&gt; of videos to create subtitles and improve accessibility</source>
         <target state="translated">&lt;strong&gt;Bật phiên âm tự động&lt;/strong&gt; của video để tạo phụ đề và cải thiện khả năng hiển thị</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">481</context>
@@ -8423,7 +8423,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="8115142822298621193" datatype="html" xml:space="preserve">
         <source>The plugin &lt;strong&gt;must be configured&lt;/strong&gt; after the pre-configuration wizard confirmation.</source>
         <target state="translated">Tiện ích &lt;strong&gt;phải được cấu hình&lt;/strong&gt; sau khi xác nhận bằng trình hướng dẫn tiền cấu hình.</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">491</context>
@@ -8432,7 +8432,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="7555586666437103751" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;LDAP&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">Cài đặt &lt;strong&gt;LDAP&lt;/strong&gt; tiện ích xác thực.</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">495</context>
@@ -8441,7 +8441,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="6740504336459164358" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;SAML 2.0&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">Cài đặt &lt;strong&gt;SAML 2.0&lt;/strong&gt; tiện ích xác thực.</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">501</context>
@@ -8450,7 +8450,7 @@ Link hết hạn sau 1 giờ.</target>
       <trans-unit id="5853661417734866559" datatype="html" xml:space="preserve">
         <source>Install the &lt;strong&gt;OpenID Connect&lt;/strong&gt; authentication plugin.</source>
         <target state="translated">Cài đặt &lt;strong&gt;OpenID Connect&lt;/strong&gt; tiện ích xác thực.</target>
-        <note from="description" priority="1">bullet point of "Stream Live will:"</note>
+        <note from="description" priority="1">bullet point of "PROFESSIONAL PHOTOGRAPHERS will:"</note>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/usage-type.model.ts</context>
           <context context-type="linenumber">507</context>
@@ -8472,9 +8472,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">216</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="461872715205758843" datatype="html">
-        <source>Display Stream Live button link</source>
-        <target state="translated">Hiện biểu tượng Stream Live</target>
+      <trans-unit id="7785843419254168595" datatype="html">
+        <source>Display PROFESSIONAL PHOTOGRAPHERS button link</source>
+        <target state="translated">Hiện biểu tượng PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-share-modal/share-video.component.html</context>
           <context context-type="linenumber">225</context>
@@ -9116,9 +9116,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">63</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="751011518444973295" datatype="html" xml:space="preserve">
-        <source>You can comment using an account on any ActivityPub-compatible instance (Stream Live/Mastodon account for example).</source>
-        <target state="translated">Bạn có thể bình luận bằng tài khoản trên bất kỳ nền tảng ActivityPub nào (ví dụ: tài khoản Stream Live/Mastodon).</target>
+      <trans-unit id="8283980690659894146" datatype="html" xml:space="preserve">
+        <source>You can comment using an account on any ActivityPub-compatible instance (PROFESSIONAL PHOTOGRAPHERS/Mastodon account for example).</source>
+        <target state="translated">Bạn có thể bình luận bằng tài khoản trên bất kỳ nền tảng ActivityPub nào (ví dụ: tài khoản PROFESSIONAL PHOTOGRAPHERS/Mastodon).</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+video-watch/shared/comment/video-comment-add.component.html</context>
           <context context-type="linenumber">72,73</context>
@@ -9381,9 +9381,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1387047133006383832" datatype="html" xml:space="preserve">
-        <source>A directory containing an export in custom Stream Live JSON format that can be used to re-import your account on another Stream Live instance</source>
-        <target state="translated">Thư mục chứa file xuất ở định dạng JSON Stream Live tùy chỉnh có thể được sử dụng để nhập lại tài khoản của bạn trên một máy chủ Stream Live khác</target>
+      <trans-unit id="7505941580064208732" datatype="html" xml:space="preserve">
+        <source>A directory containing an export in custom PROFESSIONAL PHOTOGRAPHERS JSON format that can be used to re-import your account on another PROFESSIONAL PHOTOGRAPHERS instance</source>
+        <target state="translated">Thư mục chứa file xuất ở định dạng JSON PROFESSIONAL PHOTOGRAPHERS tùy chỉnh có thể được sử dụng để nhập lại tài khoản của bạn trên một máy chủ PROFESSIONAL PHOTOGRAPHERS khác</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-export.component.html</context>
           <context context-type="linenumber">29</context>
@@ -11738,9 +11738,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6894325161302143779" datatype="html">
-        <source>This plugin is developed by Framasoft, the not-for-profit that develops Stream Live</source>
-        <target state="translated">Plugin này được phát triển bởi Framasoft, tổ chức phi lợi nhuận phát triển Stream Live</target>
+      <trans-unit id="3602185809822091096" datatype="html">
+        <source>This plugin is developed by Framasoft, the not-for-profit that develops PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Plugin này được phát triển bởi Framasoft, tổ chức phi lợi nhuận phát triển PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/plugins/plugin-search/plugin-search.component.html</context>
           <context context-type="linenumber">48</context>
@@ -11754,9 +11754,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">49</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3124362875622956505" datatype="html">
-        <source>This plugin is recommended by Framasoft, the not-for-profit that develops Stream Live</source>
-        <target state="translated">Plugin này được đề xuất bởi Framasoft, tổ chức phi lợi nhuận phát triển Stream Live</target>
+      <trans-unit id="7287797655285767417" datatype="html">
+        <source>This plugin is recommended by Framasoft, the not-for-profit that develops PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Plugin này được đề xuất bởi Framasoft, tổ chức phi lợi nhuận phát triển PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/plugins/plugin-search/plugin-search.component.html</context>
           <context context-type="linenumber">53</context>
@@ -12154,9 +12154,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">194</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2004228313824724753" datatype="html">
-        <source>These logs only come from the primary Stream Live process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </source>
-        <target state="translated">Các log này chỉ đến từ tiến trình Stream Live chính: <x id="ICU" xid="4109582258601121399" equiv-text="{secondariesUp, plural, =1 {1 tiến trình phụ} other {{{ secondariesUp }} tiến trình phụ}}"/> đang chạy, và log của chúng không được hiển thị ở đây. Hãy kiểm tra các tệp log của từng tiến trình phụ để lấy log của chúng. </target>
+      <trans-unit id="6177879207796097445" datatype="html">
+        <source>These logs only come from the primary PROFESSIONAL PHOTOGRAPHERS process: <x id="ICU" equiv-text="{secondariesUp, plural, =1 {1 secondary process is} other {{{ secondariesUp }} secondary processes are}}" xid="4109582258601121399"/> also running, and their logs are not displayed here. Check the log files of each secondary process to get their logs. </source>
+        <target state="translated">Các log này chỉ đến từ tiến trình PROFESSIONAL PHOTOGRAPHERS chính: <x id="ICU" xid="4109582258601121399" equiv-text="{secondariesUp, plural, =1 {1 tiến trình phụ} other {{{ secondariesUp }} tiến trình phụ}}"/> đang chạy, và log của chúng không được hiển thị ở đây. Hãy kiểm tra các tệp log của từng tiến trình phụ để lấy log của chúng. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/logs/logs.component.html</context>
           <context context-type="linenumber">3,8</context>
@@ -12450,9 +12450,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">141</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4155287612780217181" datatype="html" xml:space="preserve">
-        <source>Process uploaded videos so that they are streamable on any device. Although this is costly in terms of resources, it is a critical part of Stream Live, so proceed with caution.</source>
-        <target state="translated">Xử lý video đã tải lên để chúng có thể phát trực tuyến trên mọi thiết bị. Mặc dù tốn tài nguyên, nhưng đây là một phần quan trọng của Stream Live, vì vậy hãy tiến hành thận trọng.</target>
+      <trans-unit id="7349716691475507781" datatype="html" xml:space="preserve">
+        <source>Process uploaded videos so that they are streamable on any device. Although this is costly in terms of resources, it is a critical part of PROFESSIONAL PHOTOGRAPHERS, so proceed with caution.</source>
+        <target state="translated">Xử lý video đã tải lên để chúng có thể phát trực tuyến trên mọi thiết bị. Mặc dù tốn tài nguyên, nhưng đây là một phần quan trọng của PROFESSIONAL PHOTOGRAPHERS, vì vậy hãy tiến hành thận trọng.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">13</context>
@@ -12866,9 +12866,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">317</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5692455162949764935" datatype="html">
-        <source>How will you finance the Stream Live server?</source>
-        <target state="translated">Bạn sẽ lấy kinh phí từ đâu để duy trì máy chủ Stream Live này?</target>
+      <trans-unit id="1268089503726292530" datatype="html">
+        <source>How will you finance the PROFESSIONAL PHOTOGRAPHERS server?</source>
+        <target state="translated">Bạn sẽ lấy kinh phí từ đâu để duy trì máy chủ PROFESSIONAL PHOTOGRAPHERS này?</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
           <context context-type="linenumber">326</context>
@@ -13810,9 +13810,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">891</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8871881748414318763" datatype="html" xml:space="preserve">
-        <source>Video quota (daily quota is not taken into account) is also checked for each video when Stream Live is processing the import</source>
-        <target state="translated">Hạn mức video (không tính đến mức hàng ngày) cũng được kiểm tra cho từng video khi Stream Live đang xử lý quá trình nhập</target>
+      <trans-unit id="5845460960699567185" datatype="html" xml:space="preserve">
+        <source>Video quota (daily quota is not taken into account) is also checked for each video when PROFESSIONAL PHOTOGRAPHERS is processing the import</source>
+        <target state="translated">Hạn mức video (không tính đến mức hàng ngày) cũng được kiểm tra cho từng video khi PROFESSIONAL PHOTOGRAPHERS đang xử lý quá trình nhập</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context>
           <context context-type="linenumber">892</context>
@@ -13826,9 +13826,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">902</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7382592688845785776" datatype="html" xml:space="preserve">
-        <source>Users can export their Stream Live data in a .zip for backup or re-import. Only one export at a time is allowed per user</source>
-        <target state="translated">Người dùng có thể xuất dữ liệu Stream Live của họ ở dạng .zip để sao lưu hoặc nhập lại. Mỗi người dùng chỉ được phép xuất một lần tại một thời điểm</target>
+      <trans-unit id="4968226785393701784" datatype="html" xml:space="preserve">
+        <source>Users can export their PROFESSIONAL PHOTOGRAPHERS data in a .zip for backup or re-import. Only one export at a time is allowed per user</source>
+        <target state="translated">Người dùng có thể xuất dữ liệu PROFESSIONAL PHOTOGRAPHERS của họ ở dạng .zip để sao lưu hoặc nhập lại. Mỗi người dùng chỉ được phép xuất một lần tại một thời điểm</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-general.component.html</context>
           <context context-type="linenumber">904</context>
@@ -14142,9 +14142,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">23</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1130193148795579728" datatype="html" xml:space="preserve">
-        <source>This is just an extra information injected in Stream Live HTML that is required by Twitter/X. If you don't have a Twitter/X account, just leave the default value.</source>
-        <target state="translated">Đây chỉ là thông tin bổ sung được đưa vào HTML Stream Live được Twitter/X yêu cầu. Nếu bạn không có tài khoản Twitter/X, chỉ cần để giá trị mặc định.</target>
+      <trans-unit id="5056410684001546620" datatype="html" xml:space="preserve">
+        <source>This is just an extra information injected in PROFESSIONAL PHOTOGRAPHERS HTML that is required by Twitter/X. If you don't have a Twitter/X account, just leave the default value.</source>
+        <target state="translated">Đây chỉ là thông tin bổ sung được đưa vào HTML PROFESSIONAL PHOTOGRAPHERS được Twitter/X yêu cầu. Nếu bạn không có tài khoản Twitter/X, chỉ cần để giá trị mặc định.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-advanced.component.html</context>
           <context context-type="linenumber">25</context>
@@ -14378,9 +14378,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">256</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5064665323348656014" datatype="html" xml:space="preserve">
-        <source>new live transcoding profiles can be added by Stream Live plugins</source>
-        <target state="translated">hồ sơ chuyển mã phát trực tiếp có thể thêm bằng những tiện ích của Stream Live</target>
+      <trans-unit id="4352016822024909929" datatype="html" xml:space="preserve">
+        <source>new live transcoding profiles can be added by PROFESSIONAL PHOTOGRAPHERS plugins</source>
+        <target state="translated">hồ sơ chuyển mã phát trực tiếp có thể thêm bằng những tiện ích của PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-live.component.html</context>
           <context context-type="linenumber">257</context>
@@ -14722,9 +14722,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">125</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6616192208671721052" datatype="html" xml:space="preserve">
-        <source>If enabled, remote Stream Live instances &lt; 6.3.0 won't be able to play these videos</source>
-        <target state="translated">Nếu bật, những máy chủ Stream Live &lt; 6.3.0 khác sẽ không thể phát các video này</target>
+      <trans-unit id="3636851222195198844" datatype="html" xml:space="preserve">
+        <source>If enabled, remote PROFESSIONAL PHOTOGRAPHERS instances &lt; 6.3.0 won't be able to play these videos</source>
+        <target state="translated">Nếu bật, những máy chủ PROFESSIONAL PHOTOGRAPHERS &lt; 6.3.0 khác sẽ không thể phát các video này</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">127</context>
@@ -14882,9 +14882,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">264</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8477680148465787011" datatype="html">
-        <source>new transcoding profiles can be added by Stream Live plugins</source>
-        <target state="translated">bản mẫu chuyển độ phân giải mới có thể thêm thông qua những tiện ích của Stream Live</target>
+      <trans-unit id="4895942604142389258" datatype="html">
+        <source>new transcoding profiles can be added by PROFESSIONAL PHOTOGRAPHERS plugins</source>
+        <target state="translated">bản mẫu chuyển độ phân giải mới có thể thêm thông qua những tiện ích của PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">265</context>
@@ -15386,9 +15386,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">166</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="3620521232459666424" datatype="html" xml:space="preserve">
-        <source>Advanced modifications to your Stream Live platform if creating a plugin or a theme is overkill.</source>
-        <target state="translated">Những sửa đổi nâng cao cho máy chủ Stream Live của bạn nếu việc tạo tiện ích hoặc chủ đề là quá mức cần thiết.</target>
+      <trans-unit id="4992937393027594485" datatype="html" xml:space="preserve">
+        <source>Advanced modifications to your PROFESSIONAL PHOTOGRAPHERS platform if creating a plugin or a theme is overkill.</source>
+        <target state="translated">Những sửa đổi nâng cao cho máy chủ PROFESSIONAL PHOTOGRAPHERS của bạn nếu việc tạo tiện ích hoặc chủ đề là quá mức cần thiết.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-customization.component.html</context>
           <context context-type="linenumber">168</context>
@@ -15822,9 +15822,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">126</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7306704247111311198" datatype="html" xml:space="preserve">
-        <source>Stream Live uses this setting to explain to your users which law they must follow in the "About" pages</source>
-        <target state="translated">Stream Live sử dụng cài đặt này để giải thích cho thành viên của bạn về luật mà họ phải tuân theo trong trang "Giới thiệu"</target>
+      <trans-unit id="6636546232475747912" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS uses this setting to explain to your users which law they must follow in the "About" pages</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS sử dụng cài đặt này để giải thích cho thành viên của bạn về luật mà họ phải tuân theo trong trang "Giới thiệu"</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
           <context context-type="linenumber">127</context>
@@ -15858,9 +15858,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">169</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7579761955862278325" datatype="html" xml:space="preserve">
-        <source>Explain to your users how to support your platform. If set, Stream Live will display a "Support" button in "About" instance pages</source>
-        <target state="translated">Giải thích cho người dùng cách hỗ trợ nền tảng của bạn. Nếu được thiết lập, Stream Live sẽ hiển thị nút "Hỗ trợ" trong trang "Giới thiệu" máy chủ</target>
+      <trans-unit id="4258407251597587206" datatype="html" xml:space="preserve">
+        <source>Explain to your users how to support your platform. If set, PROFESSIONAL PHOTOGRAPHERS will display a "Support" button in "About" instance pages</source>
+        <target state="translated">Giải thích cho người dùng cách hỗ trợ nền tảng của bạn. Nếu được thiết lập, PROFESSIONAL PHOTOGRAPHERS sẽ hiển thị nút "Hỗ trợ" trong trang "Giới thiệu" máy chủ</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-information.component.html</context>
           <context context-type="linenumber">154</context>
@@ -16986,9 +16986,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">27</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5772468673098628741" datatype="html" xml:space="preserve">
-        <source>Browse videos on Stream Live to add them in your playlist.</source>
-        <target state="translated">Duyệt video trên Stream Live để thêm chúng vào danh sách phát của bạn.</target>
+      <trans-unit id="6907748618475955688" datatype="html" xml:space="preserve">
+        <source>Browse videos on PROFESSIONAL PHOTOGRAPHERS to add them in your playlist.</source>
+        <target state="translated">Duyệt video trên PROFESSIONAL PHOTOGRAPHERS để thêm chúng vào danh sách phát của bạn.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-library/my-video-playlists/my-video-playlist-elements.component.html</context>
           <context context-type="linenumber">28,29</context>
@@ -17358,9 +17358,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2844903268927864354" datatype="html">
-        <source>If you need help using Stream Live, you can have a look at the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
-        <target state="translated">Nếu bạn cần trợ giúp sử dụng Stream Live, hãy xem qua <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>tài liệu<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
+      <trans-unit id="4207697824493512372" datatype="html">
+        <source>If you need help using PROFESSIONAL PHOTOGRAPHERS, you can have a look at the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </source>
+        <target state="translated">Nếu bạn cần trợ giúp sử dụng PROFESSIONAL PHOTOGRAPHERS, hãy xem qua <x id="START_LINK" ctype="x-a" equiv-text="&lt;a class=&quot;link-orange&quot; href=&quot;https://docs.joinpeertube.org/use/setup-account&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>tài liệu<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/>. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/shared/signup-success-after-email.component.html</context>
           <context context-type="linenumber">16</context>
@@ -17698,9 +17698,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">14,15</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5593276939675704392" datatype="html">
-        <source>Stream Live</source>
-        <target state="translated">Stream Live</target>
+      <trans-unit id="9191981644645707150" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about.component.ts</context>
           <context context-type="linenumber">47</context>
@@ -17910,9 +17910,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">5</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="293698378621318290" datatype="html">
-        <source>Stream Live is a self-hosted ActivityPub-federated video streaming platform using P2P directly in your web browser.</source>
-        <target state="translated">Stream Live là một nền tảng lưu trữ và truyền tải video liên hợp ActivityPub, sử dụng P2P trực tiếp trên trình duyệt của bạn.</target>
+      <trans-unit id="1149483614808368625" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS is a self-hosted ActivityPub-federated video streaming platform using P2P directly in your web browser.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS là một nền tảng lưu trữ và truyền tải video liên hợp ActivityPub, sử dụng P2P trực tiếp trên trình duyệt của bạn.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">10</context>
@@ -17934,9 +17934,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="796130714045828689" datatype="html">
-        <source>Use Stream Live documentation</source>
-        <target state="translated">Đọc tài liệu Stream Live</target>
+      <trans-unit id="4978596065893933228" datatype="html">
+        <source>Use PROFESSIONAL PHOTOGRAPHERS documentation</source>
+        <target state="translated">Đọc tài liệu PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">28</context>
@@ -17950,9 +17950,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8340233596605614545" datatype="html">
-        <source>Stream Live Applications</source>
-        <target state="translated">Ứng dụng Stream Live</target>
+      <trans-unit id="4536391755405530776" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS Applications</source>
+        <target state="translated">Ứng dụng PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">40</context>
@@ -17966,17 +17966,17 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6029200684069811099" datatype="html">
-        <source>Contribute on Stream Live</source>
-        <target state="translated">Đóng góp cho Stream Live</target>
+      <trans-unit id="5068408457085012952" datatype="html">
+        <source>Contribute on PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Đóng góp cho PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">52</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="576775656496579395" datatype="html">
-        <source>Want to help to improve Stream Live? You can translate the web interface, give your feedback or directly contribute to the code!</source>
-        <target state="translated">Bạn muốn cải thiện Stream Live? Hãy giúp dịch giao diện web, báo lỗi hoặc trực tiếp chỉnh sửa mã nguồn!</target>
+      <trans-unit id="8015457261398609689" datatype="html">
+        <source>Want to help to improve PROFESSIONAL PHOTOGRAPHERS? You can translate the web interface, give your feedback or directly contribute to the code!</source>
+        <target state="translated">Bạn muốn cải thiện PROFESSIONAL PHOTOGRAPHERS? Hãy giúp dịch giao diện web, báo lỗi hoặc trực tiếp chỉnh sửa mã nguồn!</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/about-peertube/about-peertube.component.html</context>
           <context context-type="linenumber">56</context>
@@ -18078,9 +18078,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6327033736411694236" datatype="html">
-        <source>About Stream Live</source>
-        <target state="translated">Về Stream Live</target>
+      <trans-unit id="8962875605064705041" datatype="html">
+        <source>About PROFESSIONAL PHOTOGRAPHERS</source>
+        <target state="translated">Về PROFESSIONAL PHOTOGRAPHERS</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+about/routes.ts</context>
           <context context-type="linenumber">33</context>
@@ -18250,9 +18250,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">100</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="346452715576669399" datatype="html">
-        <source>Stream Live is creating your account...</source>
-        <target state="translated">Stream Live đang tạo tài khoản cho bạn...</target>
+      <trans-unit id="6699371171127417985" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS is creating your account...</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS đang tạo tài khoản cho bạn...</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+signup/+register/register.component.html</context>
           <context context-type="linenumber">105</context>
@@ -19036,9 +19036,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">59</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8008020299641094391" datatype="html" xml:space="preserve">
-        <source>"Split audio and video" must be enabled for the Stream Live player to propose an "Audio only" resolution to users</source>
-        <target state="translated">"Tách âm thanh và video" phải được bật để trình phát Stream Live đề xuất độ phân giải "Chỉ âm thanh" cho người dùng</target>
+      <trans-unit id="9146219550725698023" datatype="html" xml:space="preserve">
+        <source>"Split audio and video" must be enabled for the PROFESSIONAL PHOTOGRAPHERS player to propose an "Audio only" resolution to users</source>
+        <target state="translated">"Tách âm thanh và video" phải được bật để trình phát PROFESSIONAL PHOTOGRAPHERS đề xuất độ phân giải "Chỉ âm thanh" cho người dùng</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-admin/admin-config.service.ts</context>
           <context context-type="linenumber">61</context>
@@ -19204,9 +19204,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">182</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7397499636251018731" datatype="html">
-        <source>Estimating a server's capacity to transcode and stream videos isn't easy and we can't tune Stream Live automatically.</source>
-        <target state="translated">Việc ước tính khả năng chuyển mã và phát trực tuyến video của máy chủ không dễ dàng và chúng tôi không thể tự động điều chỉnh Stream Live.</target>
+      <trans-unit id="5338009113468520197" datatype="html">
+        <source>Estimating a server's capacity to transcode and stream videos isn't easy and we can't tune PROFESSIONAL PHOTOGRAPHERS automatically.</source>
+        <target state="translated">Việc ước tính khả năng chuyển mã và phát trực tuyến video của máy chủ không dễ dàng và chúng tôi không thể tự động điều chỉnh PROFESSIONAL PHOTOGRAPHERS.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/config/pages/admin-config-vod.component.html</context>
           <context context-type="linenumber">20</context>
@@ -20744,9 +20744,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">3</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="471515310587777466" datatype="html">
-        <source>Stream Live thinks your web browser public IP is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</source>
-        <target state="translated">Stream Live nghĩ địa chỉ IP trên trình duyệt của bạn là <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</target>
+      <trans-unit id="666470295839046888" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS thinks your web browser public IP is <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS nghĩ địa chỉ IP trên trình duyệt của bạn là <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/><x id="INTERPOLATION" equiv-text="{{ debug?.ip }}"/><x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/debug/debug.component.html</context>
           <context context-type="linenumber">5</context>
@@ -20816,9 +20816,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">25,26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4299591040713992719" datatype="html" xml:space="preserve">
-        <source>Stream Live can send all available email templates to the following email address</source>
-        <target state="translated">Stream Live có thể gửi tất cả các mẫu email có sẵn đến địa chỉ email sau</target>
+      <trans-unit id="3798012454162639214" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS can send all available email templates to the following email address</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS có thể gửi tất cả các mẫu email có sẵn đến địa chỉ email sau</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/system/debug/debug.component.html</context>
           <context context-type="linenumber">26,27</context>
@@ -21184,8 +21184,8 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">52</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5919605085915842837" datatype="html" xml:space="preserve">
-        <source>Stream Live selects the appropriate theme depending on web browser preferences</source>
+      <trans-unit id="8984690974437879776" datatype="html" xml:space="preserve">
+        <source>PROFESSIONAL PHOTOGRAPHERS selects the appropriate theme depending on web browser preferences</source>
         <target state="translated">Giống trình duyệt</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/theme/theme.service.ts</context>
@@ -21556,9 +21556,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="4546735499982572925" datatype="html">
-        <source>Emails are not enabled on this instance so Stream Live won't be able to send an email explaining accounts have been created.</source>
-        <target state="translated">Tính năng gửi email chưa được kích hoạt trên phiên bản này, do đó Stream Live sẽ không thể gửi email thông báo rằng các tài khoản đã được tạo.</target>
+      <trans-unit id="2445018009721391748" datatype="html">
+        <source>Emails are not enabled on this instance so PROFESSIONAL PHOTOGRAPHERS won't be able to send an email explaining accounts have been created.</source>
+        <target state="translated">Tính năng gửi email chưa được kích hoạt trên phiên bản này, do đó PROFESSIONAL PHOTOGRAPHERS sẽ không thể gửi email thông báo rằng các tài khoản đã được tạo.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context>
           <context context-type="linenumber">65</context>
@@ -21572,9 +21572,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">78</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6343918802503991652" datatype="html">
-        <source>Emails are not enabled on this instance so Stream Live won't be able to send an email explaining registration requests have been rejected.</source>
-        <target state="translated">Tính năng gửi email chưa được kích hoạt trên phiên bản này, do đó Stream Live sẽ không thể gửi email thông báo rằng các yêu cầu đăng ký đã bị từ chối.</target>
+      <trans-unit id="9168756967246466626" datatype="html">
+        <source>Emails are not enabled on this instance so PROFESSIONAL PHOTOGRAPHERS won't be able to send an email explaining registration requests have been rejected.</source>
+        <target state="translated">Tính năng gửi email chưa được kích hoạt trên phiên bản này, do đó PROFESSIONAL PHOTOGRAPHERS sẽ không thể gửi email thông báo rằng các yêu cầu đăng ký đã bị từ chối.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+admin/moderation/registration-list/process-registration-modal.component.html</context>
           <context context-type="linenumber">89</context>
@@ -22624,9 +22624,9 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">109</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5742560084368072056" datatype="html">
-        <source>A new Stream Live version is available</source>
-        <target state="translated">Stream Live có bản cập nhật mới</target>
+      <trans-unit id="4257494910122960507" datatype="html">
+        <source>A new PROFESSIONAL PHOTOGRAPHERS version is available</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS có bản cập nhật mới</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-settings/my-account-notification-preferences/my-account-notification-preferences.component.ts</context>
           <context context-type="linenumber">110</context>
@@ -22836,17 +22836,17 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6924274145651501854" datatype="html" xml:space="preserve">
-        <source>You can subscribe to the channel via any ActivityPub-capable fediverse instance (Stream Live or Mastodon for example).</source>
-        <target state="translated">Bạn có thể đăng ký theo dõi kênh thông qua bất kỳ máy chủ liên hợp nào hỗ trợ ActivityPub (ví dụ: Stream Live hoặc Mastodon).</target>
+      <trans-unit id="4101313319013676567" datatype="html" xml:space="preserve">
+        <source>You can subscribe to the channel via any ActivityPub-capable fediverse instance (PROFESSIONAL PHOTOGRAPHERS or Mastodon for example).</source>
+        <target state="translated">Bạn có thể đăng ký theo dõi kênh thông qua bất kỳ máy chủ liên hợp nào hỗ trợ ActivityPub (ví dụ: PROFESSIONAL PHOTOGRAPHERS hoặc Mastodon).</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-user-subscription/remote-subscribe.component.html</context>
           <context context-type="linenumber">25,26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="7681488690501069900" datatype="html" xml:space="preserve">
-        <source>You can interact with this via any ActivityPub-capable fediverse instance (Stream Live or Mastodon for example).</source>
-        <target state="translated">Bạn có thể tương tác thông qua bất kỳ máy chủ fediverse nào có hỗ trợ ActivityPub (ví dụ: Stream Live hoặc Mastodon).</target>
+      <trans-unit id="2761901127491651884" datatype="html" xml:space="preserve">
+        <source>You can interact with this via any ActivityPub-capable fediverse instance (PROFESSIONAL PHOTOGRAPHERS or Mastodon for example).</source>
+        <target state="translated">Bạn có thể tương tác thông qua bất kỳ máy chủ fediverse nào có hỗ trợ ActivityPub (ví dụ: PROFESSIONAL PHOTOGRAPHERS hoặc Mastodon).</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-user-subscription/remote-subscribe.component.html</context>
           <context context-type="linenumber">31,32</context>
@@ -24636,10 +24636,10 @@ Link hết hạn sau 1 giờ.</target>
           <context context-type="linenumber">77</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="6311125240007785484" datatype="html">
+      <trans-unit id="4281716947120307262" datatype="html">
         <source>Cannot retrieve OAuth Client credentials: <x id="PH" equiv-text="err.message"/>.
-Ensure you have correctly configured Stream Live (config/ directory), in particular the "webserver" section.</source>
-        <target state="translated">Không thể truy xuất thông tin đăng nhập ứng dụng khách OAuth: <x id="PH" equiv-text="err.text"/>. Hãy chắc rằng bạn đã cấu hình đúng Stream Live (config/ directory), đặc biệt là phần "webserver".</target>
+Ensure you have correctly configured PROFESSIONAL PHOTOGRAPHERS (config/ directory), in particular the "webserver" section.</source>
+        <target state="translated">Không thể truy xuất thông tin đăng nhập ứng dụng khách OAuth: <x id="PH" equiv-text="err.text"/>. Hãy chắc rằng bạn đã cấu hình đúng PROFESSIONAL PHOTOGRAPHERS (config/ directory), đặc biệt là phần "webserver".</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/auth/auth.service.ts</context>
           <context context-type="linenumber">106</context>
@@ -26431,9 +26431,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="571101449563644352" datatype="html" xml:space="preserve">
-        <source>See <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>the documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/> to learn how to use the Stream Live live streaming feature. </source>
-        <target state="translated">Đọc <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>tài liệu<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/> để biết cách sử dụng tính năng phát trực tiếp của Stream Live. </target>
+      <trans-unit id="2436777895599533833" datatype="html" xml:space="preserve">
+        <source>See <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>the documentation<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/> to learn how to use the PROFESSIONAL PHOTOGRAPHERS live streaming feature. </source>
+        <target state="translated">Đọc <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;https://docs.joinpeertube.org/#/use-create-upload-video?id=publish-a-live-in-peertube-gt-v3&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;"/>tài liệu<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;   "/> để biết cách sử dụng tính năng phát trực tiếp của PROFESSIONAL PHOTOGRAPHERS. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+videos-publish-manage/shared-manage/live-settings/live-documentation-link.component.html</context>
           <context context-type="linenumber">2</context>
@@ -27532,9 +27532,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">89</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="275067324375925460" datatype="html" xml:space="preserve">
-        <source>Use https://sepiasearch.org as default search engine to search for content across all known Stream Live platforms</source>
-        <target state="translated">Sử dụng https://sepiasearch.org làm công cụ tìm kiếm mặc định để tìm kiếm nội dung trên tất cả máy chủ Stream Live đã biết</target>
+      <trans-unit id="7097482212609356172" datatype="html" xml:space="preserve">
+        <source>Use https://sepiasearch.org as default search engine to search for content across all known PROFESSIONAL PHOTOGRAPHERS platforms</source>
+        <target state="translated">Sử dụng https://sepiasearch.org làm công cụ tìm kiếm mặc định để tìm kiếm nội dung trên tất cả máy chủ PROFESSIONAL PHOTOGRAPHERS đã biết</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/modal/admin-config-wizard/steps/usage-type/community-based-config.component.ts</context>
           <context context-type="linenumber">97</context>
@@ -27842,9 +27842,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">5,6</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="703268579714649688" datatype="html" xml:space="preserve">
-        <source>If you think Stream Live is wrong (video in broken state after a crash etc.), you can force transcription on this video.</source>
-        <target state="translated">Nếu bạn cho rằng Stream Live sai (video bị hỏng sau khi gặp sự cố, v.v.), bạn có thể buộc chuyển âm video này.</target>
+      <trans-unit id="4268808150290000061" datatype="html" xml:space="preserve">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (video in broken state after a crash etc.), you can force transcription on this video.</source>
+        <target state="translated">Nếu bạn cho rằng PROFESSIONAL PHOTOGRAPHERS sai (video bị hỏng sau khi gặp sự cố, v.v.), bạn có thể buộc chuyển âm video này.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">133</context>
@@ -27858,17 +27858,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">134</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2418988196657410920" datatype="html">
-        <source>Stream Live considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</source>
-        <target state="translated">Stream Live tin rằng {count, plural, =1 {1 video đã được} other {<x id="count"/> videos đã được}} chuyển âm.</target>
+      <trans-unit id="8914175566487298165" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers {count, plural, =1 {1 video is} other {<x id="count"/> videos are}} already being transcribed.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS tin rằng {count, plural, =1 {1 video đã được} other {<x id="count"/> videos đã được}} chuyển âm.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2480459306388114754" datatype="html">
-        <source>If you think Stream Live is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</source>
-        <target state="translated">Nếu bạn tin rằng Stream Live hiển thị sai (video bị lỗi sau khi ứng dụng gặp sự cố, v.v.), bạn có thể buộc Stream Live thêm chuyển âm cho các video đó.</target>
+      <trans-unit id="7298427089623765755" datatype="html">
+        <source>If you think PROFESSIONAL PHOTOGRAPHERS is wrong (videos in broken state after a crash etc.), you can force transcription on these videos.</source>
+        <target state="translated">Nếu bạn tin rằng PROFESSIONAL PHOTOGRAPHERS hiển thị sai (video bị lỗi sau khi ứng dụng gặp sự cố, v.v.), bạn có thể buộc PROFESSIONAL PHOTOGRAPHERS thêm chuyển âm cho các video đó.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">142</context>
@@ -27954,9 +27954,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">129</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5316495877470645998" datatype="html">
-        <source>Stream Live considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</source>
-        <target state="translated">Stream Live tin rằng video "<x id="PH" equiv-text="name"/>" đã được chuyển mã.</target>
+      <trans-unit id="420935475127644639" datatype="html">
+        <source>PROFESSIONAL PHOTOGRAPHERS considers video "<x id="PH" equiv-text="name"/>" is already being transcribed.</source>
+        <target state="translated">PROFESSIONAL PHOTOGRAPHERS tin rằng video "<x id="PH" equiv-text="name"/>" đã được chuyển mã.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/shared/shared-main/video-caption/video-caption.service.ts</context>
           <context context-type="linenumber">132</context>
@@ -29094,9 +29094,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">115</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="8525835710401707786" datatype="html" xml:space="preserve">
-        <source>Including video files is required if you want to re-import your videos on another Stream Live website</source>
-        <target state="translated">Cần phải bao gồm các tệp video nếu bạn muốn nhập lại video của mình trên một trang web Stream Live khác</target>
+      <trans-unit id="5607947265126721838" datatype="html" xml:space="preserve">
+        <source>Including video files is required if you want to re-import your videos on another PROFESSIONAL PHOTOGRAPHERS website</source>
+        <target state="translated">Cần phải bao gồm các tệp video nếu bạn muốn nhập lại video của mình trên một trang web PROFESSIONAL PHOTOGRAPHERS khác</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-export.component.html</context>
           <context context-type="linenumber">118</context>
@@ -29146,17 +29146,17 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">4</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2381253728302609609" datatype="html" xml:space="preserve">
-        <source>You can import an archive created by another Stream Live website.</source>
-        <target state="translated">Bạn có thể nhập kho lưu trữ được tạo bởi một trang web Stream Live khác.</target>
+      <trans-unit id="7493304092683995294" datatype="html" xml:space="preserve">
+        <source>You can import an archive created by another PROFESSIONAL PHOTOGRAPHERS website.</source>
+        <target state="translated">Bạn có thể nhập kho lưu trữ được tạo bởi một trang web PROFESSIONAL PHOTOGRAPHERS khác.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">10</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1617168831132090807" datatype="html" xml:space="preserve">
-        <source>This is an <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> tool and not a migration tool. It's the reason why data (like channels or videos) is duplicated and not moved from your previous Stream Live website. </source>
-        <target state="translated">Đây là một <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>công cụ nhập<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>, không phải công cụ chuyển đổi. Đó là lý do dữ liệu (như kênh hoặc video) SẼ bị trùng lặp và không được di dời khỏi máy chủ Stream Live trước đó của bạn. </target>
+      <trans-unit id="7622507348385340542" datatype="html" xml:space="preserve">
+        <source>This is an <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>import<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/> tool and not a migration tool. It's the reason why data (like channels or videos) is duplicated and not moved from your previous PROFESSIONAL PHOTOGRAPHERS website. </source>
+        <target state="translated">Đây là một <x id="START_TAG_STRONG" ctype="x-strong" equiv-text="&lt;strong&gt;"/>công cụ nhập<x id="CLOSE_TAG_STRONG" ctype="x-strong" equiv-text="&lt;/strong&gt;"/>, không phải công cụ chuyển đổi. Đó là lý do dữ liệu (như kênh hoặc video) SẼ bị trùng lặp và không được di dời khỏi máy chủ PROFESSIONAL PHOTOGRAPHERS trước đó của bạn. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">13</context>
@@ -29266,9 +29266,9 @@ Ensure you have correctly configured Stream Live (config/ directory), in particu
           <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5466645286636730704" datatype="html" xml:space="preserve">
-        <source>You can't re-import an archive because you already have an import that is currently being processed by Stream Live.</source>
-        <target state="translated">Bạn không thể nhập lại tệp lưu trữ vì bạn đã có tệp nhập hiện đang được Stream Live xử lý.</target>
+      <trans-unit id="5640945115922899590" datatype="html" xml:space="preserve">
+        <source>You can't re-import an archive because you already have an import that is currently being processed by PROFESSIONAL PHOTOGRAPHERS.</source>
+        <target state="translated">Bạn không thể nhập lại tệp lưu trữ vì bạn đã có tệp nhập hiện đang được PROFESSIONAL PHOTOGRAPHERS xử lý.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/+my-account/my-account-import-export/my-account-import.component.html</context>
           <context context-type="linenumber">55</context>

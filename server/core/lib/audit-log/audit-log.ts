@@ -107,7 +107,7 @@ export function getAuditAnonymousActor (req: express.Request): AuditLogActor {
   return { userId: null, username: 'anonymous', ip: getAuditIP(req) }
 }
 
-// Actions triggered by Stream Live itself (scheduled updates...)
+// Actions triggered by PROFESSIONAL PHOTOGRAPHERS itself (scheduled updates...)
 export function getAuditSystemActor (): AuditLogActor {
   return { userId: null, username: 'system', ip: null }
 }

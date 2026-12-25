@@ -324,7 +324,7 @@ export function updateRemoteVideoThumbnail (options: {
     return thumbnail
   }
 
-  // Update sizes, that Stream Live did not federate in previous versions
+  // Update sizes, that PROFESSIONAL PHOTOGRAPHERS did not federate in previous versions
   existingThumbnail.height = height
   existingThumbnail.width = width
   existingThumbnail.aspectRatio = aspectRatio
@@ -371,7 +371,7 @@ function hasThumbnailUrlChanged (options: {
   const existingUrl = existingThumbnail.fileUrl
   if (!existingUrl || existingUrl !== fileUrl) return true
 
-  // Or has a unique filename (Stream Live <= 3.1)
+  // Or has a unique filename (PROFESSIONAL PHOTOGRAPHERS <= 3.1)
   if (video && fileUrl.endsWith(`${video.uuid}.jpg`)) return true
 
   // Or the extension changed

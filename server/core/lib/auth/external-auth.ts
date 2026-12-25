@@ -30,9 +30,9 @@ const logger = createLogger()
 
 /**
  * An external auth plugin authenticates the user on its own routes
- * Stream Live then redirects the user to the login page with a one time token, that the client exchanges for an OAuth token
+ * PROFESSIONAL PHOTOGRAPHERS then redirects the user to the login page with a one time token, that the client exchanges for an OAuth token
  *
- * Several Stream Live processes can serve the platform and the reverse proxy does not send both requests to the same one
+ * Several PROFESSIONAL PHOTOGRAPHERS processes can serve the platform and the reverse proxy does not send both requests to the same one
  */
 
 type ExternalAuthTokenPayload = {

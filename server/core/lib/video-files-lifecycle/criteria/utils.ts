@@ -25,7 +25,7 @@ export function checkViewStatsRetention (criterionType: string, days: number) {
 }
 
 // The retention check above only validates the current configuration
-// But a shorter `max_age` in the past already removed the rows the criterion needs and Stream Live cannot rebuild them
+// But a shorter `max_age` in the past already removed the rows the criterion needs and PROFESSIONAL PHOTOGRAPHERS cannot rebuild them
 export async function checkViewStatsAvailability (criterionType: string, days: number) {
   const oldest = await VideoStatModel.getOldestLocalStatDate()
   if (!oldest) return

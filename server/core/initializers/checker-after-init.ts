@@ -36,7 +36,7 @@ async function checkActivityPubUrls () {
     const NODE_CONFIG_DIR = config.util.getEnv('NODE_CONFIG_DIR')
 
     logger.warn(
-      'It seems Stream Live was started (and created some data) with another domain name. ' +
+      'It seems PROFESSIONAL PHOTOGRAPHERS was started (and created some data) with another domain name. ' +
         'This means you will not be able to federate! ' +
         'Please use %s %s npm run update-host to fix this.',
       NODE_CONFIG_DIR ? `NODE_CONFIG_DIR=${NODE_CONFIG_DIR}` : '',
@@ -163,7 +163,7 @@ async function checkFFmpegVersion () {
   const { major, minor, patch } = semvar
 
   if (major < 4 || (major === 4 && minor < 4)) {
-    logger.warn('Your ffmpeg version (%s) is outdated. Stream Live supports ffmpeg >= 4.4. Please upgrade ffmpeg.', version)
+    logger.warn('Your ffmpeg version (%s) is outdated. PROFESSIONAL PHOTOGRAPHERS supports ffmpeg >= 4.4. Please upgrade ffmpeg.', version)
   }
 
   if (major === 4 && minor === 4 && patch === 0) {
@@ -223,7 +223,7 @@ function checkRemovedConfigKeys () {
   }
 }
 
-// Values published in the Stream Live repository (development and test configurations, docker placeholder)
+// Values published in the PROFESSIONAL PHOTOGRAPHERS repository (development and test configurations, docker placeholder)
 const PUBLIC_SECRETS = new Set([ 'my super dev secret', 'my super secret', '<MY PEERTUBE SECRET>' ])
 const SECRET_MIN_LENGTH = 32
 
@@ -238,7 +238,7 @@ function checkSecretsConfig () {
 
   if (PUBLIC_SECRETS.has(secret)) {
     logger.error(
-      'secrets.peertube is a public value from the Stream Live repository: anyone can use it. ' +
+      'secrets.peertube is a public value from the PROFESSIONAL PHOTOGRAPHERS repository: anyone can use it. ' +
         'Generate a new one using `openssl rand -hex 32`.'
     )
 
@@ -262,7 +262,7 @@ function checkEmailConfig () {
     if (CONFIG.SIGNUP.ENABLED && CONFIG.SIGNUP.REQUIRES_APPROVAL) {
       logger.warn(
         'SMTP is not configured but signup approval is enabled: ' +
-          'Stream Live will not be able to send an email to the user upon acceptance/rejection of the registration request'
+          'PROFESSIONAL PHOTOGRAPHERS will not be able to send an email to the user upon acceptance/rejection of the registration request'
       )
     }
 
@@ -350,7 +350,7 @@ function checkStorageConfig () {
     for (const key of Object.keys(configStorage)) {
       if (configStorage[key].startsWith('storage/')) {
         logger.warn(
-          'Directory of %s should not be in the production directory of Stream Live. Please check your production configuration file.',
+          'Directory of %s should not be in the production directory of PROFESSIONAL PHOTOGRAPHERS. Please check your production configuration file.',
           key
         )
       }

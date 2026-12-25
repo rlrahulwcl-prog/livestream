@@ -162,7 +162,7 @@ async function acceptIfNeeded (actorFollow: MActorFollow, targetActor: MActorFul
 }
 
 async function fixFollowURLIfNeeded (actorFollow: MActorFollow, activityId: string, transaction: Transaction) {
-  // Before Stream Live V3 we did not save the follow ID. Try to fix these old follows
+  // Before PROFESSIONAL PHOTOGRAPHERS V3 we did not save the follow ID. Try to fix these old follows
   if (!actorFollow.url) {
     actorFollow.url = activityId
     await actorFollow.save({ transaction })

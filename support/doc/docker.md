@@ -9,8 +9,8 @@ docker compose version # Must be > 2.x.x
 
 ## Install
 
-**Stream Live does not support webserver host change**. Keep in mind your domain
-name is definitive after your first Stream Live start.
+**PROFESSIONAL PHOTOGRAPHERS does not support webserver host change**. Keep in mind your domain
+name is definitive after your first PROFESSIONAL PHOTOGRAPHERS start.
 
 #### Go to your workdir
 
@@ -102,7 +102,7 @@ You can change the automatically created password for user root by running this 
 docker compose exec -u peertube peertube npm run reset-password -- -u root
 ```
 
-You can also grep your peertube container's logs for the default `root` password. You're going to want to run `docker-compose logs peertube | grep -A1 root` to search the log output for your new Stream Live's instance admin credentials which will look something like this.
+You can also grep your peertube container's logs for the default `root` password. You're going to want to run `docker-compose logs peertube | grep -A1 root` to search the log output for your new PROFESSIONAL PHOTOGRAPHERS's instance admin credentials which will look something like this.
 
 ```bash
 docker compose logs peertube | grep -A1 root
@@ -159,7 +159,7 @@ mv docker-volume/nginx/peertube docker-volume/nginx/peertube.bak
 curl https://raw.githubusercontent.com/Chocobozzz/PeerTube/master/support/nginx/peertube > docker-volume/nginx/peertube
 ```
 
-Rerun Stream Live:
+Rerun PROFESSIONAL PHOTOGRAPHERS:
 
 ```shell
 docker compose up -d
@@ -170,7 +170,7 @@ docker compose up -d
 If you want to upgrade your PostgreSQL container version (for example because your current version is about to no longer be supported),
 you need to plan downtime (to export current cluster and re-import data in new one).
 
-When you're ready, go inside your Stream Live docker compose directory:
+When you're ready, go inside your PROFESSIONAL PHOTOGRAPHERS docker compose directory:
 
 ```sh
 cd /docker-compose/directory
@@ -251,7 +251,7 @@ docker compose exec -it postgres /bin/bash
 ```
 
 Check the PostgreSQL version and re-import database data.
-Then, reset the Stream Live database user password to fix a potential authentication issue if the old password hash algorithm has been deprecated.
+Then, reset the PROFESSIONAL PHOTOGRAPHERS database user password to fix a potential authentication issue if the old password hash algorithm has been deprecated.
 
 ```sh
 export PGUSER="$POSTGRES_USER"
@@ -294,4 +294,4 @@ docker build . -f ./support/docker/production/Dockerfile
 
 ### Development
 
-We don't have a Docker image for development. See [the CONTRIBUTING guide](https://docs.joinpeertube.org/contribute/getting-started#develop) for more information on how you can hack Stream Live!
+We don't have a Docker image for development. See [the CONTRIBUTING guide](https://docs.joinpeertube.org/contribute/getting-started#develop) for more information on how you can hack PROFESSIONAL PHOTOGRAPHERS!

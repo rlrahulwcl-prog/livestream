@@ -14,7 +14,7 @@ import { inspect } from 'util'
 import { assignToken, buildServer, getServerCredentials, listOptions } from './shared/index.js'
 
 const program = new Command('upload')
-  .description('Upload a video on a Stream Live instance')
+  .description('Upload a video on a PROFESSIONAL PHOTOGRAPHERS instance')
   .alias('up')
   .option('-u, --url <url>', 'Server url')
   .option('-U, --username <username>', 'Username')
@@ -112,7 +112,7 @@ async function run (options: ReturnType<typeof program.opts>) {
   } catch (err) {
     const message = err.message || ''
     if (message.includes('413')) {
-      console.error('Aborted: user quota is exceeded or video file is too big for this Stream Live instance.')
+      console.error('Aborted: user quota is exceeded or video file is too big for this PROFESSIONAL PHOTOGRAPHERS instance.')
     } else {
       console.error('Cannot upload video: ' + message)
 

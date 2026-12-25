@@ -1,6 +1,6 @@
-# Deploy Stream Live with Docker
+# Deploy PROFESSIONAL PHOTOGRAPHERS with Docker
 
-These steps build and run Stream Live from this repository on a Linux server.
+These steps build and run PROFESSIONAL PHOTOGRAPHERS from this repository on a Linux server.
 The general Docker guide is in [support/doc/docker.md](../../doc/docker.md), but it downloads the upstream PeerTube files and images:
 follow this page instead to deploy this code.
 
@@ -68,7 +68,7 @@ If the repository is private, run `docker login ghcr.io` first with a GitHub tok
 
 ## Licences of the images
 
-Stream Live itself is under the AGPL-3.0 (see [LICENSE](../../../LICENSE)), and its source code is this repository.
+PROFESSIONAL PHOTOGRAPHERS itself is under the AGPL-3.0 (see [LICENSE](../../../LICENSE)), and its source code is this repository.
 The images also contain third-party software under its own licences, installed unmodified from the official images and packages:
 
 * Debian packages (including FFmpeg, under the GPL/LGPL): source code at https://sources.debian.org, licence of each package in `/usr/share/doc/<package>/copyright` inside the image

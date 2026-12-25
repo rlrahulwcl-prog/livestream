@@ -38,7 +38,7 @@ async function migrateVideoInfohashes (logger: MigrationScriptLogger) {
 
   logger.info('Migrating video infohashes...')
 
-  // Don't re-hydrate video streaming playlists infohash, Stream Live will re-generate them on the next startup
+  // Don't re-hydrate video streaming playlists infohash, PROFESSIONAL PHOTOGRAPHERS will re-generate them on the next startup
 
   // Classic infohash are stored as 40 char hex on the video file
   await sequelizeTypescript.query(`

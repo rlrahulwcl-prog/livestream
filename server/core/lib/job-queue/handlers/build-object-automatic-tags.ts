@@ -34,7 +34,7 @@ function buildOfVideo (payload: BuildObjectAutomaticTagsPayload) {
   return buildVideoAutomaticTagsAndModerate({
     videoId: payload.objectId,
     moderation: payload.moderation,
-    // TODO: remove `?? ...` in Stream Live v10
+    // TODO: remove `?? ...` in PROFESSIONAL PHOTOGRAPHERS v10
     trigger: payload.trigger ?? 'new-file',
     federate: payload.federate
   })

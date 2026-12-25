@@ -22,7 +22,7 @@ export class NewPeerTubeVersionForAdmins extends AbstractNotification<NewPeerTub
   }
 
   log () {
-    logger.info('Notifying %s admins of new Stream Live version %s.', this.admins.length, this.payload.latestVersion)
+    logger.info('Notifying %s admins of new PROFESSIONAL PHOTOGRAPHERS version %s.', this.admins.length, this.payload.latestVersion)
   }
 
   getSetting (user: MUserWithNotificationSetting) {
@@ -50,7 +50,7 @@ export class NewPeerTubeVersionForAdmins extends AbstractNotification<NewPeerTub
     return {
       to,
       template: 'peertube-version-new',
-      subject: t('A new Stream Live version is available: {latestVersion}', to.language, { latestVersion: this.payload.latestVersion }),
+      subject: t('A new PROFESSIONAL PHOTOGRAPHERS version is available: {latestVersion}', to.language, { latestVersion: this.payload.latestVersion }),
       locals: {
         latestVersion: this.payload.latestVersion
       }

@@ -113,7 +113,7 @@ describe('Test channel synchronizations with a rate limit', function () {
       }
     })
 
-    // Prevent Stream Live from downloading the real binary: it is ignored by our fake script
+    // Prevent PROFESSIONAL PHOTOGRAPHERS from downloading the real binary: it is ignored by our fake script
     await ensureDir(server.getDirectoryPath('bin'))
     await writeFile(join(server.getDirectoryPath('bin'), 'yt-dlp'), '')
 
@@ -144,7 +144,7 @@ describe('Test channel synchronizations with a rate limit', function () {
       }) as unknown as { detail: string }
 
       expect(body.detail).to.equal(
-        'https://example.com/video-rate-limited refuses requests from this Stream Live instance for now (rate limited). ' +
+        'https://example.com/video-rate-limited refuses requests from this PROFESSIONAL PHOTOGRAPHERS instance for now (rate limited). ' +
           'Please try again later.'
       )
     })
@@ -155,7 +155,7 @@ describe('Test channel synchronizations with a rate limit', function () {
       }) as unknown as { detail: string }
 
       expect(body.detail).to.equal(
-        'https://example.com/video-too-many-requests refuses requests from this Stream Live instance for now (rate limited). ' +
+        'https://example.com/video-too-many-requests refuses requests from this PROFESSIONAL PHOTOGRAPHERS instance for now (rate limited). ' +
           'Please try again later.'
       )
     })

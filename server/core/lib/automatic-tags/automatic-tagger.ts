@@ -159,7 +159,7 @@ export class AutomaticTagger {
       }
     }
 
-    // Core Stream Live tags
+    // Core PROFESSIONAL PHOTOGRAPHERS tags
     if (!tagsDone.has(AutomaticTagger.SPECIAL_TAGS.EXTERNAL_LINK) && this.hasExternalLinks(text)) {
       // This is a global tag, not assigned to a specific account
       automaticTags.push(AutomaticTagger.SPECIAL_TAGS.EXTERNAL_LINK)

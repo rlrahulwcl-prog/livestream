@@ -1,10 +1,10 @@
-; Template unit to run Stream Live secondary processes, which serve a subset of the API alongside the primary process.
+; Template unit to run PROFESSIONAL PHOTOGRAPHERS secondary processes, which serve a subset of the API alongside the primary process.
 ; See https://docs.joinpeertube.org/maintain/horizontal-scalability for more information.
 ;
 ; Enable one instance of a secondary process: `systemctl enable --now peertube-secondary@1`.
 
 [Unit]
-Description=Stream Live secondary daemon %i
+Description=PROFESSIONAL PHOTOGRAPHERS secondary daemon %i
 After=network.target postgresql.service redis-server.service
 ; Remove these two lines if this secondary runs on a server that does not host the primary process.
 After=peertube.service

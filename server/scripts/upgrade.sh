@@ -5,7 +5,7 @@ set -eu
 usage() {
   echo "Usage: ./upgrade.sh [--nightly] [PATH]"
   echo ""
-  echo "    PATH        Stream Live installation path (default: /var/www/peertube)"
+  echo "    PATH        PROFESSIONAL PHOTOGRAPHERS installation path (default: /var/www/peertube)"
   echo "    --nightly   install the latest nightly build of the develop branch instead of a release"
 }
 
@@ -57,7 +57,7 @@ AO7GMpwbyAJqosIjCj2sYsHHAK0wtMXhSUeoBKW9PQQD
 
 # PEERTUBE_UPGRADE_SIGNATURE_CHECK:
 #   * warn (default): check the release signature, but only display a warning if the check fails
-#   * require: refuse to install a release that is not signed by the Stream Live release key (future default)
+#   * require: refuse to install a release that is not signed by the PROFESSIONAL PHOTOGRAPHERS release key (future default)
 #   * skip: do not check the release signature
 SIGNATURE_CHECK_MODE="${PEERTUBE_UPGRADE_SIGNATURE_CHECK:-warn}"
 
@@ -129,7 +129,7 @@ verify_release_signature() {
 
   if ! echo "$RELEASE_PUBLIC_KEY_BASE64" | base64 -d > "$keyring_path" 2>/dev/null || [ ! -s "$keyring_path" ]; then
     cleanup_gpg_tmp_dir
-    signature_check_failed "cannot decode the Stream Live release key: is the base64 command available?" "$file_path" "$signature_path"
+    signature_check_failed "cannot decode the PROFESSIONAL PHOTOGRAPHERS release key: is the base64 command available?" "$file_path" "$signature_path"
     return 0
   fi
 
@@ -143,7 +143,7 @@ verify_release_signature() {
   sed 's/^/    /' "$gpg_log_path"
   cleanup_gpg_tmp_dir
 
-  signature_check_failed "the release signature is invalid or was not made by the Stream Live release key ($RELEASE_KEY_FINGERPRINT)" "$file_path" "$signature_path"
+  signature_check_failed "the release signature is invalid or was not made by the PROFESSIONAL PHOTOGRAPHERS release key ($RELEASE_KEY_FINGERPRINT)" "$file_path" "$signature_path"
 }
 
 download_file() {
@@ -275,7 +275,7 @@ if [ "$INSTALL_NIGHTLY" = "true" ]; then
     exit 1
   fi
 else
-  echo "Looking for the latest Stream Live release"
+  echo "Looking for the latest PROFESSIONAL PHOTOGRAPHERS release"
 
   # If there is a pre-release, give the user a choice which one to install.
   RELEASE_VERSION=$(curl -s https://api.github.com/repos/chocobozzz/peertube/releases/latest | grep tag_name | cut -d '"' -f 4)
@@ -309,7 +309,7 @@ else
   fi
 fi
 
-echo "Installing Stream Live version $VERSION"
+echo "Installing PROFESSIONAL PHOTOGRAPHERS version $VERSION"
 
 cd "$PEERTUBE_PATH/versions"
 
@@ -402,4 +402,4 @@ echo "=========================================================="
 echo ""
 echo "Please read the IMPORTANT NOTES on $RELEASE_PAGE_URL"
 echo ""
-echo "Then restart Stream Live!"
+echo "Then restart PROFESSIONAL PHOTOGRAPHERS!"

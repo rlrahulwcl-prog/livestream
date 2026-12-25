@@ -18,7 +18,7 @@ type DeleteKey = 'video'
 /**
  * A read cache in front of PostgreSQL, local to the process
  *
- * Several Stream Live processes can serve the same platform
+ * Several PROFESSIONAL PHOTOGRAPHERS processes can serve the same platform
  * So an entry invalidated by one of them is also invalidated on the others through Redis
  */
 class ModelCache {

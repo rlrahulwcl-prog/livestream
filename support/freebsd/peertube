@@ -8,7 +8,7 @@ PATH="/sbin:/bin:/usr/sbin:/usr/bin:/usr/local/sbin:/usr/local/bin"
 
 . /etc/rc.subr
 
-desc="Stream Live daemon"
+desc="PROFESSIONAL PHOTOGRAPHERS daemon"
 name=peertube
 rcvar=peertube_enable
 

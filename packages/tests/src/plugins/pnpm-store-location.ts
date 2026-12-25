@@ -47,7 +47,7 @@ describe('Test plugin installation when pnpm store changes', function () {
 
     await server.plugins.install({ npmName: 'peertube-plugin-hello-world' })
 
-    // PNPM < 12 throws ERR_PNPM_UNEXPECTED_STORE so Stream Live runs pnpm install and retries the command
+    // PNPM < 12 throws ERR_PNPM_UNEXPECTED_STORE so PROFESSIONAL PHOTOGRAPHERS runs pnpm install and retries the command
     // PNPM >= 12 relinks the packages from the new store by itself
     const { stdout } = await execa('pnpm', [ '--version' ], { cwd: server.servers.buildDirectory('plugins') })
     if (parseInt(stdout.split('.')[0]) < 12) {

@@ -43,7 +43,7 @@ export async function resetFilesCacheOfOtherStorage () {
 
   if (resetCount === 0) return
 
-  // Object storage is disabled, so Stream Live cannot remove them
+  // Object storage is disabled, so PROFESSIONAL PHOTOGRAPHERS cannot remove them
   logger.warn(
     'Cached remote files are still in object storage: you can remove the objects of bucket %s with prefix %s.',
     CONFIG.OBJECT_STORAGE.CACHE.BUCKET_NAME,

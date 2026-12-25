@@ -26,12 +26,12 @@ export class PeerTubeVersionCheckScheduler extends AbstractScheduler {
   private async checkLatestVersion () {
     if (CONFIG.PEERTUBE.CHECK_LATEST_VERSION.ENABLED === false) return
 
-    logger.info('Checking latest Stream Live version.')
+    logger.info('Checking latest PROFESSIONAL PHOTOGRAPHERS version.')
 
     const { body } = await doJSONRequest<JoinPeerTubeVersions>(CONFIG.PEERTUBE.CHECK_LATEST_VERSION.URL, { preventSSRF: false })
 
     if (!body?.peertube?.latestVersion) {
-      logger.warn('Cannot check latest Stream Live version: body is invalid.', { body })
+      logger.warn('Cannot check latest PROFESSIONAL PHOTOGRAPHERS version: body is invalid.', { body })
       return
     }
 

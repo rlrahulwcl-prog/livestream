@@ -9,7 +9,7 @@ export type AuthenticatedResultUpdaterFieldName = 'displayName' | 'role' | 'admi
 export interface RegisterServerAuthenticatedResult {
   // Update the user profile if it already exists
   // Default behaviour is no update
-  // Introduced in Stream Live >= 5.1
+  // Introduced in PROFESSIONAL PHOTOGRAPHERS >= 5.1
   userUpdater?: <T>(options: {
     fieldName: AuthenticatedResultUpdaterFieldName
     currentValue: T
@@ -22,26 +22,26 @@ export interface RegisterServerAuthenticatedResult {
   displayName?: string
 
   // Stable identifier of this user at the identity provider (OIDC `sub` claim, SAML `NameID`, LDAP `uid`/`entryUUID`...)
-  // When provided, Stream Live links/looks up the local account using this id instead of relying only on the email
+  // When provided, PROFESSIONAL PHOTOGRAPHERS links/looks up the local account using this id instead of relying only on the email
   // address, which is more robust across identity provider email changes and avoids account confusion from
   // email collisions. Optional for backward compatibility.
-  // Stream Live >= 8.3
+  // PROFESSIONAL PHOTOGRAPHERS >= 8.3
   externalId?: string
 
   // Set to false if the identity provider did not verify that the user owns this email
-  // Stream Live >= 9.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.0
   emailVerified?: boolean
 
-  // Stream Live >= 5.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.1
   adminFlags?: UserAdminFlagType
 
-  // Stream Live >= 5.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.1
   videoQuota?: number
-  // Stream Live >= 5.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.1
   videoQuotaDaily?: number
 
-  // Interface/email language of the user (must be one of Stream Live's available locales)
-  // Stream Live >= 8.3
+  // Interface/email language of the user (must be one of PROFESSIONAL PHOTOGRAPHERS's available locales)
+  // PROFESSIONAL PHOTOGRAPHERS >= 8.3
   language?: string
 }
 
@@ -56,11 +56,11 @@ interface RegisterServerAuthBase {
   // Authentication name (a plugin can register multiple auth strategies)
   authName: string
 
-  // Called by Stream Live when a user from your plugin logged out
+  // Called by PROFESSIONAL PHOTOGRAPHERS when a user from your plugin logged out
   // Returns a redirectUrl sent to the client or nothing
   onLogout?(user: MUser, req: express.Request): Promise<string>
 
-  // Your plugin can hook Stream Live access/refresh token validity
+  // Your plugin can hook PROFESSIONAL PHOTOGRAPHERS access/refresh token validity
   // So you can control for your plugin the user session lifetime
   hookTokenValidity?(options: {
     token: MOAuthTokenLight
@@ -70,10 +70,10 @@ interface RegisterServerAuthBase {
 }
 
 export interface RegisterServerAuthPassOptions extends RegisterServerAuthBase {
-  // Weight of this authentication so Stream Live tries the auth methods in DESC weight order
+  // Weight of this authentication so PROFESSIONAL PHOTOGRAPHERS tries the auth methods in DESC weight order
   getWeight(): number
 
-  // Used by Stream Live to login a user
+  // Used by PROFESSIONAL PHOTOGRAPHERS to login a user
   // Returns null if the login failed, or { username, email } on success
   login(body: {
     id: string

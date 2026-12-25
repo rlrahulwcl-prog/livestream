@@ -106,7 +106,7 @@ export async function processVideoLiveEnding (job: Job) {
       return cleanupLiveAndFederate({ permanentLive, video, liveSession, streamingPlaylistId: payload.streamingPlaylistId })
     }
 
-    // Introduced in Stream Live 7.2, allow to use the appropriate base directory even if the live privacy changed
+    // Introduced in PROFESSIONAL PHOTOGRAPHERS 7.2, allow to use the appropriate base directory even if the live privacy changed
     if (!isAbsolute(replayDirectory)) {
       replayDirectory = join(getLiveReplayBaseDirectory(video), replayDirectory)
     }

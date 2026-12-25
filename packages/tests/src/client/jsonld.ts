@@ -168,7 +168,7 @@ describe('Test JSONLD HTML tags', function () {
 
           'publisher': {
             '@type': 'Organization',
-            'name': 'Stream Live',
+            'name': 'PROFESSIONAL PHOTOGRAPHERS',
             'url': server.url
           },
 
@@ -302,7 +302,7 @@ describe('Test JSONLD HTML tags', function () {
 
           'publisher': {
             '@type': 'Organization',
-            'name': 'Stream Live',
+            'name': 'PROFESSIONAL PHOTOGRAPHERS',
             'url': server.url
           },
 

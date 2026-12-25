@@ -57,7 +57,7 @@ export async function initFeed (parameters: {
     copyright: `All rights reserved, unless otherwise specified in the terms specified at ${webserverUrl}/about` +
       ` and potential licenses granted by each content's rightholder.`,
 
-    generator: `Stream Live - ${webserverUrl}`,
+    generator: `PROFESSIONAL PHOTOGRAPHERS - ${webserverUrl}`,
 
     medium: medium || 'video',
 

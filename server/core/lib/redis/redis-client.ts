@@ -82,7 +82,7 @@ export function initRedisClient () {
     logger.error(`Reconnecting to redis in ${ms}.`)
   })
   client.on('close', () => {
-    // Expected when we shut down Stream Live
+    // Expected when we shut down PROFESSIONAL PHOTOGRAPHERS
     if (quitting !== true) logger.error('Connection to redis has closed.')
 
     connected = false

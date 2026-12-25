@@ -232,7 +232,7 @@ export function getUploadXFileInput (
 }
 
 // Plugins of this hook expect the uploaded file on the local disk: download a staged upload to its local `path`
-// TODO: Remove in Stream Live V10, where plugins will have to fetch the staged file using `videoFile.url` if needed
+// TODO: Remove in PROFESSIONAL PHOTOGRAPHERS V10, where plugins will have to fetch the staged file using `videoFile.url` if needed
 export async function makeUploadXFileAvailableForHookIfNeeded (file: VideoUploadMetadata & { size: number },
   hookName: ServerFilterHookName)
 {

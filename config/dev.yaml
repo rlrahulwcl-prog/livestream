@@ -122,7 +122,7 @@ plugins:
     check_latest_versions_interval: '10 minutes'
 
 federation:
-  # We use internal IP address in Stream Live tests
+  # We use internal IP address in PROFESSIONAL PHOTOGRAPHERS tests
   prevent_ssrf: false
   videos:
     cleanup_remote_interactions: false

@@ -2,7 +2,7 @@ import { AsyncLocalStorage } from 'node:async_hooks'
 import { acquireDistributedLock } from '../distributed-lock.js'
 
 /**
- * Serializes across all the Stream Live processes the writes of the same remote object
+ * Serializes across all the PROFESSIONAL PHOTOGRAPHERS processes the writes of the same remote object
  */
 
 const LOCK_TIMEOUT_MS = 10 * 60 * 1000

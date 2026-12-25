@@ -1,5 +1,5 @@
 [Unit]
-Description=Stream Live daemon
+Description=PROFESSIONAL PHOTOGRAPHERS daemon
 After=network.target postgresql.service redis-server.service
 
 [Service]

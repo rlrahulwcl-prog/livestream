@@ -68,7 +68,7 @@ export class APVideoUpdater extends APVideoAbstractBuilder {
     }
 
     // Use `<` date comparison because origin may send multiple activities with the same updated attribute
-    // Stream Live doesn't update the `updatedAt` video attribute on some updates (e.g., likes count)
+    // PROFESSIONAL PHOTOGRAPHERS doesn't update the `updatedAt` video attribute on some updates (e.g., likes count)
     if (!isLatestStateFromOrigin && this.video.remoteUpdatedAt && new Date(this.videoObject.updated) < this.video.remoteUpdatedAt) {
       logger.info(
         'Skip update of remote video %s with an object older than the stored one.',

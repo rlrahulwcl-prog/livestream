@@ -1,3 +1,4 @@
+/* eslint-disable max-len */
 import { exists } from '@peertube/peertube-core-utils'
 import { CustomConfig, VideoCommentPolicy, VideoPrivacy, VideoRecommendationScope } from '@peertube/peertube-models'
 import { AttributesOnly } from '@peertube/peertube-typescript-utils'
@@ -165,7 +166,7 @@ export class UsageType {
     if (!exists(this.registration)) return
 
     if (this.registration === 'open') {
-      this.addExplanation($localize`:bullet point of "Stream Live will\:":<strong>Allow</strong> any user <strong>to register</strong>`)
+      this.addExplanation($localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Allow</strong> any user <strong>to register</strong>`)
 
       this.addConfig({
         signup: {
@@ -175,7 +176,7 @@ export class UsageType {
       })
     } else if (this.registration === 'approval') {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":Allow users to <strong>apply for registration</strong> on your platform`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":Allow users to <strong>apply for registration</strong> on your platform`
       )
 
       this.addConfig({
@@ -185,7 +186,7 @@ export class UsageType {
         }
       })
     } else if (this.registration === 'closed') {
-      this.addExplanation($localize`:bullet point of "Stream Live will\:":<strong>Disable</strong> user <strong>registration</strong>`)
+      this.addExplanation($localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Disable</strong> user <strong>registration</strong>`)
 
       this.addConfig({
         signup: {
@@ -196,7 +197,7 @@ export class UsageType {
 
     if (this.registration === 'approval' || this.registration === 'open') {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":Require <strong>moderator approval</strong> for videos published by your community`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":Require <strong>moderator approval</strong> for videos published by your community`
       )
 
       this.addConfig({
@@ -222,16 +223,15 @@ export class UsageType {
 
     if (this.videoQuota === 0) {
       this.addExplanation(
-        // eslint-disable-next-line max-len
-        $localize`:bullet point of "Stream Live will\:":<strong>Prevent</strong> new users <strong>from uploading videos</strong> (can be changed by moderators)`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Prevent</strong> new users <strong>from uploading videos</strong> (can be changed by moderators)`
       )
     } else if (this.videoQuota === -1) {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":<strong>Not limit the amount of videos</strong> new users can upload`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Not limit the amount of videos</strong> new users can upload`
       )
     } else {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":Set <strong>video quota to ${
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":Set <strong>video quota to ${
           getBytes(this.videoQuota, 0)
         }</strong> for new users (can be changed by moderators)`
       )
@@ -256,13 +256,11 @@ export class UsageType {
 
     if (this.remoteImport === 'enabled') {
       this.addExplanation(
-        // eslint-disable-next-line max-len
-        $localize`:bullet point of "Stream Live will\:":<strong>Allow</strong> your users <strong>to import and synchronize</strong> videos from remote platforms (YouTube, Vimeo...)`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Allow</strong> your users <strong>to import and synchronize</strong> videos from remote platforms (YouTube, Vimeo...)`
       )
     } else {
       this.addExplanation(
-        // eslint-disable-next-line max-len
-        $localize`:bullet point of "Stream Live will\:":<strong>Prevent</strong> your users <strong>from importing videos</strong> from remote platforms`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Prevent</strong> your users <strong>from importing videos</strong> from remote platforms`
       )
     }
   }
@@ -280,12 +278,11 @@ export class UsageType {
       this.plugins.push('peertube-plugin-livechat')
 
       this.addExplanation(
-        // eslint-disable-next-line max-len
-        $localize`:bullet point of "Stream Live will\:":<strong>Allow</strong> your users <strong>to stream lives</strong> and chat with their viewers using the <strong>Livechat</strong> plugin`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Allow</strong> your users <strong>to stream lives</strong> and chat with their viewers using the <strong>Livechat</strong> plugin`
       )
     } else {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":<strong>Prevent</strong> your users from running <strong>live streams</strong>`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Prevent</strong> your users from running <strong>live streams</strong>`
       )
     }
   }
@@ -303,11 +300,11 @@ export class UsageType {
 
     if (this.defaultPrivacy === VideoPrivacy.INTERNAL) {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":Set the <strong>default video privacy</strong> to <strong>Internal</strong>`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":Set the <strong>default video privacy</strong> to <strong>Internal</strong>`
       )
     } else if (this.defaultPrivacy === VideoPrivacy.PUBLIC) {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":Set the <strong>default video privacy</strong> to <strong>Public</strong>`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":Set the <strong>default video privacy</strong> to <strong>Public</strong>`
       )
     }
   }
@@ -323,7 +320,7 @@ export class UsageType {
       }
     })
 
-    this.addExplanation($localize`:bullet point of "Stream Live will\:":<strong>Require approval</strong> by default of new video comment`)
+    this.addExplanation($localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Require approval</strong> by default of new video comment`)
   }
 
   private computeDefaultVideoRecommendationScope () {
@@ -338,7 +335,7 @@ export class UsageType {
     })
 
     this.addExplanation(
-      $localize`:bullet point of "Stream Live will\:":<strong>Only recommend videos of your platform</strong> by default next to new videos`
+      $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Only recommend videos of your platform</strong> by default next to new videos`
     )
   }
 
@@ -360,11 +357,11 @@ export class UsageType {
 
     if (this.p2p === 'enabled') {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":<strong>Enable P2P streaming</strong> by default for anonymous and new users`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Enable P2P streaming</strong> by default for anonymous and new users`
       )
     } else {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":<strong>Disable P2P streaming</strong> by default for anonymous and new users`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Disable P2P streaming</strong> by default for anonymous and new users`
       )
     }
   }
@@ -385,13 +382,11 @@ export class UsageType {
 
     if (this.federation === 'enabled') {
       this.addExplanation(
-        // eslint-disable-next-line max-len
-        $localize`:bullet point of "Stream Live will\:":<strong>Allow</strong> external platforms/users to <strong>subscribe</strong> to your content`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Allow</strong> external platforms/users to <strong>subscribe</strong> to your content`
       )
     } else {
       this.addExplanation(
-        // eslint-disable-next-line max-len
-        $localize`:bullet point of "Stream Live will\:":<strong>Prevent</strong> external platforms/users to <strong>subscribe to your content</strong>`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Prevent</strong> external platforms/users to <strong>subscribe to your content</strong>`
       )
     }
   }
@@ -408,7 +403,7 @@ export class UsageType {
     })
 
     if (this.keepOriginalVideo === 'enabled') {
-      this.addExplanation($localize`:bullet point of "Stream Live will\:":<strong>Save a copy</strong> of the uploaded video file`)
+      this.addExplanation($localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Save a copy</strong> of the uploaded video file`)
     }
   }
 
@@ -425,8 +420,7 @@ export class UsageType {
 
     if (this.allowReplaceFile === 'enabled') {
       this.addExplanation(
-        // eslint-disable-next-line max-len
-        $localize`:bullet point of "Stream Live will\:":<strong>Allow</strong> your users <strong>to replace a video</strong> that has already been published`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Allow</strong> your users <strong>to replace a video</strong> that has already been published`
       )
     }
   }
@@ -460,8 +454,7 @@ export class UsageType {
 
     if (this.globalSearch === 'enabled') {
       this.addExplanation(
-        // eslint-disable-next-line max-len
-        $localize`:bullet point of "Stream Live will\:":Set <a href="https://sepiasearch.org" target="_blank">SepiaSearch</a> as <strong>default search engine</strong>`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":Set <a href="https://sepiasearch.org" target="_blank">SepiaSearch</a> as <strong>default search engine</strong>`
       )
     }
   }
@@ -477,8 +470,7 @@ export class UsageType {
 
     if (this.transcription === 'enabled') {
       this.addExplanation(
-        // eslint-disable-next-line max-len
-        $localize`:bullet point of "Stream Live will\:":<strong>Enable automatic transcription</strong> of videos to create subtitles and improve accessibility`
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":<strong>Enable automatic transcription</strong> of videos to create subtitles and improve accessibility`
       )
     }
   }
@@ -487,24 +479,23 @@ export class UsageType {
     if (!exists(this.authType)) return
 
     const configStr =
-      // eslint-disable-next-line max-len
-      $localize`:bullet point of "Stream Live will\:": The plugin <strong>must be configured</strong> after the pre-configuration wizard confirmation.`
+      $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:": The plugin <strong>must be configured</strong> after the pre-configuration wizard confirmation.`
 
     if (this.authType === 'ldap') {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":Install the <strong>LDAP</strong> authentication plugin.` + configStr
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":Install the <strong>LDAP</strong> authentication plugin.` + configStr
       )
 
       this.plugins.push('peertube-plugin-auth-ldap')
     } else if (this.authType === 'saml') {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":Install the <strong>SAML 2.0</strong> authentication plugin.` + configStr
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":Install the <strong>SAML 2.0</strong> authentication plugin.` + configStr
       )
 
       this.plugins.push('peertube-plugin-auth-saml2')
     } else if (this.authType === 'oidc') {
       this.addExplanation(
-        $localize`:bullet point of "Stream Live will\:":Install the <strong>OpenID Connect</strong> authentication plugin.` + configStr
+        $localize`:bullet point of "PROFESSIONAL PHOTOGRAPHERS will\:":Install the <strong>OpenID Connect</strong> authentication plugin.` + configStr
       )
 
       this.plugins.push('peertube-plugin-auth-openid-connect')

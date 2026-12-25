@@ -30,7 +30,7 @@ export class EventRegistrar {
 
   public addListener<T> (name: string, handler: EventHandler<T>) {
     if (!this.eventRegistrations[name]) {
-      console.warn(`Stream Live: addEventListener(): The event '${name}' is not supported`)
+      console.warn(`PROFESSIONAL PHOTOGRAPHERS: addEventListener(): The event '${name}' is not supported`)
       return false
     }
 

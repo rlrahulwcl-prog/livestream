@@ -1,6 +1,6 @@
-name: "Reusable prepare Stream Live build"
+name: "Reusable prepare PROFESSIONAL PHOTOGRAPHERS build"
 
-description: "Reusable prepare Stream Live build"
+description: "Reusable prepare PROFESSIONAL PHOTOGRAPHERS build"
 
 inputs:
   node-version:
@@ -26,6 +26,6 @@ runs:
       shell: bash
       run: npm run install-node-dependencies
 
-    - name: Display Stream Live dependencies
+    - name: Display PROFESSIONAL PHOTOGRAPHERS dependencies
       shell: bash
       run: ls -l node_modules/@peertube

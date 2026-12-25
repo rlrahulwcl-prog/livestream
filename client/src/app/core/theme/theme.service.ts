@@ -51,7 +51,7 @@ export class ThemeService {
     return {
       label: $localize`Light (Beige) or Dark (Brown)`,
       id: 'default',
-      description: $localize`Stream Live selects the appropriate theme depending on web browser preferences`
+      description: $localize`PROFESSIONAL PHOTOGRAPHERS selects the appropriate theme depending on web browser preferences`
     }
   }
 

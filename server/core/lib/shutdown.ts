@@ -25,7 +25,7 @@ const pendingSteps = new Set<string>()
 
 /**
  * A signal that has no listener keeps its default disposition, and the kernel never delivers such a signal to the init process
- * of a PID namespace. Stream Live is PID 1 in our docker image, so without an explicit listener SIGTERM is silently discarded and
+ * of a PID namespace. PROFESSIONAL PHOTOGRAPHERS is PID 1 in our docker image, so without an explicit listener SIGTERM is silently discarded and
  * the container is SIGKILLed after the runtime grace period. So always listen to the signals we want to handle.
  */
 export function registerGracefulShutdown (server: HTTPServer) {
@@ -46,7 +46,7 @@ export function registerGracefulShutdown (server: HTTPServer) {
       }
 
       shuttingDown = true
-      logger.info(`Received ${signal}, gracefully shutting down Stream Live.`)
+      logger.info(`Received ${signal}, gracefully shutting down PROFESSIONAL PHOTOGRAPHERS.`)
 
       shutdown(server)
         .catch(err => logger.error('Error in graceful shutdown.', { err }))
@@ -120,9 +120,9 @@ async function shutdown (server: HTTPServer, exitCode = 0) {
   clearTimeout(timeout)
 
   if (databaseClosed) {
-    logger.info('Stream Live gracefully shut down.')
+    logger.info('PROFESSIONAL PHOTOGRAPHERS gracefully shut down.')
   } else {
-    logger.warn('Stream Live shut down without waiting for the database queries in progress.')
+    logger.warn('PROFESSIONAL PHOTOGRAPHERS shut down without waiting for the database queries in progress.')
   }
 }
 

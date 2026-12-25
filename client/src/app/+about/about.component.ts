@@ -44,7 +44,7 @@ export class AboutComponent implements OnInit {
         pluginSelectorId: 'about-menu-instance'
       },
       {
-        label: $localize`Stream Live`,
+        label: $localize`PROFESSIONAL PHOTOGRAPHERS`,
         routerLink: '/about/peertube',
         pluginSelectorId: 'about-menu-peertube'
       },

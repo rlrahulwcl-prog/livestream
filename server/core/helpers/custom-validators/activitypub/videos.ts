@@ -54,7 +54,7 @@ export function sanitizeAndCheckVideoTorrentObject (video: VideoObject) {
   if (video?.type !== 'Video') return false
 
   const fail = (field: string) => {
-    logger.debug(`Video field is not valid to Stream Live: ${field}`, { video })
+    logger.debug(`Video field is not valid to PROFESSIONAL PHOTOGRAPHERS: ${field}`, { video })
     return false
   }
 

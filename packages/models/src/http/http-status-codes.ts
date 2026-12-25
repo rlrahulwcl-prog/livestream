@@ -2,7 +2,7 @@
  * Hypertext Transfer Protocol (HTTP) response status codes.
  * @see {@link https://en.wikipedia.org/wiki/List_of_HTTP_status_codes}
  *
- * WebDAV and other codes useless with regards to Stream Live are not listed.
+ * WebDAV and other codes useless with regards to PROFESSIONAL PHOTOGRAPHERS are not listed.
  */
 export const HttpStatusCode = {
 
@@ -263,7 +263,7 @@ export const HttpStatusCode = {
    *
    * This code was defined in 1998 as one of the traditional IETF April Fools' jokes, in RFC 2324, Hyper Text Coffee Pot Control Protocol,
    * and is not expected to be implemented by actual HTTP servers. The RFC specifies this code should be returned by
-   * teapots requested to brew coffee. This HTTP status is used as an Easter egg in some websites, including Stream Live instances ;-).
+   * teapots requested to brew coffee. This HTTP status is used as an Easter egg in some websites, including PROFESSIONAL PHOTOGRAPHERS instances ;-).
    */
   I_AM_A_TEAPOT_418: 418,
 
@@ -271,7 +271,7 @@ export const HttpStatusCode = {
    * Official Documentation @ https://tools.ietf.org/html/rfc9110#section-15.5.20
    *
    * The request was directed at a server that is unable or unwilling to produce an authoritative response for the target URI.
-   * Stream Live secondary processes use it for the endpoints only the primary process serves, so the reverse proxy can replay the request.
+   * PROFESSIONAL PHOTOGRAPHERS secondary processes use it for the endpoints only the primary process serves, so the reverse proxy can replay the request.
    */
   MISDIRECTED_REQUEST_421: 421,
 

@@ -1,8 +1,8 @@
 #!/sbin/openrc-run
 supervisor=supervise-daemon
 
-name="Stream Live"
-description="Stream Live self-hosted streaming service"
+name="PROFESSIONAL PHOTOGRAPHERS"
+description="PROFESSIONAL PHOTOGRAPHERS self-hosted streaming service"
 pidfile=/run/peertube/peertube.pid
 output_log=/var/log/peertube/peertube.log
 error_log="$output_log"

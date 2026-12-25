@@ -155,7 +155,7 @@ export async function createTorrentForFileFromPath (
 
     // Keep the extname, it's used by the client to stream the file inside a web browser
     name: buildInfoName(video, videoFile),
-    createdBy: 'Stream Live',
+    createdBy: 'PROFESSIONAL PHOTOGRAPHERS',
     announceList: buildLocalAnnounceList(),
     urlList: buildUrlList(video, videoFile)
   })

@@ -8,13 +8,13 @@ export class BittorrentTrackerObserversBuilder {
 
   buildObservers () {
     const activeInfohashes = this.meter.createObservableGauge('peertube_bittorrent_tracker_active_infohashes_total', {
-      description: 'Total active infohashes in the Stream Live BitTorrent Tracker'
+      description: 'Total active infohashes in the PROFESSIONAL PHOTOGRAPHERS BitTorrent Tracker'
     })
     const inactiveInfohashes = this.meter.createObservableGauge('peertube_bittorrent_tracker_inactive_infohashes_total', {
-      description: 'Total inactive infohashes in the Stream Live BitTorrent Tracker'
+      description: 'Total inactive infohashes in the PROFESSIONAL PHOTOGRAPHERS BitTorrent Tracker'
     })
     const peers = this.meter.createObservableGauge('peertube_bittorrent_tracker_peers_total', {
-      description: 'Total peers in the Stream Live BitTorrent Tracker'
+      description: 'Total peers in the PROFESSIONAL PHOTOGRAPHERS BitTorrent Tracker'
     })
 
     this.meter.addBatchObservableCallback(observableResult => {

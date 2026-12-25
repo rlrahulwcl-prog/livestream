@@ -1,6 +1,6 @@
 # Client — Angular Frontend SPA
 
-Stream Live's web client is an Angular single-page application served
+PROFESSIONAL PHOTOGRAPHERS's web client is an Angular single-page application served
 under `/client/`. It communicates with the backend exclusively through
 the REST API (`/api/v1/`). A separate Vite-built embed player lives
 in `src/standalone/` for third-party iframe embedding.
@@ -23,7 +23,7 @@ in `src/standalone/` for third-party iframe embedding.
   theme manager, translations, plugin manager) shared between the
   main app and standalone builds
 - **src/standalone/** — Independently built artifacts:
-  - `player/` — Stream Live video player (Vite build, HLS.js + P2P)
+  - `player/` — PROFESSIONAL PHOTOGRAPHERS video player (Vite build, HLS.js + P2P)
   - `embed-player-api/` — Public npm package for programmatic
     embed control (`@peertube/embed-api`)
   - `videos/` — Embed page (`embed.html`) and test harness

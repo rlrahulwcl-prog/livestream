@@ -130,7 +130,7 @@ export const WEBSERVER = {
   RTMPS_BASE_LIVE_URL: ''
 }
 
-// Custom tracker config keyword to specify the local tracker built-in in Stream Live
+// Custom tracker config keyword to specify the local tracker built-in in PROFESSIONAL PHOTOGRAPHERS
 export const LOCAL_TRACKER_URLS_KEYWORD = 'local'
 
 // Sortable columns per schema
@@ -1116,12 +1116,12 @@ export const ACTIVITY_PUB = {
   MAX_VIDEO_TAGS: 100,
   MAX_ICONS: 20,
   MAX_ICON_DIMENSION: 10_000,
-  // Actor avatars/banners: Stream Live federates one image per configured size
+  // Actor avatars/banners: PROFESSIONAL PHOTOGRAPHERS federates one image per configured size
   MAX_ACTOR_IMAGES: 10,
   // Max attributedTo/audience actors we fetch to find the owner of an object
   MAX_OWNER_CANDIDATES: 5,
   MAX_FLAG_OBJECTS: 20,
-  // Remote platforms may allow longer notes than Stream Live
+  // Remote platforms may allow longer notes than PROFESSIONAL PHOTOGRAPHERS
   MAX_COMMENT_TEXT_LENGTH: 100_000,
   MAX_PLAYLIST_ELEMENTS: 1000,
   INBOX_CONTENT_TYPES: [ 'application/json', 'application/*+json' ],
@@ -1845,7 +1845,7 @@ function buildVideoMimetypeExt () {
     'video/webm': '.webm',
     // We'll add .ogg if additional extensions are enabled
     // We could add .ogg here but since it could be an audio file,
-    // it would be confusing for users because Stream Live will refuse their file (based on the mimetype)
+    // it would be confusing for users because PROFESSIONAL PHOTOGRAPHERS will refuse their file (based on the mimetype)
     'video/ogg': [ '.ogv' ],
     'video/mp4': '.mp4'
   }

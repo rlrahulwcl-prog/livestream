@@ -5,14 +5,14 @@
 
 ## Installation
 
-Please don't install Stream Live for production on a device behind a low bandwidth connection (example: your ADSL link).
-If you want information about the appropriate hardware to run Stream Live, please see the [FAQ](https://joinpeertube.org/en_US/faq#should-i-have-a-big-server-to-run-peertube).
+Please don't install PROFESSIONAL PHOTOGRAPHERS for production on a device behind a low bandwidth connection (example: your ADSL link).
+If you want information about the appropriate hardware to run PROFESSIONAL PHOTOGRAPHERS, please see the [FAQ](https://joinpeertube.org/en_US/faq#should-i-have-a-big-server-to-run-peertube).
 
 ### :hammer: Dependencies
 
 Follow the steps of the [dependencies guide](/support/doc/dependencies.md).
 
-### :construction_worker: Stream Live user
+### :construction_worker: PROFESSIONAL PHOTOGRAPHERS user
 
 Create a `peertube` user with `/var/www/peertube` home:
 
@@ -50,19 +50,19 @@ Don't just hit enter else it will be empty.
 sudo -u postgres createdb -O peertube -E UTF8 -T template0 peertube_prod
 ```
 
-Then enable extensions Stream Live needs:
+Then enable extensions PROFESSIONAL PHOTOGRAPHERS needs:
 
 ```bash
 sudo -u postgres psql -c "CREATE EXTENSION pg_trgm;" peertube_prod
 sudo -u postgres psql -c "CREATE EXTENSION unaccent;" peertube_prod
 ```
 
-### :page_facing_up: Prepare Stream Live directory
+### :page_facing_up: Prepare PROFESSIONAL PHOTOGRAPHERS directory
 
-Fetch the latest tagged version of Stream Live:
+Fetch the latest tagged version of PROFESSIONAL PHOTOGRAPHERS:
 
 ```bash
-VERSION=$(curl -s https://api.github.com/repos/chocobozzz/peertube/releases/latest | grep tag_name | cut -d '"' -f 4) && echo "Latest Stream Live version is $VERSION"
+VERSION=$(curl -s https://api.github.com/repos/chocobozzz/peertube/releases/latest | grep tag_name | cut -d '"' -f 4) && echo "Latest PROFESSIONAL PHOTOGRAPHERS version is $VERSION"
 ```
 
 
@@ -75,7 +75,7 @@ sudo -u peertube chmod 750 config/
 ```
 
 
-Download the latest version of the Stream Live client, unzip it and remove the zip:
+Download the latest version of the PROFESSIONAL PHOTOGRAPHERS client, unzip it and remove the zip:
 
 ```bash
 cd /var/www/peertube/versions
@@ -85,7 +85,7 @@ sudo -u peertube unzip -q peertube-${VERSION}.zip && sudo -u peertube rm peertub
 ```
 
 
-Install Stream Live:
+Install PROFESSIONAL PHOTOGRAPHERS:
 
 ::: code-group
 
@@ -105,9 +105,9 @@ sudo -u peertube SHARP_FORCE_GLOBAL_LIBVIPS=1 npm explore sharp -- npm run build
 
 :::
 
-### :wrench: Stream Live configuration
+### :wrench: PROFESSIONAL PHOTOGRAPHERS configuration
 
-Copy the default configuration file that contains the default configuration provided by Stream Live.
+Copy the default configuration file that contains the default configuration provided by PROFESSIONAL PHOTOGRAPHERS.
 You **must not** update this file.
 
 ```bash
@@ -124,7 +124,7 @@ sudo -u peertube cp peertube-latest/config/production.yaml.example config/produc
 
 Then edit the `config/production.yaml` file according to your webserver and database configuration. In particular:
  * `webserver`: Reverse proxy public information
- * `secrets`: Secret strings you must generate manually (Stream Live version >= 5.0)
+ * `secrets`: Secret strings you must generate manually (PROFESSIONAL PHOTOGRAPHERS version >= 5.0)
  * `database`: PostgreSQL settings
  * `redis`: Redis settings
  * `smtp`: If you want to use emails
@@ -132,7 +132,7 @@ Then edit the `config/production.yaml` file according to your webserver and data
 
 Keys defined in `config/production.yaml` will override keys defined in `config/default.yaml`.
 
-**Stream Live does not support webserver host change**. Even though [Stream Live CLI can help you to switch hostname](https://docs.joinpeertube.org/maintain/tools#update-host-js) there's no official support for that since it is a risky operation that might result in unforeseen errors.
+**PROFESSIONAL PHOTOGRAPHERS does not support webserver host change**. Even though [PROFESSIONAL PHOTOGRAPHERS CLI can help you to switch hostname](https://docs.joinpeertube.org/maintain/tools#update-host-js) there's no official support for that since it is a risky operation that might result in unforeseen errors.
 
 ### :truck: Webserver
 
@@ -152,7 +152,7 @@ sudo sed -i 's/${PEERTUBE_HOST}/127.0.0.1:9000/g' /etc/nginx/sites-available/pee
 ```
 
 Then modify the webserver configuration file. Please pay attention to:
- * the `alias` and `root` directives paths, the paths must correspond to your Stream Live filesystem location
+ * the `alias` and `root` directives paths, the paths must correspond to your PROFESSIONAL PHOTOGRAPHERS filesystem location
  * the `proxy_limit_rate` and `limit_rate` directives if you plan to stream high bitrate videos (like 4K at 60FPS)
 
 ```bash
@@ -182,9 +182,9 @@ Since our nginx template supports webroot renewal, we suggest you to update the 
 sudo vim /etc/letsencrypt/renewal/your-domain.com.conf
 ```
 
-If you plan to have many concurrent viewers on your Stream Live instance, consider increasing `worker_connections` value: https://nginx.org/en/docs/ngx_core_module.html#worker_connections.
+If you plan to have many concurrent viewers on your PROFESSIONAL PHOTOGRAPHERS instance, consider increasing `worker_connections` value: https://nginx.org/en/docs/ngx_core_module.html#worker_connections.
 
-If you run several Stream Live processes for a single instance (one primary + `--role=secondary` processes), add your secondaries to the `secondary_pool` / `secondary_views_pool` upstreams in the `Horizontal scalability` section of the template. See [horizontal scalability](https://docs.joinpeertube.org/maintain/horizontal-scalability).
+If you run several PROFESSIONAL PHOTOGRAPHERS processes for a single instance (one primary + `--role=secondary` processes), add your secondaries to the `secondary_pool` / `secondary_views_pool` upstreams in the `Horizontal scalability` section of the template. See [horizontal scalability](https://docs.joinpeertube.org/maintain/horizontal-scalability).
 
 <details>
 <summary><strong>If using FreeBSD</strong></summary>
@@ -215,7 +215,7 @@ If your OS uses systemd, copy the configuration template:
 sudo cp /var/www/peertube/peertube-latest/support/systemd/peertube.service /etc/systemd/system/
 ```
 
-Check the service file (Stream Live paths and security directives):
+Check the service file (PROFESSIONAL PHOTOGRAPHERS paths and security directives):
 
 ```bash
 sudo vim /etc/systemd/system/peertube.service
@@ -228,7 +228,7 @@ Tell systemd to reload its config:
 sudo systemctl daemon-reload
 ```
 
-If you want to start Stream Live on boot:
+If you want to start PROFESSIONAL PHOTOGRAPHERS on boot:
 
 ```bash
 sudo systemctl enable peertube
@@ -268,7 +268,7 @@ sudo cp /var/www/peertube/peertube-latest/support/init.d/peertube /etc/init.d/
 sudo cp /var/www/peertube/peertube-latest/support/conf.d/peertube /etc/conf.d/
 ```
 
-If you want to start Stream Live on boot:
+If you want to start PROFESSIONAL PHOTOGRAPHERS on boot:
 
 ```bash
 sudo rc-update add peertube default
@@ -284,7 +284,7 @@ tail -f /var/log/peertube/peertube.log
 
 ### :technologist: Administrator
 
-The administrator username is `root` and the password is automatically generated. It can be found in Stream Live
+The administrator username is `root` and the password is automatically generated. It can be found in PROFESSIONAL PHOTOGRAPHERS
 logs (path defined in `production.yaml`). You can also set another password with:
 
 ```bash
@@ -298,12 +298,12 @@ to your own administrator password, although it must be 6 characters or more.
 
 Now your instance is up you can:
 
- * Add your instance to the public Stream Live instances index if you want to: https://instances.joinpeertube.org/
+ * Add your instance to the public PROFESSIONAL PHOTOGRAPHERS instances index if you want to: https://instances.joinpeertube.org/
  * Check [available CLI tools](/support/doc/tools.md)
 
 ## Upgrade
 
-### Stream Live instance
+### PROFESSIONAL PHOTOGRAPHERS instance
 
 **Check the changelog (in particular the *IMPORTANT NOTES* section):** https://github.com/Chocobozzz/PeerTube/blob/develop/CHANGELOG.md
 
@@ -328,7 +328,7 @@ Review this file and replace your existing `production.yaml` with it before rest
 
 ```bash
 # Make sure you first updated your configuration per the note above
-sudo systemctl restart peertube # Or use your OS command to restart Stream Live if you don't use systemd
+sudo systemctl restart peertube # Or use your OS command to restart PROFESSIONAL PHOTOGRAPHERS if you don't use systemd
 ```
 
 You may want to run `sudo -u peertube pnpm store prune` after several upgrades to free up disk space.
@@ -344,10 +344,10 @@ SQL_BACKUP_PATH="backup/sql-peertube_prod-$(date -Im).bak" && \
     sudo -u postgres pg_dump -F c peertube_prod | sudo -u peertube tee "$SQL_BACKUP_PATH" >/dev/null
 ```
 
-Fetch the latest tagged version of Stream Live:
+Fetch the latest tagged version of PROFESSIONAL PHOTOGRAPHERS:
 
 ```bash
-VERSION=$(curl -s https://api.github.com/repos/chocobozzz/peertube/releases/latest | grep tag_name | cut -d '"' -f 4) && echo "Latest Stream Live version is $VERSION"
+VERSION=$(curl -s https://api.github.com/repos/chocobozzz/peertube/releases/latest | grep tag_name | cut -d '"' -f 4) && echo "Latest PROFESSIONAL PHOTOGRAPHERS version is $VERSION"
 ```
 
 Download the new version and unzip it:
@@ -382,9 +382,9 @@ cd /var/www/peertube && \
 ```
 </details>
 
-### Update Stream Live configuration
+### Update PROFESSIONAL PHOTOGRAPHERS configuration
 
-If your system has `git` installed, the auto upgrade script should have created a `config/production.yaml.new` file that merges your current configuration file with the new configuration keys introduced by the new Stream Live version.
+If your system has `git` installed, the auto upgrade script should have created a `config/production.yaml.new` file that merges your current configuration file with the new configuration keys introduced by the new PROFESSIONAL PHOTOGRAPHERS version.
 
 Review the file, check and fix any potential conflicts:
 
@@ -426,7 +426,7 @@ diff -u "$(ls -t | head -2 | tail -1)/support/conf.d/peertube" "$(ls -t | head -
 ```
 </details>
 
-### Restart Stream Live
+### Restart PROFESSIONAL PHOTOGRAPHERS
 
 If you changed your nginx configuration:
 
@@ -440,7 +440,7 @@ If you changed your systemd configuration:
 sudo systemctl daemon-reload
 ```
 
-Restart Stream Live and check the logs:
+Restart PROFESSIONAL PHOTOGRAPHERS and check the logs:
 
 ```bash
 sudo systemctl restart peertube && sudo journalctl -fu peertube

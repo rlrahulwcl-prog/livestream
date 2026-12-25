@@ -44,7 +44,7 @@ export type PeerTubeHelpers = {
 
     removeVideo: (videoId: number) => Promise<void>
 
-    // Stream Live >= 8.3
+    // PROFESSIONAL PHOTOGRAPHERS >= 8.3
     // Update video metadata (does not handle thumbnail/preview files or the video channel)
     updateVideo: (options: {
       videoId: number | string
@@ -75,7 +75,7 @@ export type PeerTubeHelpers = {
 
     ffprobe: (path: string) => Promise<any>
 
-    // Stream Live >= 8.3
+    // PROFESSIONAL PHOTOGRAPHERS >= 8.3
     // Make a video file available on disk (downloading it from remote storage if needed) so it can be analyzed
     // The video files of the video are locked until the promise returned by `cb` is resolved/rejected
     withFile: <T>(
@@ -123,7 +123,7 @@ export type PeerTubeHelpers = {
   config: {
     getWebserverUrl: () => string
 
-    // Stream Live >= 5.1
+    // PROFESSIONAL PHOTOGRAPHERS >= 5.1
     getServerListeningConfig: () => { hostname: string, port: number }
 
     getServerConfig: () => Promise<ServerConfig>
@@ -138,7 +138,7 @@ export type PeerTubeHelpers = {
     blacklistVideo: (options: { videoIdOrUUID: number | string, createOptions: VideoBlacklistCreate }) => Promise<void>
     unblacklistVideo: (options: { videoIdOrUUID: number | string }) => Promise<void>
 
-    // Stream Live >= 9.1
+    // PROFESSIONAL PHOTOGRAPHERS >= 9.1
     reportAccount: (options: {
       accountId: number
       reason: string
@@ -146,7 +146,7 @@ export type PeerTubeHelpers = {
       forwardToRemote?: boolean
     }) => Promise<{ abuseId: number } | undefined>
 
-    // Stream Live >= 9.1
+    // PROFESSIONAL PHOTOGRAPHERS >= 9.1
     reportVideoChannel: (options: {
       videoChannelId: number
       reason: string
@@ -156,19 +156,19 @@ export type PeerTubeHelpers = {
   }
 
   server: {
-    // Stream Live >= 5.0
+    // PROFESSIONAL PHOTOGRAPHERS >= 5.0
     getHTTPServer: () => Server
 
     getServerActor: () => Promise<ActorModel>
 
-    // Stream Live >= 9.0
+    // PROFESSIONAL PHOTOGRAPHERS >= 9.0
     getProcessRole: () => ProcessRole
 
-    // Stream Live >= 9.0
+    // PROFESSIONAL PHOTOGRAPHERS >= 9.0
     // Run on the primary process a handler this plugin registered with `registerPrimaryHandler`
     // If called on the primary process, it runs the handler directly
     // The payload and the result must be serializable in JSON. Rejects if the handler throws or does not answer in time
-    // Main goal of this function is to help plugins to support Stream Live horizontal scalability
+    // Main goal of this function is to help plugins to support PROFESSIONAL PHOTOGRAPHERS horizontal scalability
     callPrimary: <T = any>(options: { name: string, payload?: any, timeout?: number }) => Promise<T>
   }
 
@@ -178,41 +178,41 @@ export type PeerTubeHelpers = {
   }
 
   plugin: {
-    // Stream Live >= 3.2
+    // PROFESSIONAL PHOTOGRAPHERS >= 3.2
     getBaseStaticRoute: () => string
 
-    // Stream Live >= 3.2
+    // PROFESSIONAL PHOTOGRAPHERS >= 3.2
     getBaseRouterRoute: () => string
-    // Stream Live >= 5.0
+    // PROFESSIONAL PHOTOGRAPHERS >= 5.0
     getBaseWebSocketRoute: () => string
 
-    // Stream Live >= 3.2
+    // PROFESSIONAL PHOTOGRAPHERS >= 3.2
     getDataDirectoryPath: () => string
   }
 
   user: {
-    // Stream Live >= 3.2
+    // PROFESSIONAL PHOTOGRAPHERS >= 3.2
     getAuthUser: (response: Response) => Promise<MUserDefault>
 
-    // Stream Live >= 4.3
+    // PROFESSIONAL PHOTOGRAPHERS >= 4.3
     loadById: (id: number) => Promise<MUserDefault>
 
-    // Stream Live >= 9.0
+    // PROFESSIONAL PHOTOGRAPHERS >= 9.0
     removeUser: (id: number) => Promise<void>
   }
 
   automaticTags: {
-    // Stream Live >= 8.3
+    // PROFESSIONAL PHOTOGRAPHERS >= 8.3
     getServerCommentAutomaticTags: (options: { commentId: number }) => Promise<MAutomaticTag[]>
-    // Stream Live >= 8.3
+    // PROFESSIONAL PHOTOGRAPHERS >= 8.3
     getAccountCommentAutomaticTags: (options: { accountId: number, commentId: number }) => Promise<MAutomaticTag[]>
 
-    // Stream Live >= 8.3
+    // PROFESSIONAL PHOTOGRAPHERS >= 8.3
     getServerVideoAutomaticTags: (options: { videoId: number }) => Promise<MAutomaticTag[]>
   }
 
   email: {
-    // Stream Live >= 8.3
+    // PROFESSIONAL PHOTOGRAPHERS >= 8.3
     createJob: (payload: {
       // Language of the email to send. If not provided, the default language of the instance will be used
       to: { email: string, language?: string }
@@ -244,7 +244,7 @@ export type RegisterServerOptions = {
 
   storageManager: PluginStorageManager
 
-  // Stream Live >= 9.1
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.1
   sharedStateManager: PluginSharedStateManager
 
   videoCategoryManager: PluginVideoCategoryManager
@@ -272,14 +272,14 @@ export type RegisterServerOptions = {
   //  * /plugins/:pluginName/router/...
   getRouter(): Router
 
-  // Stream Live >= 5.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 5.0
   // Register WebSocket route
   // Base routes of the WebSocket router are
   //  * /plugins/:pluginName/:pluginVersion/ws/...
   //  * /plugins/:pluginName/ws/...
   registerWebSocketRoute: (options: RegisterServerWebSocketRouteOptions) => void
 
-  // Stream Live >= 9.0
+  // PROFESSIONAL PHOTOGRAPHERS >= 9.0
   // See `peertubeHelpers.server.callPrimary`
   registerPrimaryHandler: (options: { name: string, handler: (payload: any) => any }) => void
 

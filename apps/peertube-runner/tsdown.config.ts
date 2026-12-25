@@ -7,7 +7,7 @@ export default defineConfig({
   entry: [ './src/peertube-runner.ts' ],
   shims: true,
 
-  // Use source files for internal Stream Live dependencies
+  // Use source files for internal PROFESSIONAL PHOTOGRAPHERS dependencies
   inputOptions: {
     resolve: {
       conditionNames: [ 'peertube:tsx', 'import', 'node', 'default' ]

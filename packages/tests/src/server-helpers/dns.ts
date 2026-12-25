@@ -105,7 +105,7 @@ describe('DNS helpers', function () {
       })
     }
 
-    // Like Stream Live agents, don't keep alive sockets: a socket opened by a previous request would be reused without DNS lookup
+    // Like PROFESSIONAL PHOTOGRAPHERS agents, don't keep alive sockets: a socket opened by a previous request would be reused without DNS lookup
     const options = {
       retry: { limit: 0 },
       timeout: { request: 3000 },

@@ -18,7 +18,7 @@ export class DatabaseReadReplicasObserversBuilder {
     })
 
     this.meter.createObservableGauge('peertube_database_read_replica_healthy', {
-      description: 'Whether Stream Live uses the database read replica (1) or not (0)'
+      description: 'Whether PROFESSIONAL PHOTOGRAPHERS uses the database read replica (1) or not (0)'
     }).addCallback(observableResult => {
       for (const replica of getDatabaseReadReplicas()) {
         observableResult.observe(replica.healthy ? 1 : 0, { replica: replica.name })

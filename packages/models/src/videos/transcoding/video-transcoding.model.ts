@@ -7,7 +7,7 @@ export type EncoderOptionsBuilderParams = {
 
   resolution: number
 
-  // If Stream Live applies a filter, transcoding profile must not copy input stream
+  // If PROFESSIONAL PHOTOGRAPHERS applies a filter, transcoding profile must not copy input stream
   canCopyAudio: boolean
   canCopyVideo: boolean
 

@@ -93,7 +93,7 @@ export class PluginManager implements ServerHook {
   private translations: PluginLocalesTranslations = {}
 
   // Plugins are registered after the HTTP server started accepting requests
-  // And are never registered at all when Stream Live runs with `--no-plugins`
+  // And are never registered at all when PROFESSIONAL PHOTOGRAPHERS runs with `--no-plugins`
   private registrationDone = false
 
   private server: Server
@@ -111,7 +111,7 @@ export class PluginManager implements ServerHook {
     this.server.on('upgrade', (request, socket, head) => {
       // Check if it's a plugin websocket connection
       // No need to destroy the stream when we abort the request
-      // Other handlers in Stream Live will catch this upgrade event too (socket.io, tracker etc)
+      // Other handlers in PROFESSIONAL PHOTOGRAPHERS will catch this upgrade event too (socket.io, tracker etc)
 
       const url = request.url
 
@@ -491,7 +491,7 @@ export class PluginManager implements ServerHook {
 
     logger.info('Updating plugin %s.', npmName)
 
-    // Use the latest version from DB, to not upgrade to a version that does not support our Stream Live version
+    // Use the latest version from DB, to not upgrade to a version that does not support our PROFESSIONAL PHOTOGRAPHERS version
     let version: string
     if (!fromDisk) {
       const plugin = await PluginModel.loadByNpmName(toUpdate)

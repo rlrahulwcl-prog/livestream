@@ -181,7 +181,7 @@ describe('Test activity pub helpers', function () {
       })
     })
 
-    it('Should fail with an invalid Stream Live signature', async function () {
+    it('Should fail with an invalid PROFESSIONAL PHOTOGRAPHERS signature', async function () {
       const keys = readJsonSync(buildAbsoluteFixturePath('./ap-json/peertube/invalid-keys.json'))
       const body = readJsonSync(buildAbsoluteFixturePath('./ap-json/peertube/announce-without-context.json'))
 
@@ -200,7 +200,7 @@ describe('Test activity pub helpers', function () {
       expect(result).to.be.false
     })
 
-    it('Should succeed with a valid Stream Live signature', async function () {
+    it('Should succeed with a valid PROFESSIONAL PHOTOGRAPHERS signature', async function () {
       const keys = readJsonSync(buildAbsoluteFixturePath('./ap-json/peertube/keys.json'))
       const body = readJsonSync(buildAbsoluteFixturePath('./ap-json/peertube/announce-without-context.json'))
 
@@ -219,7 +219,7 @@ describe('Test activity pub helpers', function () {
       expect(result).to.be.true
     })
 
-    describe('With nodes described multiple times in a Stream Live signature', function () {
+    describe('With nodes described multiple times in a PROFESSIONAL PHOTOGRAPHERS signature', function () {
       const accountUrl = 'http://localhost:9002/accounts/peertube'
       const channelUrl = 'http://localhost:9002/video-channels/peertube_channel'
 

@@ -1,4 +1,4 @@
-# Stream Live CLI
+# PROFESSIONAL PHOTOGRAPHERS CLI
 
 ## Usage
 
