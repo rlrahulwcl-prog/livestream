@@ -140,7 +140,7 @@ export class RedirectService {
     const externalLoginUrl = PluginsManager.getDefaultLoginHref(environment.apiUrl, this.serverService.getHTMLConfig())
 
     if (externalLoginUrl) window.location.href = externalLoginUrl
-    else this.router.navigate([ '/login' ])
+    else this.router.navigate([ '/admin' ])
   }
 
   replaceBy401 (err: Error) {
@@ -170,11 +170,13 @@ export class RedirectService {
   private isValidRedirection (redirectUrl: string) {
     const exceptions = [
       '/verify-account',
-      '/reset-password',
-      '/login'
+      '/reset-password'
     ]
 
     if (!redirectUrl || redirectUrl === '/') return false
+
+    // Login page, but /admin/... pages are valid redirections
+    if (redirectUrl === '/admin' || redirectUrl.startsWith('/admin?')) return false
 
     return exceptions.every(e => !redirectUrl.startsWith(e))
   }

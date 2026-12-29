@@ -131,7 +131,7 @@ describe('Official plugin auth-openid-connect', function () {
       const peertubeRes = await getOpenIdUrl(openIdLoginUrl)
       const kcRes = await loginOnKeycloak({ loginPageUrl: extractLocation(peertubeRes), username: 'user_group1' })
       const redirectUrl = await sendBackKeycloakCode({ peertubeRes, kcRes, success: false })
-      expect(redirectUrl).to.equal('/login?externalAuthError=true')
+      expect(redirectUrl).to.equal('/admin?externalAuthError=true')
     }
 
     {
@@ -152,7 +152,7 @@ describe('Official plugin auth-openid-connect', function () {
       const peertubeRes = await getOpenIdUrl(openIdLoginUrl)
       const kcRes = await loginOnKeycloak({ loginPageUrl: extractLocation(peertubeRes), username: 'user_group1' })
       const redirectUrl = await sendBackKeycloakCode({ peertubeRes, kcRes, success: false })
-      expect(redirectUrl).to.equal('/login?externalAuthError=true')
+      expect(redirectUrl).to.equal('/admin?externalAuthError=true')
     }
   })
 
@@ -228,7 +228,7 @@ describe('Official plugin auth-openid-connect', function () {
     const kcRes = await loginOnKeycloak({ loginPageUrl: extractLocation(peertubeRes) })
     const redirectUrl = await sendBackKeycloakCode({ peertubeRes, kcRes, success: false })
 
-    expect(redirectUrl).to.equal('/login?externalAuthError=true')
+    expect(redirectUrl).to.equal('/admin?externalAuthError=true')
   })
 
   describe('Secondary server process', function () {
@@ -387,7 +387,7 @@ async function sendBackKeycloakCode (options: {
   redirectUrl?: string
   username?: string
 }) {
-  const { peertubeRes, kcRes, redirectUrl = '/login', success, username = 'myuser_example.com' } = options
+  const { peertubeRes, kcRes, redirectUrl = '/admin', success, username = 'myuser_example.com' } = options
 
   const kcText = kcRes.text
 

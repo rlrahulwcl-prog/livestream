@@ -12,7 +12,10 @@
         }
       </div>
 
-      <my-login-link className="peertube-button-big-link primary-button mt-5"></my-login-link>
+      <!-- Do not advertise the login page to public visitors of a private video -->
+      @if (!isWatchPage()) {
+        <my-login-link className="peertube-button-big-link primary-button mt-5"></my-login-link>
+      }
     </div>
   } @else if (status === 403) {
     <div class="box">

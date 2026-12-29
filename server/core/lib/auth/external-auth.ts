@@ -63,7 +63,7 @@ async function onExternalUserAuthenticated (options: {
   const { res, externalRedirectUri } = authResult
 
   if (!isAuthResultValid(npmName, authName, authResult)) {
-    res.redirect('/login?externalAuthError=true')
+    res.redirect('/admin?externalAuthError=true')
     return
   }
 
@@ -89,7 +89,7 @@ async function onExternalUserAuthenticated (options: {
   } catch (err) {
     logger.error('Cannot generate auth bypass token for auth %s of plugin %s.', authName, npmName, { err })
 
-    res.redirect('/login?externalAuthError=true')
+    res.redirect('/admin?externalAuthError=true')
     return
   }
 
@@ -102,9 +102,9 @@ async function onExternalUserAuthenticated (options: {
     const query = `externalAuthToken=${bypassToken}&username=${user.username}`
 
     if (isDevInstance() && process.env.ANGULAR_CLIENT_ENABLED === 'true') {
-      res.redirect(`http://localhost:3000/login?${query}`)
+      res.redirect(`http://localhost:3000/admin?${query}`)
     } else {
-      res.redirect(`/login?${query}`)
+      res.redirect(`/admin?${query}`)
     }
   }
 }

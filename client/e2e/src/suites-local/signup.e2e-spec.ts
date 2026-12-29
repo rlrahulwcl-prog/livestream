@@ -351,7 +351,7 @@ describe('Signup', () => {
 
         const button = await signupPage.getEndMessageButton()
         expect(button.text).toBe('Log in')
-        expect(button.href).toMatch(/\/login$/)
+        expect(button.href).toMatch(/\/admin$/)
 
         await browser.saveScreenshot(getScreenshotPath('direct-after-email.png'))
       })
@@ -440,7 +440,7 @@ describe('Signup', () => {
 
       it('Should propose to log in in the app on the login page', async function () {
         await withMobileBrowser(ANDROID_USER_AGENT, async () => {
-          await go('/login')
+          await go('/admin')
 
           expect(await signupPage.getMobileAppMessage()).toBe('Log in in the application?')
           expect(await signupPage.getMobileAppLink()).toContain(`intent://joinpeertube.org/login-redirect?host=${getHost()}#Intent;`)
@@ -519,7 +519,7 @@ describe('Signup', () => {
       })
 
       it('Should propose to log in in the app on iPhone', async function () {
-        const email = await waitEmailTo(emails, 'user_6@example.com', '/login')
+        const email = await waitEmailTo(emails, 'user_6@example.com', '/admin')
 
         await withMobileBrowser(IPHONE_USER_AGENT, async () => {
           await go(getLoginLink(email))
@@ -532,7 +532,7 @@ describe('Signup', () => {
       })
 
       it('Should log in on the web with the prefilled username', async function () {
-        const email = await waitEmailTo(emails, 'user_6@example.com', '/login')
+        const email = await waitEmailTo(emails, 'user_6@example.com', '/admin')
 
         await go(getLoginLink(email))
 
