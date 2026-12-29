@@ -276,7 +276,7 @@ describe('Test index HTML generation', function () {
     })
 
     it('Should add noindex meta tag for private client pages and search results', async function () {
-      for (const path of [ '/login', '/signup', '/my-library/videos', '/admin/overview/users', '/search?search=toto' ]) {
+      for (const path of [ '/admin', '/signup', '/my-library/videos', '/admin/overview/users', '/search?search=toto' ]) {
         const { text } = await makeHTMLRequest(servers[0].url, path)
 
         expect(text, path).to.contain('<meta name="robots" content="noindex" />')

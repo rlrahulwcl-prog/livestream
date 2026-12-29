@@ -25,7 +25,6 @@ import { QuickSettingsModalComponent } from '@app/menu/quick-settings-modal.comp
 import { ActorAvatarComponent } from '@app/shared/shared-actor-image/actor-avatar.component'
 import { PeertubeModalService, QUICK_SETTINGS_MODAL_QUERY } from '@app/shared/shared-main/peertube-modal/peertube-modal.service'
 import { PluginSelectorDirective } from '@app/shared/shared-main/plugins/plugin-selector.directive'
-import { LoginLinkComponent } from '@app/shared/shared-main/users/login-link.component'
 import { SignupLabelComponent } from '@app/shared/shared-main/users/signup-label.component'
 import { NgbDropdown, NgbDropdownModule } from '@ng-bootstrap/ng-bootstrap'
 import { findAppropriateImage, getCompleteLocale, I18N_LOCALES } from '@peertube/peertube-core-utils'
@@ -48,7 +47,6 @@ import { SearchTypeaheadComponent } from './search-typeahead.component'
     ActorAvatarComponent,
     PluginSelectorDirective,
     SignupLabelComponent,
-    LoginLinkComponent,
     QuickSettingsModalComponent,
     GlobalIconComponent,
     RouterLink,
@@ -239,7 +237,9 @@ export class HeaderComponent implements OnInit, OnDestroy {
     // Pages where we propose to log in in the app instead of opening the current page
     // The email verification page has its own call to action after a successful verification
     const getLoginAppPath = (url: string) => {
-      if (url !== '/login' && !url.startsWith('/login?')) return undefined
+      // Logged in users see the administration on this URL
+      if (this.loggedIn) return undefined
+      if (url !== '/admin' && !url.startsWith('/admin?')) return undefined
 
       return buildMobileAppLoginPath({ afterSignup: false, username: this.router.parseUrl(url).queryParams.username })
     }

@@ -56,15 +56,15 @@
   }
 
   <div class="dropdown-menu" data-nosnippet ngbDropdownMenu>
-    <div class="dropdown-header" i18n>Using an ActivityPub account</div>
+    @if (isUserLoggedIn() || isRemoteSubscribeAvailable()) {
+      <div class="dropdown-header" i18n>Using an ActivityPub account</div>
+    }
 
-    <button type="button" class="dropdown-item" (click)="subscribe()">
-      @if (isUserLoggedIn()) {
+    @if (isUserLoggedIn()) {
+      <button type="button" class="dropdown-item" (click)="subscribe()">
         <span i18n>Subscribe with your local account</span>
-      } @else {
-        <span i18n>Subscribe with an account on this instance</span>
-      }
-    </button>
+      </button>
+    }
 
     @if (isRemoteSubscribeAvailable()) {
       <div type="button" class="dropdown-item dropdown-item-neutral">
@@ -73,7 +73,9 @@
       </div>
     }
 
-    <div class="dropdown-divider"></div>
+    @if (isUserLoggedIn() || isRemoteSubscribeAvailable()) {
+      <div class="dropdown-divider"></div>
+    }
 
     <div class="dropdown-header" i18n>Using a syndication feed</div>
 

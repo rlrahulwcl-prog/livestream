@@ -389,7 +389,7 @@ describe('Test users email verification', function () {
       await server.registrations.accept({ id: +registrationId, moderationResponse: 'welcome' })
       await waitJobs(server)
 
-      expect(getLastEmailText()).to.contain(`${server.url}/login?signupClient=peertube-app&username=user_app_2`)
+      expect(getLastEmailText()).to.contain(`${server.url}/admin?signupClient=peertube-app&username=user_app_2`)
     })
 
     it('Should not add the signup client in the accepted email link of a web registration request', async function () {
@@ -405,7 +405,7 @@ describe('Test users email verification', function () {
       await server.registrations.accept({ id: +registrationId, moderationResponse: 'welcome' })
       await waitJobs(server)
 
-      expect(getLastEmailText()).to.contain(`${server.url}/login`)
+      expect(getLastEmailText()).to.contain(`${server.url}/admin`)
       expect(getLastEmailText()).to.not.contain('signupClient')
     })
   })

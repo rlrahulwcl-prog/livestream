@@ -7,7 +7,7 @@ export class LoginPage {
     displayName?: string
     url?: string
   }) {
-    const { username, password, url = '/login', displayName = username } = options
+    const { username, password, url = '/admin', displayName = username } = options
 
     await go(url)
 
@@ -32,7 +32,7 @@ export class LoginPage {
   }
 
   async getLoginError (username: string, password: string) {
-    await go('/login')
+    await go('/admin')
 
     await $('input#username').setValue(username)
     await $('input#password').setValue(password)
@@ -90,8 +90,8 @@ export class LoginPage {
     await logout.waitForClickable()
     await logout.click()
 
-    await browser.waitUntil(() => {
-      return $$('my-login-link, my-error-page a[href="/login"]').some(e => e.isDisplayed())
+    await browser.waitUntil(async () => {
+      return !await $('.logged-in-container').isExisting()
     })
   }
 

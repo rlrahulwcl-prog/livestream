@@ -77,7 +77,7 @@ describe('Test external auth plugins', function () {
     })
 
     const location = res.header.location
-    expect(location.startsWith('/login?')).to.be.true
+    expect(location.startsWith('/admin?')).to.be.true
 
     const searchParams = decodeQueryString(location)
 

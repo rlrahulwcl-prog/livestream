@@ -36,6 +36,10 @@ export class ErrorPageComponent implements OnInit {
     return window.location.pathname
   }
 
+  isWatchPage () {
+    return /^\/(w|videos\/watch)\//.test(this.pathname)
+  }
+
   getMascotName () {
     switch (this.status) {
       case HttpStatusCode.I_AM_A_TEAPOT_418:

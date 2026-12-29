@@ -1,7 +1,8 @@
+import { inject } from '@angular/core'
 import { Routes, UrlMatchResult, UrlSegment } from '@angular/router'
 import { AVAILABLE_LOCALES } from '@peertube/peertube-core-utils'
 import { logger } from '@root-helpers/logger'
-import { MetaGuard } from './core'
+import { AuthService, MetaGuard } from './core'
 import { EmptyComponent } from './empty.component'
 import { HomepageRedirectComponent } from './homepage-redirect.component'
 import { USER_USERNAME_REGEX_CHARACTERS } from './shared/form-validators/user-validators'
@@ -9,6 +10,15 @@ import { ActorRedirectGuard } from './shared/shared-main/router/actor-redirect-g
 import { VideosParentComponent } from './videos-parent.component'
 
 const routes: Routes = [
+  // Login page: share the /admin URL with the administration, that is only displayed to logged in users
+  {
+    path: 'admin',
+    pathMatch: 'full',
+    canMatch: [ () => !inject(AuthService).isLoggedIn() ],
+    loadChildren: () => import('./+login/routes'),
+    canActivateChild: [ MetaGuard ]
+  },
+
   {
     path: 'admin',
     loadChildren: () => import('./+admin/routes'),
@@ -91,11 +101,6 @@ const routes: Routes = [
   {
     path: 'reset-password',
     loadChildren: () => import('./+reset-password/routes'),
-    canActivateChild: [ MetaGuard ]
-  },
-  {
-    path: 'login',
-    loadChildren: () => import('./+login/routes'),
     canActivateChild: [ MetaGuard ]
   },
   {

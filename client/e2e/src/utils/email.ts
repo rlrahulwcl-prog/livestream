@@ -7,7 +7,7 @@ export function getVerificationLink (email: { text: string }) {
 }
 
 export function getLoginLink (email: { text: string }) {
-  return getEmailLink(email, '/login')
+  return getEmailLink(email, '/admin')
 }
 
 export function findEmailTo (emails: MockEmail[], to: string, textContains?: string) {

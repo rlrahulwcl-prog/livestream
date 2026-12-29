@@ -48,7 +48,7 @@ export class ResetPasswordComponent extends FormReactive implements OnInit {
         next: () => {
           this.notifier.success($localize`Your password has been successfully reset!`)
 
-          this.router.navigate([ '/login' ])
+          this.router.navigate([ '/admin' ])
         },
 
         error: err => this.notifier.handleError(err)

@@ -23,7 +23,6 @@ import { FormReactiveService } from '@app/shared/shared-forms/form-reactive.serv
 import { TextareaAutoResizeDirective } from '@app/shared/shared-forms/textarea-autoresize.directive'
 import { GlobalIconComponent } from '@app/shared/shared-icons/global-icon.component'
 import { HelpComponent } from '@app/shared/shared-main/buttons/help.component'
-import { LoginLinkComponent } from '@app/shared/shared-main/users/login-link.component'
 import { Video } from '@app/shared/shared-main/video/video.model'
 import { RemoteSubscribeComponent } from '@app/shared/shared-user-subscription/remote-subscribe.component'
 import { VideoComment } from '@app/shared/shared-video-comment/video-comment.model'
@@ -45,8 +44,7 @@ import { Observable } from 'rxjs'
     NgClass,
     HelpComponent,
     GlobalIconComponent,
-    RemoteSubscribeComponent,
-    LoginLinkComponent
+    RemoteSubscribeComponent
   ]
 })
 export class VideoCommentAddComponent extends FormReactive implements OnChanges, OnInit {

@@ -148,10 +148,6 @@ my-actor-avatar {
   height: 34px;
 }
 
-.login-icon {
-  display: none;
-}
-
 .tertiary-button {
   color: pvar(--header-fg-200);
 }
@@ -194,14 +190,6 @@ my-actor-avatar {
   }
 
   .logged-in-info {
-    display: none;
-  }
-
-  .login-icon {
-    display: inline-block;
-  }
-
-  .login-label {
     display: none;
   }
 }
